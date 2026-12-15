@@ -1,0 +1,89 @@
+{
+  "unit": "macro_f1_fraction",
+  "budget_repetitions": 3,
+  "budgets": {
+    "10": {
+      "IG": 0.8217758210150845,
+      "Fisher max-pair": 0.7855757707490828,
+      "Ridge portfolio": 0.7525369696571365,
+      "Uniform": 0.7640359407281222,
+      "Untrained IG": 0.7556831709233762
+    },
+    "15": {
+      "IG": 0.7747387672957898,
+      "Fisher max-pair": 0.7747308254164754,
+      "Ridge portfolio": 0.7904892774729616,
+      "Uniform": 0.7742481300036627,
+      "Untrained IG": 0.7784281616611605
+    },
+    "20": {
+      "IG": 0.8019620097996062,
+      "Fisher max-pair": 0.8028218839557008,
+      "Ridge portfolio": 0.7997694564948112,
+      "Uniform": 0.8246118768198637,
+      "Untrained IG": 0.8008502699166661
+    },
+    "40": {
+      "IG": 0.8082658649122184,
+      "Fisher max-pair": 0.8636577452782519,
+      "Ridge portfolio": 0.8324219553611371,
+      "Uniform": 0.8418116014130326,
+      "Untrained IG": 0.8520155741316261
+    }
+  },
+  "excluded_speeds_rpm": {
+    "600": {
+      "IG": 0.763336006322718,
+      "Fisher max-pair": 0.7450157054875072,
+      "Ridge portfolio": 0.7388599136959038,
+      "Uniform": 0.7453247943941793
+    },
+    "800": {
+      "IG": 0.928066320201095,
+      "Fisher max-pair": 0.9078882939072512,
+      "Ridge portfolio": 0.8917469487933973,
+      "Uniform": 0.8402321134546102
+    },
+    "1000": {
+      "IG": 0.9752188043931466,
+      "Fisher max-pair": 0.9140184373950608,
+      "Ridge portfolio": 0.8422078005546136,
+      "Uniform": 0.8619241702251385
+    },
+    "1200": {
+      "IG": 0.9031840859604164,
+      "Fisher max-pair": 0.8771473672883687,
+      "Ridge portfolio": 0.7500636499362583,
+      "Uniform": 0.8824536317062887
+    },
+    "1400": {
+      "IG": 0.9402848210138213,
+      "Fisher max-pair": 0.905120199251076,
+      "Ridge portfolio": 0.9060067609931167,
+      "Uniform": 0.8195138231086935
+    },
+    "1600": {
+      "IG": 0.794516274075613,
+      "Fisher max-pair": 0.8430949263896937,
+      "Ridge portfolio": 0.802217285264059,
+      "Uniform": 0.838476041017042
+    }
+  },
+  "parent_export_sha256": "27737ff7d5eaab1249ec07e2f28455ef085dfd54c6377d2caf25b2d65bc10d59",
+  "upstream_input_sha256": [
+    "a69646e892585433fee185472ba0085b037100bcf2c83f6742d7b8da46048958",
+    "824afc48f035e54b7a2b1a45744d56b61a188280af4173a0a5e7985eed7d902b",
+    "ffef26684fb8b369ea804beb3c70f453cb9033746cabbe7db66d348cc98f4e46",
+    "42050a1e945a1bb13cdac730c1c3f1e88ae5981183d74d4f411f5548a157446f",
+    "aad8f12267eb6df5f5503e4bc5582a745208f2e8089d11a00d0585a0db63293d",
+    "16d46c07cd9eb50e9c6d5b06ac111547aa2aa0cfcacb3a4b25eeeeeb6ebed06a",
+    "ab47b5ea0fff53eca15061da1addd0565f9c575320b6978a555de32cc1d43e34",
+    "e42caac2ca742984f3b65f1453025cb4d27edbe1bba03437cde434e43b84d376",
+    "930f479cbb2390e72230e354d5fb498e9fe874f13403f984151218ed4cc2d958",
+    "9fb537130fe40d62fda9cf316bbbb3a698f91f49df3c6cdbac03783867764fc0",
+    "4abfb7efe2d4b4d8e44d6066ed5091dca012ca7c2e6f7120a4836a583b965093",
+    "adb783001956272a415a9c07e3d392fdaf410f58ab7eb3b935e7859a130987d0",
+    "d9cc52d10aad4ff73f67e0fc2fe3e1674ea9eb3499385ec19948c5e9de3f0537",
+    "ae7433f1b50ef69f348d0dd7cef7e35f3993ef7528cf9ea5cf9f18ddda92fcbd"
+  ]
+}

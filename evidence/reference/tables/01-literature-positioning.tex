@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Comparison of diagnostic paradigms against the proposed SAGE-FD framework.}
+\label{tab:literature_positioning}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.2cm}>{\centering\arraybackslash}p{1.8cm}>{\centering\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{2.4cm}}
+\toprule
+\textbf{Method / Paradigm} & \textbf{Input Signal Representation} & \textbf{Role of Saliency / Physics} & \textbf{Deployed Online Classifier} & \textbf{Adaptive Coverage} & \textbf{Boundary-Shift Regularization} & \textbf{Closed-Form Traceability} \\
+\midrule
+XAI feature selection (SHAP / LIME) \cite{santosSHapleyAdditiveExPlanations2024, zereenMachineFaultDiagnosis2024} & Precomputed statistical feature table & Post-hoc variable ranking over fixed feature pool & Linear SVM / Logistic Regression & No & No & Yes (linear scores on selected features) \\
+Post-Hoc Grad-CAM \cite{liMultilayerGradCAMEffective2023, selvarajuGradCAMVisualExplanations2017} & 1D vibration or 2D time-frequency image & Visual heatmap generation after inference & Deep CNN & No & No & No (black-box model) \\
+IG-CWT \cite{duIntegratedGradientBasedContinuous2022} & CWT scalogram image & Integrated Gradients for wavelet range selection & Deep CNN & No & No & No (black-box model) \\
+XGBoost-FFT \cite{huangFaultDiagnosisWind2025} & FFT magnitude spectrum & Tree gain importance for frequency band filtering & CNN--Transformer Network & No & No & No (black-box model) \\
+Signal-informed (SincNet / Gabor) \cite{zhongMIPISincNetExplainableMultisource2025, luGaborWaveletInitialized2025} & Raw vibration or PSD & Parameterized bandpass filters in first layer & Deep CNN & No & No & No (black-box model) \\
+Distillation / FPGA \cite{liaoBearingPGANetLightweightDeployable2024} & Vibration spectrum & Knowledge distillation for network compression & Compact Deep Network & No & No & No (black-box model) \\
+ISIE 2026 Precedent \cite{salguero-espanaInterpretableBearingFault2026} & 2D RGB spectrogram ($256 \times 256$, single sensor) & Grad-CAM thresholding on 2D image coordinates & Logistic Regression & No & No & Yes (single sensor, no boundary stability) \\
+\midrule
+\textbf{SAGE-FD (Proposed)} & \textbf{Native multichannel PSD ($\Delta f = 2$ Hz)} & \textbf{Offline two-stage spectral feature design engine} & \textbf{Closed-form linear equation (no neural net)} & \textbf{Yes (dual-stage local / quantile)} & \textbf{Yes (conserved weight $\pm 2$ bins)} & \textbf{Yes (exact log-odds in Hz and channels)} \\
+\bottomrule
+\end{tabular}
+\end{table*}

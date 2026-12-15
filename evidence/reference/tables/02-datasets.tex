@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{Benchmark datasets and reference-holdout acquisition partitions.}
+\label{tab:datasets}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l c c c c c c c c c c@{}}
+\toprule
+\multirow{2}{*}{\textbf{Dataset}} & \textbf{Channels} & \textbf{Rate} & \textbf{Bandwidth} & \textbf{Operating} & \multirow{2}{*}{$\bm{K}$} & \multicolumn{3}{c}{\textbf{Acquisitions}} & \multicolumn{2}{c}{\textbf{1-s Records}} \\
+\cmidrule(lr){7-9} \cmidrule(lr){10-11}
+& \textbf{(Axes)} & \textbf{($\bm{f_s}$)} & \textbf{($\bm{F}$ bins)} & \textbf{Conditions} & & \textbf{Train} & \textbf{Val} & \textbf{Test} & \textbf{Tr / Val / Te} & \textbf{Total} \\
+\midrule
+MAFAULDA \cite{pestana-vianaInfluenceFeatureVector2016} & 6 (two bearing housings) & 50\,kHz & 2--5000\,Hz (2500) & Variable speed & 6 & 603 & 193 & 379 & 3015 / 965 / 1895 & 5875\,s \\
+MD-CF \cite{leeMultidomainVibrationDataset2024} & 1 (vertical housing) & 16\,kHz & 2--7998\,Hz (3999) & 600--1600\,RPM & 7 & 44 & 11 & 11 & 3520 / 880 / 880 & 5280\,s \\
+KAIST \cite{jungVibrationAcousticTemperature2023} & 4 (Points 1--4) & 25.6\,kHz & 2--10000\,Hz (5000) & 0, 2, 4\,Nm Torque & 5 & 33 & 6 & 6 & 3120 / 780 / 600 & 4500\,s \\
+\bottomrule
+\end{tabular*}
+\end{table*}

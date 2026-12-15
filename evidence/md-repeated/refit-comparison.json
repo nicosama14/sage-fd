@@ -1,0 +1,46 @@
+{
+  "original": {
+    "IG": {
+      "paper_percent": 82.18,
+      "refit_percent": 82.15031717160119,
+      "difference_percentage_points": -0.029682828398819083
+    },
+    "Fisher_maxpair": {
+      "paper_percent": 78.56,
+      "refit_percent": 78.65688841371106,
+      "difference_percentage_points": 0.09688841371105639
+    },
+    "uniform": {
+      "paper_percent": 76.4,
+      "refit_percent": 76.39770718534497,
+      "difference_percentage_points": -0.002292814655035613
+    },
+    "random_CNN": {
+      "paper_percent": 75.57,
+      "refit_percent": 75.52018494334384,
+      "difference_percentage_points": -0.04981505665615771
+    }
+  },
+  "combined": {
+    "IG": {
+      "paper_percent": 81.25,
+      "refit_percent": 81.23934250057803,
+      "difference_percentage_points": -0.010657499421967032
+    },
+    "Fisher_maxpair": {
+      "paper_percent": 80.38,
+      "refit_percent": 80.43358915505293,
+      "difference_percentage_points": 0.053589155052932824
+    },
+    "uniform": {
+      "paper_percent": 78.55,
+      "refit_percent": 78.5445316343641,
+      "difference_percentage_points": -0.005468365635891814
+    },
+    "random_CNN": {
+      "paper_percent": 78.04,
+      "refit_percent": 78.01188679930114,
+      "difference_percentage_points": -0.028113200698868468
+    }
+  }
+}

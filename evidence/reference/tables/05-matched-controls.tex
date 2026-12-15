@@ -1,0 +1,25 @@
+\begin{table}[!t]
+\centering
+\caption{Matched-budget selector comparison on the KAIST reference holdout under $N_1A_1$ fitting ($D=40$).}
+\label{tab:matched_controls}
+\scriptsize
+\setlength{\tabcolsep}{2.0pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}l l c c c@{}}
+\toprule
+\textbf{Method / Configuration} & \textbf{Category} & $C_{\mathrm{LR}}^*$ & \textbf{VAL (\%)} & \textbf{TEST (\%)} \\
+& & & \textbf{Nom / Min} & \textbf{Nom / Min} \\
+\midrule
+\textbf{SAGE-FD (\texttt{spectral5}, $\bm{N_1 A_1}$)} & \textbf{Saliency} & \textbf{0.1} & \textbf{98.88 / 90.19} & \textbf{94.99 / 89.22} \\
+Joint Ridge Selector & Embedded & 10.0 & 95.34 / 90.97 & 79.75 / 73.27 \\
+ANOVA Pair Wrapper & Wrapper & 0.1 & 70.03 / 68.90 & 73.10 / 72.22 \\
+Marginal ANOVA Filter & Filter & 0.1 & 68.80 / 66.24 & 72.80 / 71.49 \\
+Fisher PSD Filter & Filter & 10.0 & 68.13 / 67.06 & 70.61 / 66.12 \\
+Input Magnitude PSD & Power & 0.1 & 66.93 / 65.84 & 70.00 / 70.00 \\
+Random-CNN IG & Null Control & 10.0 & 70.94 / 70.64 & 71.76 / 71.71 \\
+Permuted IG Profile & Null Control & 10.0 & 65.60 / 64.82 & 71.26 / 70.57 \\
+\bottomrule
+\end{tabular*}
+\vspace{2pt}
+{\scriptsize\raggedright All rows use 40 \texttt{spectral5} features from two 32-bin windows on four channels, $N_1A_1$ fitting, and $C_{\mathrm{LR}}^* \in \{0.1, 1.0, 10.0\}$ selected on VAL. The SAGE-FD row uses seed 1734. Table~\ref{tab:system_comparison} reports seed variability under adaptive budgets.\par}
+\end{table}

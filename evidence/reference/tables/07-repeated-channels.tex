@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{MAFAULDA fixed-budget channel and band selection.}
+\label{tab:repeated_channels}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}ccccccc@{}}
+\toprule
+\textbf{Channels} & $\bm{D}$ & \textbf{IG} & \textbf{Untrained} & \textbf{Ridge} & \textbf{Wrapper} & \textbf{Power} \\
+\midrule
+1 & 10 & 96.45 & 96.67 & 96.67 & 96.39 & 95.96 \\
+2 & 20 & 99.51 & 99.54 & 99.39 & 99.46 & 99.74 \\
+3 & 30 & 99.80 & 99.81 & 99.76 & 99.85 & 99.65 \\
+6 & 60 & 99.89 & 99.89 & 99.89 & 99.89 & 99.89 \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{Joint channel and band selection}} & \textbf{Macro-F1} \\
+2 & 20 & \multicolumn{4}{l}{Joint IG} & 99.73 \\
+2 & 20 & \multicolumn{4}{l}{Joint input magnitude} & 99.74 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+{\scriptsize\raggedright Mean pooled out-of-fold Macro-F1 (\%) over six three-fold repetitions. The upper panel fixes two uniform bands per channel, with the same representation for every selector at six channels. Feature family and $C_{\mathrm{LR}}$ are selected on validation.\par}
+\end{table}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xgsfd"
+version = "0.1.0"
+license = { text = "MIT" }
+description = "Research implementation of spectral measurement design for auditable fault diagnosis"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.3.5", "scipy==1.18.0"]
+
+[project.optional-dependencies]
+figures = ["matplotlib==3.10.6"]
+construction = ["scikit-learn==1.7.2", "joblib==1.5.3", "threadpoolctl"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

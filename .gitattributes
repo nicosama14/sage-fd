@@ -1,0 +1,5 @@
+# Keep the sealed bytes identical across operating systems.
+* -text
+*.pdf binary
+*.npz binary
+*.pptx binary

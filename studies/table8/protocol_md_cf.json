@@ -1,0 +1,15 @@
+{
+  "cv_split_seeds": [
+    30611,
+    30612,
+    30613
+  ],
+  "cv_folds": 3,
+  "cv_validation_fraction": 0.25,
+  "families": [
+    "spectral5",
+    "micro5"
+  ],
+  "bootstrap_draws": 2000,
+  "permutation_seed": 30620
+}

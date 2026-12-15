@@ -1,0 +1,10 @@
+/.venv/
+/data/
+/outputs/
+/artifacts/
+/dist/
+/build/
+__pycache__/
+*.egg-info/
+*.py[cod]
+.matplotlib/

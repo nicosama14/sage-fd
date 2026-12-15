@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\caption{Numerical decision audit and exact log-odds reconstruction for representative test observations.}
+\label{tab:decision_audit}
+\scriptsize
+\setlength{\tabcolsep}{2.0pt}
+\renewcommand{\arraystretch}{1.08}
+MAFAULDA & Healthy & Healthy (Outer race) & $-2.070$ & Ch5 [2502, 5000] $\ell$ (dB) ($-4.12$); Ch2 [2502, 5000] $\ell$ (dB) ($+2.23$); Ch2 [2502, 5000] $\sigma$ (Hz) ($+1.93$) & $+3.180$ & $8.9\times10^{-16}$ \\
+MAFAULDA & Imbalance & Imbalance (Healthy) & $+3.759$ & Ch5 [2, 2500] $\sigma$ (Hz) ($+5.20$); Ch2 [2, 2500] $H$ ($-2.75$); Ch2 [2502, 5000] $\sigma$ (Hz) ($-2.24$) & $+3.064$ & $3.1\times10^{-15}$ \\
+MAFAULDA & Healthy & Imbalance (Healthy) & $+3.759$ & Ch5 [2, 2500] $H$ ($-3.07$); Ch5 [2, 2500] $\ell$ (dB) ($+2.19$); Ch5 [2, 2500] $\sigma$ (Hz) ($+1.46$) & $+0.389$ & $1.8\times10^{-15}$ \\
+\midrule
+MD-CF & Healthy & Healthy (Imbalance) & $-3.361$ & Ch0 [2404, 2770] $\psi$ (dB) ($+23.96$); Ch0 [4578, 5178] $\psi$ (dB) ($+18.29$); Ch0 [936, 1300] $\psi$ (dB) ($-17.31$) & $+0.823$ & $9.8\times10^{-15}$ \\
+MD-CF & Misalignment & Misalignment (Healthy) & $-3.064$ & Ch0 [1302, 1668] $\psi$ (dB) ($+6.00$); Ch0 [7556, 7998] $\psi$ (dB) ($+1.24$); Ch0 [936, 1300] $\psi$ (dB) ($+1.23$) & $+7.968$ & $2.7\times10^{-15}$ \\
+MD-CF & Ball fault & Healthy (Ball fault) & $-1.501$ & Ch0 [2036, 2402] $\psi$ (dB) ($-0.73$); Ch0 [374, 560] $\psi$ (dB) ($+0.69$); Ch0 [936, 1300] $\psi$ (dB) ($+0.60$) & $+0.034$ & $3.6\times10^{-15}$ \\
+\midrule
+KAIST & Healthy & Healthy (Imbalance) & $-2.781$ & Ch3 [12, 74] $\rho$ ($+1.56$); Ch0 [6312, 6374] $\mu$ (Hz) ($-0.97$); Ch0 [12, 74] $\ell$ (dB) ($+0.91$) & $+3.172$ & $2.3\times10^{-13}$ \\
+KAIST & Imbalance & Imbalance (Misalignment) & $+0.476$ & Ch1 [12, 74] $\rho$ ($+3.72$); Ch2 [12, 74] $\rho$ ($-2.31$); Ch0 [12, 74] $\rho$ ($+2.30$) & $+11.037$ & $9.1\times10^{-14}$ \\
+KAIST & Imbalance & Healthy (Imbalance) & $-2.781$ & Ch0 [6312, 6374] $\mu$ (Hz) ($+1.38$); Ch2 [12, 74] $\ell$ (dB) ($-0.55$); Ch2 [12, 74] $H$ ($-0.54$) & $+0.029$ & $2.1\times10^{-13}$ \\
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l l l c p{7.0cm} c c@{}}
+\toprule
+\textbf{Dataset} & \textbf{True State} & \textbf{Pred. (Rival)} & \textbf{Base} & \textbf{Dominant Feature Contributions ($\bm{d_j}$)} & \textbf{Net Log-Odds} & \textbf{Residual} \\
+\midrule
+\decisionauditrows
+\bottomrule
+\end{tabular*}
+\end{table*}

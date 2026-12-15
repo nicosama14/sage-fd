@@ -1,0 +1,110 @@
+{
+  "status": "HOLDOUT_MEMBERSHIPS_RECOVERED_BEFORE_REFIT",
+  "roles": {
+    "kaist::0Nm_BPFI_03": "TRAIN",
+    "kaist::0Nm_BPFI_10": "TRAIN",
+    "kaist::0Nm_BPFI_30": "TRAIN",
+    "kaist::0Nm_BPFO_03": "TEST",
+    "kaist::0Nm_BPFO_10": "TRAIN",
+    "kaist::0Nm_BPFO_30": "TRAIN",
+    "kaist::0Nm_Misalign_01": "VAL",
+    "kaist::0Nm_Misalign_03": "TRAIN",
+    "kaist::0Nm_Misalign_05": "TRAIN",
+    "kaist::0Nm_Normal": "VAL",
+    "kaist::0Nm_Unbalance_0583mg": "TRAIN",
+    "kaist::0Nm_Unbalance_1169mg": "TRAIN",
+    "kaist::0Nm_Unbalance_1751mg": "TRAIN",
+    "kaist::0Nm_Unbalance_2239mg": "TRAIN",
+    "kaist::0Nm_Unbalance_3318mg": "TEST",
+    "kaist::2Nm_BPFI_03": "TRAIN",
+    "kaist::2Nm_BPFI_10": "VAL",
+    "kaist::2Nm_BPFI_30": "TEST",
+    "kaist::2Nm_BPFO_03": "TRAIN",
+    "kaist::2Nm_BPFO_10": "TRAIN",
+    "kaist::2Nm_BPFO_30": "TRAIN",
+    "kaist::2Nm_Misalign_01": "TRAIN",
+    "kaist::2Nm_Misalign_03": "TRAIN",
+    "kaist::2Nm_Misalign_05": "TRAIN",
+    "kaist::2Nm_Normal": "TRAIN",
+    "kaist::2Nm_Unbalalnce_0583mg": "TEST",
+    "kaist::2Nm_Unbalalnce_1169mg": "TRAIN",
+    "kaist::2Nm_Unbalalnce_1751mg": "VAL",
+    "kaist::2Nm_Unbalalnce_2239mg": "TRAIN",
+    "kaist::2Nm_Unbalalnce_3318mg": "TRAIN",
+    "kaist::4Nm_BPFI_03": "TRAIN",
+    "kaist::4Nm_BPFI_10": "TRAIN",
+    "kaist::4Nm_BPFI_30": "TRAIN",
+    "kaist::4Nm_BPFO_03": "TRAIN",
+    "kaist::4Nm_BPFO_10": "TRAIN",
+    "kaist::4Nm_BPFO_30": "VAL",
+    "kaist::4Nm_Misalign_01": "TRAIN",
+    "kaist::4Nm_Misalign_03": "TEST",
+    "kaist::4Nm_Misalign_05": "TRAIN",
+    "kaist::4Nm_Normal": "TEST",
+    "kaist::4Nm_Unbalance_0583mg": "TRAIN",
+    "kaist::4Nm_Unbalance_1169mg": "TRAIN",
+    "kaist::4Nm_Unbalance_1751mg": "TRAIN",
+    "kaist::4Nm_Unbalance_2239mg": "TRAIN",
+    "kaist::4Nm_Unbalance_3318mg": "VAL"
+  },
+  "counts": {
+    "TRAIN": 33,
+    "VAL": 6,
+    "TEST": 6
+  },
+  "physical_seconds": {
+    "TRAIN": 3120,
+    "TEST": 600,
+    "VAL": 780
+  },
+  "source_sha256": {
+    "fig2_sources.json": "6f73934b04a8a0928b8826092dd4c1ab2c98699f473aba4c37d358a89c47c566",
+    "COMPLETE_TABLES.md": "b7e86ce20321f5c6b0bc5988e7ab0e4b955e336b8b62c5489548347570fb32cf",
+    "selection.json": "da2d3762e65be3f3c4f5bc5415c309577b3612694c02f625027dba6c1d8653f9"
+  },
+  "geometry": [
+    [
+      [
+        5,
+        37
+      ],
+      [
+        3155,
+        3187
+      ]
+    ],
+    [
+      [
+        5,
+        37
+      ],
+      [
+        3155,
+        3187
+      ]
+    ],
+    [
+      [
+        5,
+        37
+      ],
+      [
+        3155,
+        3187
+      ]
+    ],
+    [
+      [
+        5,
+        37
+      ],
+      [
+        3155,
+        3187
+      ]
+    ]
+  ],
+  "C": 0.1,
+  "guide_seed": 1734,
+  "original_manifest_bytes_recovered": false
+}

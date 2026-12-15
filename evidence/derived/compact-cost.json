@@ -1,0 +1,507 @@
+{
+  "source": {
+    "audit_sha256": "4b51ae4ad5e2b559ff432227ab41a7731362c82fa27f9d608bbf5fb37daf88c3",
+    "summary_sha256": "a89f7a7451936cc5602f70ab3b44560a7400d937bf5e092a846bd9e8254aa92f"
+  },
+  "measured_metrics": {
+    "MD-CF__D10__Fisher_maxpair": {
+      "folds": 18,
+      "dimension": [
+        10
+      ],
+      "sensors": [
+        1
+      ],
+      "median_wall_ms": {
+        "median": 0.5772717591830497,
+        "minimum": 0.5591985130111525,
+        "maximum": 0.7572596659559346
+      },
+      "median_CPU_ms": {
+        "median": 0.5841141902845324,
+        "minimum": 0.5247201492537313,
+        "maximum": 0.78156262505002
+      },
+      "coefficient_array_bytes": {
+        "median": 616.0,
+        "minimum": 616,
+        "maximum": 616
+      },
+      "active_waveform_bytes": {
+        "median": 128000.0,
+        "minimum": 128000,
+        "maximum": 128000
+      },
+      "active_PSD_bytes": {
+        "median": 79980.0,
+        "minimum": 79980,
+        "maximum": 79980
+      },
+      "peak_traced_temporary_bytes": {
+        "median": 950332.0,
+        "minimum": 950332,
+        "maximum": 950332
+      },
+      "manuscript": {
+        "coefficient_array_bytes": 616,
+        "latency_ms": [
+          0.93,
+          0.89,
+          1.2
+        ],
+        "workspace_KiB": 928.1
+      },
+      "regenerated_median_workspace_KiB": 928.05859375
+    },
+    "MD-CF__D10__IG": {
+      "folds": 18,
+      "dimension": [
+        10
+      ],
+      "sensors": [
+        1
+      ],
+      "median_wall_ms": {
+        "median": 0.5773362069918535,
+        "minimum": 0.5584637546468402,
+        "maximum": 0.7631290584415584
+      },
+      "median_CPU_ms": {
+        "median": 0.5835723479164472,
+        "minimum": 0.546118563930866,
+        "maximum": 0.7793453654410667
+      },
+      "coefficient_array_bytes": {
+        "median": 616.0,
+        "minimum": 616,
+        "maximum": 616
+      },
+      "active_waveform_bytes": {
+        "median": 128000.0,
+        "minimum": 128000,
+        "maximum": 128000
+      },
+      "active_PSD_bytes": {
+        "median": 79980.0,
+        "minimum": 79980,
+        "maximum": 79980
+      },
+      "peak_traced_temporary_bytes": {
+        "median": 950332.0,
+        "minimum": 950286,
+        "maximum": 950332
+      },
+      "manuscript": {
+        "coefficient_array_bytes": 616,
+        "latency_ms": [
+          0.92,
+          0.87,
+          1.2
+        ],
+        "workspace_KiB": 928.1
+      },
+      "regenerated_median_workspace_KiB": 928.05859375
+    },
+    "MD-CF__D10__conventional": {
+      "folds": 18,
+      "dimension": [
+        10
+      ],
+      "sensors": [
+        1
+      ],
+      "median_wall_ms": {
+        "median": 0.5649414090000282,
+        "minimum": 0.5589219330855018,
+        "maximum": 0.7685735556544038
+      },
+      "median_CPU_ms": {
+        "median": 0.5774043501683366,
+        "minimum": 0.5227695167286245,
+        "maximum": 0.7833310298034879
+      },
+      "coefficient_array_bytes": {
+        "median": 616.0,
+        "minimum": 616,
+        "maximum": 616
+      },
+      "active_waveform_bytes": {
+        "median": 128000.0,
+        "minimum": 128000,
+        "maximum": 128000
+      },
+      "active_PSD_bytes": {
+        "median": 79980.0,
+        "minimum": 79980,
+        "maximum": 79980
+      },
+      "peak_traced_temporary_bytes": {
+        "median": 950332.0,
+        "minimum": 950286,
+        "maximum": 950332
+      },
+      "manuscript": {
+        "coefficient_array_bytes": 616,
+        "latency_ms": [
+          0.92,
+          0.87,
+          1.2
+        ],
+        "workspace_KiB": 928.1
+      },
+      "regenerated_median_workspace_KiB": 928.05859375
+    },
+    "MD-CF__D10__uniform": {
+      "folds": 18,
+      "dimension": [
+        10
+      ],
+      "sensors": [
+        1
+      ],
+      "median_wall_ms": {
+        "median": 0.5684357583934221,
+        "minimum": 0.5592055762081785,
+        "maximum": 0.7685735556544038
+      },
+      "median_CPU_ms": {
+        "median": 0.5841223535485048,
+        "minimum": 0.5538712686567164,
+        "maximum": 0.7833310298034879
+      },
+      "coefficient_array_bytes": {
+        "median": 616.0,
+        "minimum": 616,
+        "maximum": 616
+      },
+      "active_waveform_bytes": {
+        "median": 128000.0,
+        "minimum": 128000,
+        "maximum": 128000
+      },
+      "active_PSD_bytes": {
+        "median": 79980.0,
+        "minimum": 79980,
+        "maximum": 79980
+      },
+      "peak_traced_temporary_bytes": {
+        "median": 950332.0,
+        "minimum": 950332,
+        "maximum": 950332
+      },
+      "manuscript": {
+        "coefficient_array_bytes": 616,
+        "latency_ms": [
+          0.91,
+          0.87,
+          1.17
+        ],
+        "workspace_KiB": 928.1
+      },
+      "regenerated_median_workspace_KiB": 928.05859375
+    },
+    "MAFAULDA__C2__IG": {
+      "folds": 18,
+      "dimension": [
+        20
+      ],
+      "sensors": [
+        2
+      ],
+      "median_wall_ms": {
+        "median": 2.905283546059933,
+        "minimum": 2.7059232142857144,
+        "maximum": 4.1706234962406015
+      },
+      "median_CPU_ms": {
+        "median": 2.8888765102000393,
+        "minimum": 2.580492424242424,
+        "maximum": 4.123935758513932
+      },
+      "coefficient_array_bytes": {
+        "median": 1008.0,
+        "minimum": 1008,
+        "maximum": 1008
+      },
+      "active_waveform_bytes": {
+        "median": 800000.0,
+        "minimum": 800000,
+        "maximum": 800000
+      },
+      "active_PSD_bytes": {
+        "median": 100000.0,
+        "minimum": 100000,
+        "maximum": 100000
+      },
+      "peak_traced_temporary_bytes": {
+        "median": 2653638.0,
+        "minimum": 2653589,
+        "maximum": 2653638
+      },
+      "manuscript": {
+        "coefficient_array_bytes": 1008,
+        "latency_ms": [
+          6.17,
+          5.34,
+          7.56
+        ],
+        "workspace_KiB": 2591.4
+      },
+      "regenerated_median_workspace_KiB": 2591.443359375
+    },
+    "MAFAULDA__C2__input_magnitude": {
+      "folds": 18,
+      "dimension": [
+        20
+      ],
+      "sensors": [
+        2
+      ],
+      "median_wall_ms": {
+        "median": 2.759668392255892,
+        "minimum": 2.668517543859649,
+        "maximum": 3.657194204545455
+      },
+      "median_CPU_ms": {
+        "median": 2.8155438311688314,
+        "minimum": 2.62873427672956,
+        "maximum": 3.7286931818181817
+      },
+      "coefficient_array_bytes": {
+        "median": 1008.0,
+        "minimum": 1008,
+        "maximum": 1008
+      },
+      "active_waveform_bytes": {
+        "median": 800000.0,
+        "minimum": 800000,
+        "maximum": 800000
+      },
+      "active_PSD_bytes": {
+        "median": 100000.0,
+        "minimum": 100000,
+        "maximum": 100000
+      },
+      "peak_traced_temporary_bytes": {
+        "median": 2653638.0,
+        "minimum": 2653543,
+        "maximum": 2653638
+      },
+      "manuscript": {
+        "coefficient_array_bytes": 1008,
+        "latency_ms": [
+          6.06,
+          5.13,
+          7.59
+        ],
+        "workspace_KiB": 2591.4
+      },
+      "regenerated_median_workspace_KiB": 2591.443359375
+    },
+    "MAFAULDA__uniform__C2__IG": {
+      "folds": 18,
+      "dimension": [
+        20
+      ],
+      "sensors": [
+        2
+      ],
+      "median_wall_ms": {
+        "median": 2.9817107843137256,
+        "minimum": 2.6940053571428573,
+        "maximum": 3.6432542392566782
+      },
+      "median_CPU_ms": {
+        "median": 3.0162377450980395,
+        "minimum": 2.765703320802005,
+        "maximum": 3.7202380952380953
+      },
+      "coefficient_array_bytes": {
+        "median": 1008.0,
+        "minimum": 1008,
+        "maximum": 1008
+      },
+      "active_waveform_bytes": {
+        "median": 800000.0,
+        "minimum": 800000,
+        "maximum": 800000
+      },
+      "active_PSD_bytes": {
+        "median": 100000.0,
+        "minimum": 100000,
+        "maximum": 100000
+      },
+      "peak_traced_temporary_bytes": {
+        "median": 2653638.0,
+        "minimum": 2653546,
+        "maximum": 2653638
+      },
+      "manuscript": {
+        "coefficient_array_bytes": 1008,
+        "latency_ms": [
+          6.1,
+          5.12,
+          9.03
+        ],
+        "workspace_KiB": 2591.4
+      },
+      "regenerated_median_workspace_KiB": 2591.443359375
+    },
+    "MAFAULDA__uniform__C2__Ridge_descriptors": {
+      "folds": 18,
+      "dimension": [
+        20
+      ],
+      "sensors": [
+        2
+      ],
+      "median_wall_ms": {
+        "median": 2.9817107843137256,
+        "minimum": 2.6935205357142857,
+        "maximum": 3.7726625
+      },
+      "median_CPU_ms": {
+        "median": 3.0162377450980395,
+        "minimum": 2.697264978483946,
+        "maximum": 3.7109375
+      },
+      "coefficient_array_bytes": {
+        "median": 1008.0,
+        "minimum": 1008,
+        "maximum": 1008
+      },
+      "active_waveform_bytes": {
+        "median": 800000.0,
+        "minimum": 800000,
+        "maximum": 800000
+      },
+      "active_PSD_bytes": {
+        "median": 100000.0,
+        "minimum": 100000,
+        "maximum": 100000
+      },
+      "peak_traced_temporary_bytes": {
+        "median": 2653638.0,
+        "minimum": 2653592,
+        "maximum": 2653638
+      },
+      "manuscript": {
+        "coefficient_array_bytes": 1008,
+        "latency_ms": [
+          6.1,
+          5.1,
+          9.03
+        ],
+        "workspace_KiB": 2591.4
+      },
+      "regenerated_median_workspace_KiB": 2591.443359375
+    },
+    "MAFAULDA__uniform__C2__wrapper": {
+      "folds": 18,
+      "dimension": [
+        20
+      ],
+      "sensors": [
+        2
+      ],
+      "median_wall_ms": {
+        "median": 2.9706789215686276,
+        "minimum": 2.7024348214285716,
+        "maximum": 3.6432542392566782
+      },
+      "median_CPU_ms": {
+        "median": 3.0162377450980395,
+        "minimum": 2.6506696428571432,
+        "maximum": 3.7202380952380953
+      },
+      "coefficient_array_bytes": {
+        "median": 1008.0,
+        "minimum": 1008,
+        "maximum": 1008
+      },
+      "active_waveform_bytes": {
+        "median": 800000.0,
+        "minimum": 800000,
+        "maximum": 800000
+      },
+      "active_PSD_bytes": {
+        "median": 100000.0,
+        "minimum": 100000,
+        "maximum": 100000
+      },
+      "peak_traced_temporary_bytes": {
+        "median": 2653638.0,
+        "minimum": 2653546,
+        "maximum": 2653638
+      },
+      "manuscript": {
+        "coefficient_array_bytes": 1008,
+        "latency_ms": [
+          6.1,
+          5.12,
+          9.03
+        ],
+        "workspace_KiB": 2591.4
+      },
+      "regenerated_median_workspace_KiB": 2591.443359375
+    },
+    "MAFAULDA__uniform__C6__IG": {
+      "folds": 18,
+      "dimension": [
+        60
+      ],
+      "sensors": [
+        6
+      ],
+      "median_wall_ms": {
+        "median": 8.967801470588235,
+        "minimum": 8.037973684210526,
+        "maximum": 11.356084375
+      },
+      "median_CPU_ms": {
+        "median": 9.090647977941178,
+        "minimum": 7.8125,
+        "maximum": 11.23046875
+      },
+      "coefficient_array_bytes": {
+        "median": 2928.0,
+        "minimum": 2928,
+        "maximum": 2928
+      },
+      "active_waveform_bytes": {
+        "median": 2400000.0,
+        "minimum": 2400000,
+        "maximum": 2400000
+      },
+      "active_PSD_bytes": {
+        "median": 300000.0,
+        "minimum": 300000,
+        "maximum": 300000
+      },
+      "peak_traced_temporary_bytes": {
+        "median": 2854248.0,
+        "minimum": 2854153,
+        "maximum": 2854340
+      },
+      "manuscript": {
+        "coefficient_array_bytes": 2928,
+        "latency_ms": [
+          18.12,
+          16.76,
+          21.57
+        ],
+        "workspace_KiB": 2787.4
+      },
+      "regenerated_median_workspace_KiB": 2787.3515625
+    }
+  },
+  "measurement_scope": "Single-thread waveform-to-probability benchmark.",
+  "timing_scope": "New wall times describe the machine and software used for the reconstruction.",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.3.5",
+    "CPU_affinity_mask": 524288
+  },
+  "manuscript_sha256": "4b782db9101e7d0e47cc812e14e06a9058eb4f2385a122e1e1005958b64df336"
+}

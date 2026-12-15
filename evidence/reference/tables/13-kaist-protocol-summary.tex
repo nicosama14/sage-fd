@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{KAIST results by validation rule and evaluation protocol.}
+\label{tab:kaist_protocol_summary}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}>{\raggedright\arraybackslash}p{0.30\columnwidth}>{\raggedright\arraybackslash}p{0.46\columnwidth}r@{}}
+\toprule
+\textbf{Evaluation} & \textbf{Validation Selection} & \textbf{Macro-F1 (\%)} \\
+\midrule
+Repeated, fixed $D=40$, 0\,Hz & Nominal score (IG portfolio) & 75.36 \\
+Repeated, fixed $D=40$, 0\,Hz & Minimum over boundary views (IG portfolio) & 76.15 \\
+Repeated, adaptive $D$ & Full two-stage policy of Algorithm~\ref{alg:sage_fd} & 77.75 \\
+Reference holdout (six test acquisitions) & Minimum over boundary views, with nominal score as first tie-breaker (seed 1734) & 94.99 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+{\scriptsize\raggedright Scores are for unshifted inputs. The repeated protocols use 18 folds with 15 test acquisitions per fold. The adaptive policy has a median of 40 features (range 10--80). Table~\ref{tab:spectral_shift} reports the corresponding fixed-budget results under synthetic shifts.\par}
+\end{table}

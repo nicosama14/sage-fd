@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Leave-one-load-out transfer on KAIST across excluded torque loads.}
+\label{tab:matched_loads}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+\textbf{Selector / Configuration} & \textbf{0 Nm} & \textbf{2 Nm} & \textbf{4 Nm} & \textbf{Pooled} \\
+\midrule
+\textbf{Guided VAL portfolio (IG, $\bm{D=40}$)} & 70.65 & 70.78 & 74.47 & \textbf{73.85} \\
+Joint Ridge ($D=40$) & 57.85 & 71.39 & \textbf{85.32} & 73.69 \\
+Fisher cohort ($D=40$) & 69.57 & 59.93 & 65.05 & 65.61 \\
+Fisher acquisition mean ($D=40$) & 68.80 & 74.39 & 45.55 & 62.28 \\
+Uniform bands ($D=40$) & 69.19 & \textbf{76.23} & 65.38 & 71.72 \\
+Permuted IG (Null, $D=40$) & \textbf{73.00} & 75.65 & 43.52 & 64.24 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+{\scriptsize\raggedright Nominal test Macro-F1 (\%) when each torque load (15 acquisitions) is held out from development ($D=40$). Each selector optimizes its spectral coverage, feature family, $C_{\mathrm{LR}}$, and $N\times A$ fitting recipe on $\mathcal{D}_{\mathrm{val}}$, and Pooled aggregates all 45 test acquisitions. Under adaptive validation-selected budgets ($D_{\mathrm{SAGE}} = 80, 10, 40$), SAGE-FD achieves 61.79\%, 75.42\%, and 74.52\% across 0, 2, and 4\,Nm (70.58\% mean across loads). At 2\,Nm, the 40-feature references score 69.10\% for fixed-window Ridge selected by nominal validation and 76.23\% for uniform bands.\par}
+\end{table}

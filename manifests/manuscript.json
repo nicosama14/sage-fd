@@ -1,0 +1,149 @@
+{
+  "title": "SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery",
+  "snapshot_date": "2026-12-15",
+  "manuscript_pdf_sha256": "4b782db9101e7d0e47cc812e14e06a9058eb4f2385a122e1e1005958b64df336",
+  "latex_submission_sha256": "23fd649f63f53a6e0b23282facf453d54573882ad6c46f3891fe1309c6b7f8e6",
+  "tables": [
+    {
+      "number": 1,
+      "label": "tab:literature_positioning",
+      "path": "evidence/reference/tables/01-literature-positioning.tex",
+      "source_sha256": "b8d2f366fbaea3898bd18585224b3039f52e644d363c0316002dda5c789000ea"
+    },
+    {
+      "number": 2,
+      "label": "tab:datasets",
+      "path": "evidence/reference/tables/02-datasets.tex",
+      "source_sha256": "37541f943a0b14eb911adc290d94e52cd597cd039fe9b6872c458e1b0b2f37c6"
+    },
+    {
+      "number": 3,
+      "label": "tab:system_comparison",
+      "path": "evidence/reference/tables/03-system-comparison.tex",
+      "source_sha256": "ee4b2b88b1ef1aec3dacfcb6a80067af231e1b441b7a083f85746d818f0f0efc"
+    },
+    {
+      "number": 4,
+      "label": "tab:coverage_ablation",
+      "path": "evidence/reference/tables/04-coverage-ablation.tex",
+      "source_sha256": "ee4b2b88b1ef1aec3dacfcb6a80067af231e1b441b7a083f85746d818f0f0efc"
+    },
+    {
+      "number": 5,
+      "label": "tab:matched_controls",
+      "path": "evidence/reference/tables/05-matched-controls.tex",
+      "source_sha256": "ee4b2b88b1ef1aec3dacfcb6a80067af231e1b441b7a083f85746d818f0f0efc"
+    },
+    {
+      "number": 6,
+      "label": "tab:repeated_construction",
+      "path": "evidence/reference/tables/06-repeated-construction.tex",
+      "source_sha256": "dd4828fe18e99e7682f8f5a812ff5f41cb7b7b8072594d332cb1416f65e48e67"
+    },
+    {
+      "number": 7,
+      "label": "tab:repeated_channels",
+      "path": "evidence/reference/tables/07-repeated-channels.tex",
+      "source_sha256": "972e342b31694c728902c06e504e2c7b4447dc8d30734f403273dcfdcc781eab"
+    },
+    {
+      "number": 8,
+      "label": "tab:additional_baselines",
+      "path": "evidence/reference/tables/08-additional-baselines.tex",
+      "source_sha256": "f3d478ad6d84d953eeb30a704596ccc9a86a1c20edd6f61394a610f6f3753267"
+    },
+    {
+      "number": 9,
+      "label": "tab:adaptive_replay",
+      "path": "evidence/reference/tables/09-adaptive-replay.tex",
+      "source_sha256": "e8ea864152093aae559e079d023d29e9138c8e79070034dc104fa42505849762"
+    },
+    {
+      "number": 10,
+      "label": "tab:excluded_speeds",
+      "path": "evidence/reference/tables/10-excluded-speeds.tex",
+      "source_sha256": "ff41a3ab3b79c209daff68d15606cf0dda9ac8033b544c46df7657968556b09e"
+    },
+    {
+      "number": 11,
+      "label": "tab:matched_loads",
+      "path": "evidence/reference/tables/11-matched-loads.tex",
+      "source_sha256": "f09546614dd3fbded7bca96f0de11ab1a093595ae9fadb4e421af28fa8239457"
+    },
+    {
+      "number": 12,
+      "label": "tab:spectral_shift",
+      "path": "evidence/reference/tables/12-spectral-shift.tex",
+      "source_sha256": "6bb41963918fd6c5c23b4652aab380c6e3517c9fea6d25a10ab4addc1351f49a"
+    },
+    {
+      "number": 13,
+      "label": "tab:kaist_protocol_summary",
+      "path": "evidence/reference/tables/13-kaist-protocol-summary.tex",
+      "source_sha256": "7169c20fa09a4b8ad01cf7ccdb2da8388ee179e4e1361271d32709e2d743c167"
+    },
+    {
+      "number": 14,
+      "label": "tab:cwru_shared",
+      "path": "evidence/reference/tables/14-cwru-shared.tex",
+      "source_sha256": "78d338c345252aca6515c5b4441da63d71335178c9e1c5d79ac4d414ebf1d1cf"
+    },
+    {
+      "number": 15,
+      "label": "tab:compact_cost",
+      "path": "evidence/reference/tables/15-compact-cost.tex",
+      "source_sha256": "528c26aa4e79d7e37b22db7525148b67435dcb2096d1cb265830f99d53ec5f59"
+    },
+    {
+      "number": 16,
+      "label": "tab:decision_audit",
+      "path": "evidence/reference/tables/16-decision-audit.tex",
+      "source_sha256": "ee4b2b88b1ef1aec3dacfcb6a80067af231e1b441b7a083f85746d818f0f0efc"
+    },
+    {
+      "number": 17,
+      "label": "tab:physical_worked",
+      "path": "evidence/reference/tables/17-physical-worked.tex",
+      "source_sha256": "38c4b97187481de2829de41e5a83bd008d4c50200d612936536e33366a971a95"
+    }
+  ],
+  "figures": [
+    {
+      "number": 1,
+      "label": "fig:framework",
+      "path": "evidence/reference/figures/01-framework.pdf",
+      "editable_source": "evidence/figure-data/01-framework.pptx"
+    },
+    {
+      "number": 2,
+      "label": "fig:spectral_geometries",
+      "path": "evidence/reference/figures/02-spectral-geometries.pdf"
+    },
+    {
+      "number": 3,
+      "label": "fig:boundary_robustness",
+      "path": "evidence/reference/figures/03-boundary-robustness.pdf"
+    },
+    {
+      "number": 4,
+      "label": "fig:resource_transfer",
+      "path": "evidence/reference/figures/04-feature-budget.pdf"
+    },
+    {
+      "number": 5,
+      "label": "fig:excluded_speed_transfer",
+      "path": "evidence/reference/figures/05-excluded-speed.pdf"
+    },
+    {
+      "number": 6,
+      "label": "fig:waterfall_auditing",
+      "path": "evidence/reference/figures/06-decision-audits.pdf"
+    }
+  ],
+  "original_holdout_source_sha256": {
+    "manifests/data.json": "8058aa9b3d5d0dc7831a0b4445e12b04c8904a861a9fb9ce4ff5d9a5f1150bca",
+    "manifests/selection.json": "da2d3762e65be3f3c4f5bc5415c309577b3612694c02f625027dba6c1d8653f9",
+    "manifests/artifacts.json": "1708118595c9bbff0eb8bcad5c9d7f71352fa58b6112289462fe333712bedc02",
+    "configs/method.json": "ed5d4ac2f51f55821624b695352fe0735b09fa35c37efab59b4d33d43425bbba"
+  }
+}

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Comparison of native PSD and image-based STFT/Grad-CAM pipelines on CWRU.}
+\label{tab:cwru_shared}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+\textbf{Measurement Pipeline} & $\bm{D}$ & $\bm{N_{\mathrm{par}}}$ & \textbf{Pooled Macro-F1 (\%)} \\
+\midrule
+2D STFT / RGB / Grad-CAM \cite{salguero-espanaInterpretableBearingFault2026} & 15 & 64 & 84.01 \\
+\textbf{Native PSD / IG (SAGE-FD)} & \textbf{15} & \textbf{64} & \textbf{94.95} \\
+Native PSD / Fisher filter & 15 & 64 & 95.24 \\
+Native PSD / Uniform bands & 15 & 64 & 82.07 \\
+\midrule
+Native PSD / Uniform (Medium budget) & 40 & 164 & 97.80 \\
+Native PSD / Uniform (Large budget) & 160 & 644 & 99.01 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+{\scriptsize\raggedright Pooled out-of-fold test Macro-F1 (\%) across three acquisition-grouped folds over 64 CWRU recording groups ($K=4$ classes, $N_{\mathrm{par}}=4(D+1)$).\par}
+\end{table}

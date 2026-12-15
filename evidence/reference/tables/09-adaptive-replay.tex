@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Repeated out-of-fold evaluation of the complete two-stage selection policy.}
+\label{tab:adaptive_replay}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+\textbf{Dataset} & \textbf{Stage 1} & \textbf{Stage 2} & \textbf{Uniform} & \textbf{Med. $\bm{D}$ [Range]} & \textbf{IG Folds} \\
+\midrule
+MD-CF & 78.61 & 80.41 & 83.13 & 20 [10, 20] & 6 / 9 \\
+KAIST & 76.48 & 77.75 & 70.04 & 40 [10, 80] & 17 / 18 \\
+MAFAULDA & 99.73 & 99.73 & 99.88 & 20 [20, 60] & 12 / 18 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+{\scriptsize\raggedright Mean pooled out-of-fold Macro-F1 (\%) across 9 MD-CF folds and 18 folds on KAIST and MAFAULDA using Algorithm~\ref{alg:sage_fd} ($C_{\mathrm{LR}} \in \{0.1, 1.0, 10.0\}$). The Uniform column applies the identical two-stage rule restricted to non-saliency candidates ($G, B_2, B_4$). IG Folds indicates the fraction of folds adopting saliency-guided coordinates over uniform fallbacks.\par}
+\end{table}

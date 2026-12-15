@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Single-thread CPU latency and memory footprint of compact models across 18 acquisition folds.}
+\label{tab:compact_cost}
+\scriptsize
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llcccc@{}}
+\toprule
+\textbf{Dataset} & \textbf{Method} & \textbf{Ch.} & $\bm{D}$ & \textbf{Bytes} & \textbf{Latency / Workspace} \\
+\midrule
+MD-CF & \textbf{IG (SAGE-FD)} & \textbf{1} & \textbf{10} & \textbf{616} & \textbf{0.92 [0.87, 1.20] / 928.1} \\
+MD-CF & Fisher max-pair & 1 & 10 & 616 & 0.93 [0.89, 1.20] / 928.1 \\
+MD-CF & Uniform & 1 & 10 & 616 & 0.91 [0.87, 1.17] / 928.1 \\
+MD-CF & Conventional VAL & 1 & 10 & 616 & 0.92 [0.87, 1.20] / 928.1 \\
+\midrule
+MAFAULDA & \textbf{Joint IG (SAGE-FD)} & \textbf{2} & \textbf{20} & \textbf{1008} & \textbf{6.17 [5.34, 7.56] / 2591.4} \\
+MAFAULDA & Joint input magnitude & 2 & 20 & 1008 & 6.06 [5.13, 7.59] / 2591.4 \\
+MAFAULDA & Fixed-band IG & 2 & 20 & 1008 & 6.10 [5.12, 9.03] / 2591.4 \\
+MAFAULDA & Fixed-band wrapper & 2 & 20 & 1008 & 6.10 [5.12, 9.03] / 2591.4 \\
+MAFAULDA & Fixed-band Ridge & 2 & 20 & 1008 & 6.10 [5.10, 9.03] / 2591.4 \\
+MAFAULDA & Six-channel uniform & 6 & 60 & 2928 & 18.12 [16.76, 21.57] / 2787.4 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+{\scriptsize\raggedright Single-thread CPU inference from preloaded one-second waveforms through PSD estimation, feature extraction, and probability output. Latency is in milliseconds (median [range] across folds). Workspace is the median peak traced allocation in KiB during inference, excluding the preloaded waveforms. Bytes counts float64 coefficients and intercepts ($8K(D+1)$).\par}
+\end{table}

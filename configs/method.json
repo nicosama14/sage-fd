@@ -1,0 +1,44 @@
+{
+  "name": "XG-SFD",
+  "official": true,
+  "adopted_date": "2026-10-18",
+  "baseline": {
+    "family": "spectral5",
+    "templates": [
+      "G",
+      "B2",
+      "B4",
+      "C1",
+      "C2",
+      "L2",
+      "L4"
+    ],
+    "guide_seeds": [
+      1732,
+      1733,
+      1734
+    ],
+    "C": [
+      0.1,
+      1,
+      10
+    ],
+    "local_width_bins": 32,
+    "local_shifts_bins": [
+      -2,
+      -1,
+      1,
+      2
+    ],
+    "selection": "maximum minimum VAL; full frozen tie order in selection.py"
+  },
+  "extension": {
+    "family": "micro5",
+    "source": "primary frozen TRAIN guide library",
+    "selection": "strict minimum-VAL improvement, no nominal-VAL loss, no increase in variables or channels; retain baseline on ties",
+    "unknown_local_stress": "nominal upper bound may reject; cannot accept without stress"
+  },
+  "TEST_exposed": true,
+  "independent_confirmation": false,
+  "teacher_retraining_in_officialization": false
+}

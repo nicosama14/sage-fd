@@ -1,0 +1,254 @@
+{
+  "ISIE_style": {
+    "expectation_percent": 84.01,
+    "reproduced_percent": 84.0077590241228,
+    "difference_percentage_points": -0.0022409758771999577,
+    "agrees_at_paper_precision": true,
+    "acquisitions": 64,
+    "macro_f1": 0.8400775902412281,
+    "accuracy": 0.8351351351351352,
+    "per_class_f1": [
+      1.0,
+      0.7019867549668874,
+      0.831081081081081,
+      0.8272425249169435
+    ],
+    "confusion": [
+      [
+        140,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        106,
+        2,
+        52
+      ],
+      [
+        0,
+        16,
+        123,
+        21
+      ],
+      [
+        0,
+        20,
+        11,
+        249
+      ]
+    ],
+    "observations": 740
+  },
+  "IG_consensus_spectral5_D15": {
+    "expectation_percent": 94.95,
+    "reproduced_percent": 94.95344145667076,
+    "difference_percentage_points": 0.003441456670756793,
+    "agrees_at_paper_precision": true,
+    "acquisitions": 64,
+    "macro_f1": 0.9495344145667076,
+    "accuracy": 0.9513513513513514,
+    "per_class_f1": [
+      1.0,
+      0.912621359223301,
+      0.9174311926605505,
+      0.9680851063829787
+    ],
+    "confusion": [
+      [
+        140,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        141,
+        10,
+        9
+      ],
+      [
+        0,
+        8,
+        150,
+        2
+      ],
+      [
+        0,
+        0,
+        7,
+        273
+      ]
+    ],
+    "observations": 740
+  },
+  "Fisher_spectral5_D15": {
+    "expectation_percent": 95.24,
+    "reproduced_percent": 95.24358044636583,
+    "difference_percentage_points": 0.0035804463658308805,
+    "agrees_at_paper_precision": true,
+    "acquisitions": 64,
+    "macro_f1": 0.9524358044636583,
+    "accuracy": 0.9486486486486486,
+    "per_class_f1": [
+      1.0,
+      0.9225806451612903,
+      0.9512195121951219,
+      0.9359430604982206
+    ],
+    "confusion": [
+      [
+        140,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        143,
+        0,
+        17
+      ],
+      [
+        0,
+        2,
+        156,
+        2
+      ],
+      [
+        0,
+        5,
+        12,
+        263
+      ]
+    ],
+    "observations": 740
+  },
+  "uniform_spectral5_D15": {
+    "expectation_percent": 82.07,
+    "reproduced_percent": 82.06752393860259,
+    "difference_percentage_points": -0.002476061397402418,
+    "agrees_at_paper_precision": true,
+    "acquisitions": 64,
+    "macro_f1": 0.8206752393860259,
+    "accuracy": 0.8108108108108109,
+    "per_class_f1": [
+      1.0,
+      0.7041420118343196,
+      0.7815384615384615,
+      0.7970204841713222
+    ],
+    "confusion": [
+      [
+        140,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        119,
+        8,
+        33
+      ],
+      [
+        0,
+        23,
+        127,
+        10
+      ],
+      [
+        0,
+        36,
+        30,
+        214
+      ]
+    ],
+    "observations": 740
+  },
+  "uniform_spectral5_D40": {
+    "expectation_percent": 97.8,
+    "reproduced_percent": 97.79724075211638,
+    "difference_percentage_points": -0.002759247883616922,
+    "agrees_at_paper_precision": true,
+    "acquisitions": 64,
+    "macro_f1": 0.9779724075211638,
+    "accuracy": 0.977027027027027,
+    "per_class_f1": [
+      1.0,
+      0.9644012944983819,
+      0.9721362229102167,
+      0.9753521126760564
+    ],
+    "confusion": [
+      [
+        140,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        149,
+        3,
+        8
+      ],
+      [
+        0,
+        0,
+        157,
+        3
+      ],
+      [
+        0,
+        0,
+        3,
+        277
+      ]
+    ],
+    "observations": 740
+  },
+  "uniform_spectral5_D160": {
+    "expectation_percent": 99.01,
+    "reproduced_percent": 99.00686168291803,
+    "difference_percentage_points": -0.0031383170819765382,
+    "agrees_at_paper_precision": true,
+    "acquisitions": 64,
+    "macro_f1": 0.9900686168291802,
+    "accuracy": 0.9891891891891892,
+    "per_class_f1": [
+      1.0,
+      0.9743589743589743,
+      1.0,
+      0.9859154929577465
+    ],
+    "confusion": [
+      [
+        140,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        152,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        160,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        280
+      ]
+    ],
+    "observations": 740
+  }
+}

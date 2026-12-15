@@ -1,0 +1,619 @@
+{
+  "source_sha256": "6f73934b04a8a0928b8826092dd4c1ab2c98699f473aba4c37d358a89c47c566",
+  "datasets": {
+    "MAFAULDA": {
+      "verified_samples": 72,
+      "mean_linear_PSD_sha256": "6c94d135f390a871ca427ee91dc79c7fed5f3c7fba0729eac1251536c0012466",
+      "sample_manifest": [
+        {
+          "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/0.5mm/13.5168|second=2|all_channels",
+          "all_channel_PSD_sha256": "bdb6d7ba3a11bd5553d880dc9972a007dbf436c40795e16251b5f23951d66e65"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/0.5mm/57.344|second=2|all_channels",
+          "all_channel_PSD_sha256": "ec7024fe2610583ec24bc8f34fd7f994fc7c2fde27c3e2543e2c2cb10bba7043"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/1.0mm/12.288|second=2|all_channels",
+          "all_channel_PSD_sha256": "d59aca24a5097973368870f2997adabb4d05e19618e0504dbb825ecd1edd2e23"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/1.5mm/60.6208|second=2|all_channels",
+          "all_channel_PSD_sha256": "9a25bdfe198376a04c674fe03958f6d850de1ec62b9936a4effe344884f9ab22"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/2.0mm/43.008|second=2|all_channels",
+          "all_channel_PSD_sha256": "10f83ff8dfa428cff763cc3d1400f1d53e511e2d3358ebeae89eee534582484a"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/2.0mm/51.8144|second=2|all_channels",
+          "all_channel_PSD_sha256": "641fcfe58dae5b448bc6dbcc7248b8c389325ab9612d558c838f5fc6597694e1"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/10g/13.9264|second=2|all_channels",
+          "all_channel_PSD_sha256": "6464cf23df42df839199bbeabea28c53af1e10bae6e6a924c9f1dfdb034205b0"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/10g/19.2512|second=2|all_channels",
+          "all_channel_PSD_sha256": "703e7068e6af2194f8571871a2643c387efb84e5a194fe4e52cac8ca647d6607"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/15g/29.696|second=2|all_channels",
+          "all_channel_PSD_sha256": "044e1514ade5a0686ae3ceab8bd0781519fef09c5807520e7d11e8aae8ac9278"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/15g/39.3216|second=2|all_channels",
+          "all_channel_PSD_sha256": "c28b009c5fa2ae7ac75eef5e4a87410fccaa392a8d9ebe34ba69cb14ab1f34a2"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/15g/46.4896|second=2|all_channels",
+          "all_channel_PSD_sha256": "ae5c73fecadcfa0cb18690eccf8ba409c2d29215286445b04a514e98d07d4442"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/20g/38.7072|second=2|all_channels",
+          "all_channel_PSD_sha256": "598f6ee47b5083bfeb618aa58417ec58cc47dee609862ea88deb7aa2bba3fc5b"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/20g/50.7904|second=2|all_channels",
+          "all_channel_PSD_sha256": "6e8f384f681630d60b741e20ac4c9795164de518f6b7e90facffd72c21cffa39"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/30g/12.0832|second=2|all_channels",
+          "all_channel_PSD_sha256": "98df65fc0c02971ed619d1b5266a941883cafed8ab4938bbfad3028e96b5c333"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/30g/21.504|second=2|all_channels",
+          "all_channel_PSD_sha256": "437ab89d78efc2d8d6c50d3e320cbfc451c60c40de7cfbae05ef0822d9b5d906"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/30g/26.8288|second=2|all_channels",
+          "all_channel_PSD_sha256": "6c93bca1b1bc3fdedace42d770bf16eb642a00f5136dd6fb28512469c47e3f93"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/30g/50.5856|second=2|all_channels",
+          "all_channel_PSD_sha256": "aecd85a4034104c16856d5063dfcfbca04df27b7d67ec7ae815cd966e721a529"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::imbalance/30g/52.6336|second=2|all_channels",
+          "all_channel_PSD_sha256": "80e49b75b6ad8f10994b25cfe24347a08f31e8028af8c10b764db96f91557afa"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/15.1552|second=2|all_channels",
+          "all_channel_PSD_sha256": "783fcfefa820dcfd454a1bb76d9ca6e35e9fb4a7ada61c7cd47246feb018bb8d"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/17.2032|second=2|all_channels",
+          "all_channel_PSD_sha256": "74c6f04871bb1b354464692850ff2b58b7f25374d3f8f2463f58efb93c8e1aca"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/22.3232|second=2|all_channels",
+          "all_channel_PSD_sha256": "7714b06c803b8d57ba600eea1d02f9c212a5b58f08cbfdec4166b2e3d275a5b6"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/23.552|second=2|all_channels",
+          "all_channel_PSD_sha256": "8d4b29c1e5e25c6b984bca93576350a90ba30325f7872f38021448700284850b"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/27.4432|second=2|all_channels",
+          "all_channel_PSD_sha256": "77f0c5156b8819389de5e221377b19bcb1f1789149b3387b1c8d6b952068a851"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/32.9728|second=2|all_channels",
+          "all_channel_PSD_sha256": "5d93f02dc294cb0adb713c84a5538d07ab6abe22f75c0a4ce7db8cf36a4f062d"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/42.3936|second=2|all_channels",
+          "all_channel_PSD_sha256": "00338b3a6a74f05e2f92d2613e98203113b03275383341c6f4cb6f5f0c9565d8"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/44.6464|second=2|all_channels",
+          "all_channel_PSD_sha256": "b337467cb67ad8999d0c60f3711e28c8866a4620e72f1a5822bc17e26b19f39b"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/47.7184|second=2|all_channels",
+          "all_channel_PSD_sha256": "be0b2fdb14701aae1ae68d2cf89eaa39f22607754f7955c8ef38d1360f0ced4b"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/49.5616|second=2|all_channels",
+          "all_channel_PSD_sha256": "60961ae27283578e2d183104a0bb7c9906e19fba3fdfd870f82854292654356f"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/56.7296|second=2|all_channels",
+          "all_channel_PSD_sha256": "6d234aa877d8b1774768f7f106ba75bd4123bcfee850f92a79ead376662f5b29"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::normal/59.5968|second=2|all_channels",
+          "all_channel_PSD_sha256": "4978435ec1dbacdce47bbccd4a6eea3d419fff8ff672915cd74441adadf79115"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/22.3232|second=2|all_channels",
+          "all_channel_PSD_sha256": "fdce28a552803b367cff4a93c77a4a6d9d8e49f254c4a927e7cddd31caaaf000"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/36.4544|second=2|all_channels",
+          "all_channel_PSD_sha256": "53ee58d544a306fa2d98da933ae97e31f097bd73e9c338265a63faa45e3696e4"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/37.4784|second=2|all_channels",
+          "all_channel_PSD_sha256": "c46596699f8663a79f3931aa274bf2068e1ddd7851e310bd65fd64e0a29a6b84"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/39.5264|second=2|all_channels",
+          "all_channel_PSD_sha256": "cc047ba9f9fb201701368c9499214806a73370042a927314a1ba29e2c7605aad"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/47.5136|second=2|all_channels",
+          "all_channel_PSD_sha256": "ca433fd8d7ca04db9f5d0a99144c275491e0bdc427410d2683aa3e806d51b18c"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/49.5616|second=2|all_channels",
+          "all_channel_PSD_sha256": "69ae4ae8ea0ffa0583bdcd4c84117900adb4437fde4df3e1ee9c554dd0001189"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/55.7056|second=2|all_channels",
+          "all_channel_PSD_sha256": "cb709cca190a89c06007454fe641008755ea6dd862a49381d442616efee9412d"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/59.8016|second=2|all_channels",
+          "all_channel_PSD_sha256": "c5c46bbb27aa2f922b576d6ac93d4da17f9e36ab22e2664dae1a2aa3add1b62b"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/14.9504|second=2|all_channels",
+          "all_channel_PSD_sha256": "7c5fadc6397c5363fddd4ccd7e8b735684be67a2b46a89e6c47ed8ba27cda162"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/18.6368|second=2|all_channels",
+          "all_channel_PSD_sha256": "d6d7e56fcb205727654dbe792050a3504be3b041a729a42fb2c7f51464f33318"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/21.0944|second=2|all_channels",
+          "all_channel_PSD_sha256": "91a71f4269a81b24d09f8d0a12aa7e9387309bdcb9ef42160538b616729de06e"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/22.3232|second=2|all_channels",
+          "all_channel_PSD_sha256": "a2e4a5a027eb87e5d8294a15aeea9ad83dd46d76987930961022b4e8dc1aed86"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/27.0336|second=2|all_channels",
+          "all_channel_PSD_sha256": "28af1a6711349657e33d301416ba402829a34d8639ac70d860966e94fdf945a7"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/40.1408|second=2|all_channels",
+          "all_channel_PSD_sha256": "6c738ba0bb79cad26e21758e5113bebe282371f95231d3a7dbf750db550ac1df"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/54.8864|second=2|all_channels",
+          "all_channel_PSD_sha256": "bed982ddfda45343157ba056564e49fbed00c669b57d872a83aeb18b5e11f4b2"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/56.9344|second=2|all_channels",
+          "all_channel_PSD_sha256": "e7d6683639f186a160f1d092c4640ae5c58793eeeb614119645f432edb445772"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/57.1392|second=2|all_channels",
+          "all_channel_PSD_sha256": "1ff57e49c71866963f9e4a65c37a6647942011748344d5c7a15895582def5b2b"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/outer_race/0g/18.6368|second=2|all_channels",
+          "all_channel_PSD_sha256": "557d6033bd5069ad7287613fd0e8646618b6fc01591f032c4da7339a5f060c1e"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/outer_race/0g/25.6|second=2|all_channels",
+          "all_channel_PSD_sha256": "18dd576d7a8fb30d30897f78609e3a42a0b8b57c01acb434f92ae29f95aaae87"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/outer_race/0g/32.3584|second=2|all_channels",
+          "all_channel_PSD_sha256": "95c62caefea5dba684f56088828d98673bb8e08e9643302d5b6d2dfda2c13190"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/outer_race/0g/53.248|second=2|all_channels",
+          "all_channel_PSD_sha256": "78c8d31dbb534babf79be9dd177de81fefa36eb29f5a528d988d56327d2df719"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/outer_race/0g/58.7776|second=2|all_channels",
+          "all_channel_PSD_sha256": "f68699fcf7f4ccf2f433b74d6767f61f4aff9f107d09806ef9b92c5f21eead66"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::overhang/outer_race/0g/59.5968|second=2|all_channels",
+          "all_channel_PSD_sha256": "7a81dd63f15599889c7db623319d164129a41ad0778a5bfc3badd60650cdf81e"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/ball_fault/0g/13.1072|second=2|all_channels",
+          "all_channel_PSD_sha256": "bfb49345875045d33b63a40e67be7737e3af15d82b4884ee2cfe9ef8e2025916"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/ball_fault/0g/20.0704|second=2|all_channels",
+          "all_channel_PSD_sha256": "dfb4675cde3965aa724470248c584aa343ac2ecfeac7121be2e4122d45f7c3c7"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/ball_fault/0g/22.7328|second=2|all_channels",
+          "all_channel_PSD_sha256": "d09abee6d62a96a1228576e4f84c4bfc6e8f2333922f369690945b6f42551c52"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/ball_fault/0g/41.3696|second=2|all_channels",
+          "all_channel_PSD_sha256": "98ff5114a82e9628d5d9e90ff8daf9b4d32bddba3f497907d807c8032d82734f"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/cage_fault/0g/31.9488|second=2|all_channels",
+          "all_channel_PSD_sha256": "4086bfbe5102f4f475e2cee5e5fcf417558458c7dd08a9a6fa4dabef9569b5f1"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/cage_fault/0g/37.4784|second=2|all_channels",
+          "all_channel_PSD_sha256": "828fe9658e9d6f692beb1600465363df886028243c71367d844ead693926962c"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/cage_fault/0g/61.2352|second=2|all_channels",
+          "all_channel_PSD_sha256": "427c21a9a21366a3bf88c23a5699bdf86c6258b08b789ddc073b9ae832f2d5af"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/13.5168|second=2|all_channels",
+          "all_channel_PSD_sha256": "eb0ceb6a73b4113d9e7a2914c3afb475f7d6e39fccaa624a913aec90320e5241"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/15.5648|second=2|all_channels",
+          "all_channel_PSD_sha256": "4561b5c82450763719cdb7ae20d419842860363c9d36b7b21c0fa0ed720bd69d"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/24.576|second=2|all_channels",
+          "all_channel_PSD_sha256": "ab0f26122e8e6b37ae9b4b174f14a56a8fbfb2ed0e1a812990e1f9eac402cd42"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/39.5264|second=2|all_channels",
+          "all_channel_PSD_sha256": "dd17722ed780f08c9ff4a0706ae07e6a881428408da9a32284c87095dc5e6fa4"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/44.6464|second=2|all_channels",
+          "all_channel_PSD_sha256": "bacee409469426cdecb04cca62668a15882c2011f7632cabe0863c11d25b7662"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/58.368|second=2|all_channels",
+          "all_channel_PSD_sha256": "c25889afc7870a27a4101705c9ece4e4fa14edacd96526ef42fc571797e484c4"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/0.63mm/42.3936|second=2|all_channels",
+          "all_channel_PSD_sha256": "50fe5e48675c6230dc604b02ea9b0d02064237a67a7cfb13a84875397378f29a"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/1.27mm/26.2144|second=2|all_channels",
+          "all_channel_PSD_sha256": "1ae8e1bd357b71271c77646e57cf925767cf4c9efa3c6dc9e7edbe3c34de4b53"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/1.40mm/55.5008|second=2|all_channels",
+          "all_channel_PSD_sha256": "d887315e95d77404a911c99f7b0d678e857f95569c3a26042bdf0f181daeaf69"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/1.78mm/16.7936|second=2|all_channels",
+          "all_channel_PSD_sha256": "8248d2c082822a059cb1f339f90c75c46193c968a00fc65a2eb71def950899bd"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/1.78mm/18.432|second=2|all_channels",
+          "all_channel_PSD_sha256": "0c11947a397965228141b59eaf5f5faf459f42309a4a1f1f1cb2f3aa53035959"
+        },
+        {
+          "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/1.78mm/29.4912|second=2|all_channels",
+          "all_channel_PSD_sha256": "f2d4157572fdc1194227f5c57955ae0a8e9136723e8d954d2ff9ce83456805a1"
+        }
+      ]
+    },
+    "MD-CF": {
+      "verified_samples": 44,
+      "mean_linear_PSD_sha256": "7e6049946e8ef4bce6c435af7ecf01e960295f9d5e3341cc291f4f810ac8f2bb",
+      "sample_manifest": [
+        {
+          "sample_id": "md-cf::H_B_16_6204_1000::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "a45d0745a4d8c9f3cc4227b936c9180a299237509447e5c0fd2f6b7be9f11e87"
+        },
+        {
+          "sample_id": "md-cf::H_B_16_6204_1600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "54405917a0da13dea2d15a6f3a13cca02d8514140fede486b692fb5bfb2d0014"
+        },
+        {
+          "sample_id": "md-cf::H_B_16_6204_600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "4d87cf36d734a80953eadfa4afa1160fd74839129bb9ffd03e331d323448bcd2"
+        },
+        {
+          "sample_id": "md-cf::H_B_16_6204_800::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "7fc282b3d20160da8cd36e4fa58130b37f78db9a54002a9ccbde2d4df1ccef38"
+        },
+        {
+          "sample_id": "md-cf::H_H_16_6204_1200::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "9f08fb2e745b02b5ae19bdb04a57b6f9738239e17df480f8dc52fba7988433cf"
+        },
+        {
+          "sample_id": "md-cf::H_H_16_6204_1400::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "3066b07cc311bc7b1ba3e945f9e539ed3a1fd935a037a5ace641edc903ab8a05"
+        },
+        {
+          "sample_id": "md-cf::H_H_16_6204_1600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "6fc9a0b2dc5213c5a624f394bf463dae87d03ce8f1700668a96733ecbfcfc462"
+        },
+        {
+          "sample_id": "md-cf::H_H_16_6204_800::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "ae901e28226b3d712997cf345d86d3f0439b3cb60ed77323577e6cc1d3ec8b8c"
+        },
+        {
+          "sample_id": "md-cf::H_IR_16_6204_1000::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "a390beed8f7f8d1f73f7c80c8bea7bad372207323a8116303bea1160c513059a"
+        },
+        {
+          "sample_id": "md-cf::H_IR_16_6204_1200::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "af2a912766ec091a7ad2e37ef3b47d7b5838661f28ca5c53c6851b393745ae31"
+        },
+        {
+          "sample_id": "md-cf::H_IR_16_6204_1600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "8ba17123413127775de5954ed869bab41041c7f56567fdad9bcab3d0db0549ed"
+        },
+        {
+          "sample_id": "md-cf::H_IR_16_6204_600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "06e26d19c2035393e095606af1648b6691267af834d6a4e1cbab6493e7a420ef"
+        },
+        {
+          "sample_id": "md-cf::H_OR_16_6204_1000::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "27dc858207f3964798036ea4d6b66caf1d1a13b4cba7eac60b80fff9f3e3eab3"
+        },
+        {
+          "sample_id": "md-cf::H_OR_16_6204_1200::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "566b619cf572e0fc37157f5157e1903ffbd4f1f83399a8ec5c4911b63aa621f3"
+        },
+        {
+          "sample_id": "md-cf::H_OR_16_6204_1400::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "464b5a3c89417d76706cf5115b1d70550027af86ace589ad4061682c496815aa"
+        },
+        {
+          "sample_id": "md-cf::H_OR_16_6204_800::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "f6da1edbba56b90a6e1620249f540f7b9390e8420e8d923cd2c976f6312007d0"
+        },
+        {
+          "sample_id": "md-cf::L_H_16_6204_1000::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "8223cf1b1eb0d63c991c090e83cc71fbce1ef8a5ef8832faeae227f91b9db660"
+        },
+        {
+          "sample_id": "md-cf::L_H_16_6204_1200::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "d2e1b41ba8480ad962477e3f71be841590e07edd14a8bdf3688f93ba82461bb0"
+        },
+        {
+          "sample_id": "md-cf::L_H_16_6204_1400::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "a556587b7d4e709b39b327f488fe5f9ea0af86bce5470c1435a445b70a158872"
+        },
+        {
+          "sample_id": "md-cf::L_H_16_6204_800::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "a19d8a2a127dcf0637ddbf0119e71f089ff6816ab49a63227ed24fdc8627e472"
+        },
+        {
+          "sample_id": "md-cf::M1_H_16_6204_1000::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "8c6cfa01c733ae4864fb14ee393631c3c32a4cfaf552d22e0ea7836e4cd763b2"
+        },
+        {
+          "sample_id": "md-cf::M1_H_16_6204_1200::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "a72f02391ea39284eb8b26a089773668ceae08804c9fd05651fe77bc8c3d60e0"
+        },
+        {
+          "sample_id": "md-cf::M1_H_16_6204_600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "89068760fa23d595195fc7d09ec052a6f459af0811d1855337cb4d9e20df906e"
+        },
+        {
+          "sample_id": "md-cf::M1_H_16_6204_800::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "8e7ba3090faea9d1956a841abcf3396bbb1344386afd6babe72fe0cc3deda8de"
+        },
+        {
+          "sample_id": "md-cf::M2_H_16_6204_1200::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "7cb615e95169c9d7b4f2903cd58a106ebdd745dbfb1f1495e31c0b37c1f37639"
+        },
+        {
+          "sample_id": "md-cf::M2_H_16_6204_1400::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "c6023e987e09f825afc304d9261542585f2676f3d0e9b766b57244302246d7a8"
+        },
+        {
+          "sample_id": "md-cf::M2_H_16_6204_1600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "2a9fc5b5d334c8f6a5b8d9632e274a1af1c082d4c984066b60dcbfb867a7b6b6"
+        },
+        {
+          "sample_id": "md-cf::M2_H_16_6204_600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "54b456795ed57990d17334880d48759c949368390ed1532ef856eecb91b71325"
+        },
+        {
+          "sample_id": "md-cf::M3_H_16_6204_1000::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "c9359783eda336436ea5bb9aac0202fed80baef44413b682da47194abe18e373"
+        },
+        {
+          "sample_id": "md-cf::M3_H_16_6204_1200::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "661a32ad49a8445707d15b93618104168a6da387ccb70a76fcd951fa79b6b1ec"
+        },
+        {
+          "sample_id": "md-cf::M3_H_16_6204_1400::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "7a6261fc77e5121a41323ac5adc4725cc1c3f343abf4561e4cd982ca0f7d0a72"
+        },
+        {
+          "sample_id": "md-cf::M3_H_16_6204_600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "9ae22815221179a68647b17c76b3c56d6970907542e5282dafee286ccf3a92e9"
+        },
+        {
+          "sample_id": "md-cf::U1_H_16_6204_1200::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "22940bce2ca7e25a778572b52e35db3b508127b52af9e3e6684903ff6657fb49"
+        },
+        {
+          "sample_id": "md-cf::U1_H_16_6204_1600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "fbddb70bfadbbca510bab947a8fbe3a6b2f52fd6c84835748ceec0857a48e163"
+        },
+        {
+          "sample_id": "md-cf::U1_H_16_6204_600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "57b1690afc2b0e7700c6045c9d5e4eab11228d72f065aac8a5e3abe5bf2ae183"
+        },
+        {
+          "sample_id": "md-cf::U1_H_16_6204_800::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "f36bef5eaf0a20d06fc12dd9170418d3c205b958d7315e3cfccbb25f3bbc5cc2"
+        },
+        {
+          "sample_id": "md-cf::U2_H_16_6204_1000::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "6a188b7f75157ed8ea7f5f02791a378d3c9b0519c0411ffa5a27d694ec7db0f6"
+        },
+        {
+          "sample_id": "md-cf::U2_H_16_6204_1400::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "225ff7f03002de4bea93e81963d8161471b23f33fe73378f9ecf2ae029bf46e7"
+        },
+        {
+          "sample_id": "md-cf::U2_H_16_6204_1600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "1c8daed19439cbb9b1c87f139c51e6f5f4a25cdde2bc2cf179b9463ef8e300fd"
+        },
+        {
+          "sample_id": "md-cf::U2_H_16_6204_600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "073c0c945ffc62920fbe2e52d060fcf3a0449f2b6528d10baf57a80c83a7c8a8"
+        },
+        {
+          "sample_id": "md-cf::U3_H_16_6204_1000::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "30f985767fcf0877f63dea8dc5fdb0e767f4092c0c66af2b406c32bbf99e3904"
+        },
+        {
+          "sample_id": "md-cf::U3_H_16_6204_1400::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "cbace455ff50f6c47c02ff346e67b7315dca8de565482568104a79efd72c5f89"
+        },
+        {
+          "sample_id": "md-cf::U3_H_16_6204_1600::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "61c7364d9837eecc573df8e5dde4a45b397d134b4ac95ca892e68257543a237b"
+        },
+        {
+          "sample_id": "md-cf::U3_H_16_6204_800::second_000039::channel_Data",
+          "all_channel_PSD_sha256": "8665c4c17bc9f071cfe18ef5196e4cab97583379f26ad17c53c82249bd5ae63b"
+        }
+      ]
+    },
+    "KAIST": {
+      "verified_samples": 33,
+      "mean_linear_PSD_sha256": "0dc1ea377e0ec44a4093f71a3d4ffb64d62fc2e32fefbb7704b61e89ff2c740f",
+      "sample_manifest": [
+        {
+          "sample_id": "KAIST|kaist::0Nm_BPFI_03|second=29|all_channels",
+          "all_channel_PSD_sha256": "5f3c3437c2cfbc747e840254c7aaac7fb4149e1d374a410e87df532d192a6c93"
+        },
+        {
+          "sample_id": "KAIST|kaist::0Nm_BPFI_10|second=29|all_channels",
+          "all_channel_PSD_sha256": "630487737b05e475f85f02ab277a19c15f3403130dee9b09f28c6737e88c5f5e"
+        },
+        {
+          "sample_id": "KAIST|kaist::0Nm_BPFI_30|second=29|all_channels",
+          "all_channel_PSD_sha256": "604657c75381fc4c6299d593ef5b5316a544177aff33606377499b551c7ce143"
+        },
+        {
+          "sample_id": "KAIST|kaist::0Nm_BPFO_10|second=29|all_channels",
+          "all_channel_PSD_sha256": "328631d0d1078f4d0793f89418bcf94ff3d28afc2ed232997483abf717b1ca19"
+        },
+        {
+          "sample_id": "KAIST|kaist::0Nm_BPFO_30|second=29|all_channels",
+          "all_channel_PSD_sha256": "f60b1bdfade9cd9edc58d8b525e9c9bd2f4033cc2b81d58df60ad7990fe4805c"
+        },
+        {
+          "sample_id": "KAIST|kaist::0Nm_Misalign_03|second=59|all_channels",
+          "all_channel_PSD_sha256": "0140541ae721513c30f5a41f994777d17ee6150486dc5717f573711eb5836070"
+        },
+        {
+          "sample_id": "KAIST|kaist::0Nm_Misalign_05|second=59|all_channels",
+          "all_channel_PSD_sha256": "831c8c15de000086031e96ad44d47890095ed0c3a2d40d0e080a124545b7cb61"
+        },
+        {
+          "sample_id": "KAIST|kaist::0Nm_Unbalance_0583mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "83978dcf7d4ae63fbf7862f99414a7f0bf533aa778e0bc76540ff90c2b26fd18"
+        },
+        {
+          "sample_id": "KAIST|kaist::0Nm_Unbalance_1169mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "4d17b6deacf0871f7ead586e2f94894b1b2da49a4f9c29ab96c00e570ef0a06e"
+        },
+        {
+          "sample_id": "KAIST|kaist::0Nm_Unbalance_1751mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "9639e221486ea66e8585b7b83e005ed7a978966d21bcb270c2e3205b5fb7c430"
+        },
+        {
+          "sample_id": "KAIST|kaist::0Nm_Unbalance_2239mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "82ae37c18333e1c1c36c05616f87a169e9616c118c694be24c050f99a59bb0be"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_BPFI_03|second=29|all_channels",
+          "all_channel_PSD_sha256": "29de088c6ecd900ee359c515826cda85bd5a795328c7fb9c6c87c48ab329112d"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_BPFO_03|second=29|all_channels",
+          "all_channel_PSD_sha256": "ccfa45429f63843c2912d9d6060a885cf2bc5ffe99bff15759228fc39f64d914"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_BPFO_10|second=29|all_channels",
+          "all_channel_PSD_sha256": "d6f8b2fbebfd19c73d96f40a0761f8dd4db8b8e30ab1a0ef0fac5701548c24e8"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_BPFO_30|second=29|all_channels",
+          "all_channel_PSD_sha256": "4c32ebc8e7978636e4692de7e7f1e68ebc39230720375e86bdbd06e78e7542de"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_Misalign_01|second=59|all_channels",
+          "all_channel_PSD_sha256": "b6e7f34cdbdbee7bb7e7dfc3f948749e46044ce2508f7ff06b93c19613e57f62"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_Misalign_03|second=59|all_channels",
+          "all_channel_PSD_sha256": "0ccd612cc7f955d9e0dc2724aedd52cb0c3360d55e0537523b71923c1a1d7bd1"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_Misalign_05|second=59|all_channels",
+          "all_channel_PSD_sha256": "2073acf8b71d4ca36496758e3b6b627f3ed17f1ec9041ab4e47839dc0367db6a"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_Normal|second=59|all_channels",
+          "all_channel_PSD_sha256": "92d8307f24495327f7d707bca79dcaa32d575298beadff00bcaf8a464771bb3c"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_Unbalalnce_1169mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "9dcbe4cd216f1a381485ad90a2f54ec9967476c38d14b3f620727c08af8bcb49"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_Unbalalnce_2239mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "6234137ef7d416e0c285ab2dc3c60ffce3be907708667c8cb981212df1aa3c33"
+        },
+        {
+          "sample_id": "KAIST|kaist::2Nm_Unbalalnce_3318mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "7989410e50ac3c470f8aea3541b9b52dab9864012af683a4c62cb08dea22a7c9"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_BPFI_03|second=29|all_channels",
+          "all_channel_PSD_sha256": "6617f9dda48a7f9b2e00da11874bec0ef5c940b89d8017e6ec6c8ea69147d9cf"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_BPFI_10|second=29|all_channels",
+          "all_channel_PSD_sha256": "d2bbc64a0a49cd7f7b01ff45747aa616dc7b6ea2b11dfe21e3e60420fa80ee1c"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_BPFI_30|second=29|all_channels",
+          "all_channel_PSD_sha256": "fc249913bb891f083bbdfa73af863d7c0e582c5bb2a2e07b244836e4b37a5753"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_BPFO_03|second=29|all_channels",
+          "all_channel_PSD_sha256": "925f0d4806896500c5d9294f9b336de4c922c722b65ff775de6a01999aab3dc5"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_BPFO_10|second=29|all_channels",
+          "all_channel_PSD_sha256": "0110e22e3e44e10ad56320bfb6d6255beb686f17525b9a4585b58e08b08df08f"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_Misalign_01|second=59|all_channels",
+          "all_channel_PSD_sha256": "32c2318dd23be3165ae345b5fb6046303bb81891434cd55016360443130aaa4a"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_Misalign_05|second=59|all_channels",
+          "all_channel_PSD_sha256": "ee5e811379cecd374e10016c27b9abb020dbf1e118f095c59acb8e790c7a791e"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_Unbalance_0583mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "c7b3ee75c25a26c0c9c8d1af8ce7f67fd22aa86e4269823dc766d5b113620cf5"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_Unbalance_1169mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "ede550b197e52038ce62f9afbd5ca682bac09f024439935185ac4e509523bc25"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_Unbalance_1751mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "cae399d72cd322cfa94b51207df793e312c8ee62bb919eae7c7b9c5c0f40e80d"
+        },
+        {
+          "sample_id": "KAIST|kaist::4Nm_Unbalance_2239mg|second=59|all_channels",
+          "all_channel_PSD_sha256": "d09283af2f0a34be837e0cdbeca8954a06a4cbf3eb0da845de007adef6bececf"
+        }
+      ]
+    }
+  }
+}

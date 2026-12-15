@@ -1,0 +1,41 @@
+{
+  "source_predictions_sha256": {
+    "ISIE_style": [
+      "fa81ad4eadc55f84168448b091840841772a14a6a38554ad08154fbe2a2a7c5d",
+      "9f9d56efb587058f6e6c5de04925cb4f1c925d0323a318627a029e0b9316a287",
+      "ee37c82a0a6e7ebeea6754fa4df9be1227df5ec0e337453c3a6a101cab619448"
+    ],
+    "IG_consensus_spectral5_D15": [
+      "a26318db5c0bd17ca67db885e15937ffdc60dc5c4dc5718d562300f37499b416",
+      "6d744eab8aed1120e0ee054c6828fe1a1b9de201bc9da37e9e92bca401add368",
+      "153c014658a08ac00786ca7210c6fdaef827daa434df7b43e1ee6625daba150c"
+    ],
+    "Fisher_spectral5_D15": [
+      "eda9d7aa9ff5533dfcd3cafe68e7a96bac4012c279f93a76b47ac596e0cc86e6",
+      "e7308e28c2bde43914c25255d86eed094d7399c3e985702b9118f6767d337c55",
+      "30be9932cf1e067deac863ee568c1004e24eeb20b58f69f5402c9b51b8b9e614"
+    ],
+    "uniform_spectral5_D15": [
+      "d5cce001648f197ccf0e61fb47f2b606e414e3eb56c06e7d120620e74ff16dbd",
+      "9b0e9dbaf4752c3675d12075eded97974af8983291552a9273fbfa4818dd22a3",
+      "298c8c943ee11d2185cb4c19cee2806ba06de73187755685240ab044fe04eac0"
+    ],
+    "uniform_spectral5_D40": [
+      "9216d9c991d4d997e1d8b5e9bce1541faf7029d0c0ecdd1341b9f36108f5f48c",
+      "240e39513bfcbd9c70479738435e2b4028b87ef65e72fd757e8992743b592072",
+      "1b33ee4e3ecd0de46d67f15ab812126f620c220a0d9836ea77bb455acafcf629"
+    ],
+    "uniform_spectral5_D160": [
+      "ce9a8cb49ddd4f8944e12f9edcfd3f5d0114ae405909ddd78e27daa7e9aafa06",
+      "0d5609e7dfc4e990e409b1ef808cff7da1c6a8e721383768ef0286a7e0f6e246",
+      "286055552ff68882dc05a0c4753c21fa3de9d2c7e4846c34f5c2a33eea13788a"
+    ]
+  },
+  "source_feasibility_sha256": "22b89e025ff0167309c78d55e273c8bcd47032f3462b48bb3c647cfc87e1c734",
+  "torch": "2.13.0+cu130",
+  "numpy": "2.3.5",
+  "scipy": "1.18.0",
+  "scikit_learn": "1.7.2",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "classification": "Both pipelines retrained on the rebuilt 64-group CWRU corpus. All six pooled results match Table XIV at two decimals."
+}

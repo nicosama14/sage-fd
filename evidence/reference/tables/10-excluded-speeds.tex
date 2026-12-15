@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Leave-one-speed-out transfer on MD-CF at a fixed 10-variable budget.}
+\label{tab:excluded_speeds}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}ccccc@{}}
+\toprule
+\textbf{Excluded Test RPM} & \textbf{IG (SAGE-FD)} & \textbf{Fisher Max-Pair} & \textbf{Ridge} & \textbf{Uniform} \\
+\midrule
+600 & \textbf{76.33} & 74.50 & 73.89 & 74.53 \\
+800 & \textbf{92.81} & 90.79 & 89.17 & 84.02 \\
+1000 & \textbf{97.52} & 91.40 & 84.22 & 86.19 \\
+1200 & \textbf{90.32} & 87.71 & 75.01 & 88.25 \\
+1400 & \textbf{94.03} & 90.51 & 90.60 & 81.95 \\
+1600 & 79.45 & \textbf{84.31} & 80.22 & 83.85 \\
+\midrule
+\textbf{Pooled (66 Acq.)} & \textbf{88.58} & 87.13 & 83.12 & 84.13 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+{\scriptsize\raggedright Test Macro-F1 (\%) when each rotational speed (11 test acquisitions) is excluded from training (42 acquisitions) and validation (13 acquisitions). Shaft RPM is never provided as an input feature.\par}
+\end{table}

@@ -1,0 +1,72 @@
+{
+  "folds": 3,
+  "validation_fraction": 0.25,
+  "datasets": {
+    "KAIST": {
+      "split_seeds": [
+        30711,
+        30712,
+        30713,
+        30721,
+        30722,
+        30723
+      ]
+    },
+    "MAFAULDA": {
+      "split_seeds": [
+        30811,
+        30812,
+        30813,
+        30821,
+        30822,
+        30823
+      ]
+    }
+  },
+  "MAFAULDA": {
+    "sensor_counts": [
+      1,
+      2,
+      3,
+      6
+    ],
+    "regions_per_sensor": 2,
+    "frequency_templates": [
+      "uniform",
+      "guided"
+    ],
+    "families": [
+      "spectral5",
+      "micro5"
+    ],
+    "recipe": "N0A0",
+    "wrapper_counts": [
+      1,
+      2,
+      3
+    ]
+  },
+  "KAIST": {
+    "regions": 2,
+    "window_bins": 32,
+    "coverage": [
+      "local",
+      "full"
+    ],
+    "families": [
+      "spectral5",
+      "micro5"
+    ],
+    "local_recipes": [
+      "N0A0",
+      "N1A0",
+      "N0A1",
+      "N1A1"
+    ],
+    "full_recipe": "N0A0",
+    "features": 40,
+    "sensors": 4
+  },
+  "bootstrap_draws": 2000,
+  "permutation_seed": 30730
+}

@@ -1,0 +1,84 @@
+{
+  "teacher_campaign": {
+    "variant": "cwru_teacher_campaign",
+    "fresh_directory": "teachers",
+    "C": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "teacher_seeds": [
+      1732,
+      1733,
+      1734
+    ],
+    "split_seeds": [
+      28101,
+      28102,
+      28103
+    ],
+    "execution_repetitions": 1,
+    "outer_folds": 3,
+    "inner_validation_fraction": 0.25,
+    "threads": 4,
+    "teacher": {
+      "epochs": 30,
+      "patience": 8,
+      "batch_size": 32,
+      "learning_rate": 0.001,
+      "channels": [
+        8,
+        16,
+        32
+      ],
+      "frequency_cells": 32,
+      "hidden": 64,
+      "dropout": 0.1
+    },
+    "selection": "SAGE-FD baseline and extension rules from selection.py; micro5 C first selected by nominal VAL then smaller C; control recipes selected by VAL only",
+    "status": "Full candidate library with local micro5 boundary evaluation"
+  },
+  "resolution": {
+    "variant": "cwru_equal_budget_resolution",
+    "source_directory": "teachers",
+    "destination_directory": "resolution",
+    "teacher_seeds": [
+      1732,
+      1733,
+      1734
+    ],
+    "C": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "region_counts": [
+      3,
+      4,
+      8,
+      16,
+      32
+    ],
+    "families": [
+      "spectral5",
+      "micro5"
+    ],
+    "selectors": [
+      "uniform",
+      "IG_consensus",
+      "Fisher",
+      "permuted_consensus"
+    ],
+    "permutation_seed": 28101,
+    "compact_margin": 0.01,
+    "selection": "C and feature family/resolution chosen with nominal VAL; all three partitions frozen before TEST",
+    "scope": "Shared teacher and acquisition partitions at matched feature budgets under full spectral coverage"
+  },
+  "native_methods": [
+    "IG_consensus_spectral5_D15",
+    "Fisher_spectral5_D15",
+    "uniform_spectral5_D15",
+    "uniform_spectral5_D40",
+    "uniform_spectral5_D160"
+  ]
+}

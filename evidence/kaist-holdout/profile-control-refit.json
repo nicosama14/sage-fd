@@ -1,0 +1,101 @@
+{
+  "results": {
+    "Fisher": {
+      "archived_percent": [
+        68.1289,
+        67.0588,
+        70.6122,
+        66.1151
+      ],
+      "refit_percent": [
+        68.86637443028421,
+        67.75845918344034,
+        71.2,
+        67.853761497408
+      ],
+      "matches_display_precision": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "geometry": [
+        [
+          616,
+          648
+        ],
+        [
+          4458,
+          4490
+        ]
+      ],
+      "C": 10.0,
+      "profile": "Recovered normalized TRAIN cohort"
+    },
+    "input_magnitude": {
+      "archived_percent": [
+        66.9263,
+        65.8415,
+        70.0,
+        70.0
+      ],
+      "refit_percent": [
+        70.41095890410959,
+        69.7054698457223,
+        72.46653919694073,
+        71.20648012749947
+      ],
+      "matches_display_precision": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "geometry": [
+        [
+          707,
+          739
+        ],
+        [
+          1024,
+          1056
+        ]
+      ],
+      "C": 10.0,
+      "profile": "Recovered normalized TRAIN cohort"
+    },
+    "permuted_IG": {
+      "archived_percent": [
+        65.597,
+        64.8215,
+        71.2575,
+        70.5664
+      ],
+      "refit_percent": [
+        50.98275242544018,
+        50.403636864581905,
+        69.27358406686228,
+        68.19823139277818
+      ],
+      "matches_display_precision": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "geometry": [
+        [
+          1134,
+          1166
+        ],
+        [
+          4411,
+          4443
+        ]
+      ],
+      "C": 10.0,
+      "profile": "Permutation of the newly trained guide"
+    }
+  },
+  "source": "New TRAIN profile reconstruction under the known holdout; archival profiles unavailable."
+}

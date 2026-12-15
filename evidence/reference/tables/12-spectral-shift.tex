@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{KAIST 40-variable predictors under synthetic spectral translations ($0, \pm 6, \pm 8$\,Hz).}
+\label{tab:spectral_shift}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{\textbf{Nominal VAL Selection}} & \multicolumn{2}{c}{\textbf{Minimum VAL Selection}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+\textbf{Selector} & \textbf{0 Hz} & \textbf{Worst Case} & \textbf{0 Hz} & \textbf{Worst Case} \\
+\midrule
+\textbf{IG portfolio (SAGE-FD)} & 75.36 & 63.74 & 76.15 & \textbf{70.25} \\
+IG consensus & 74.12 & 64.19 & 74.07 & 67.02 \\
+Ridge portfolio & 80.99 & 50.13 & 79.32 & 64.50 \\
+Ridge windows & 80.67 & 55.40 & \textbf{80.48} & 64.63 \\
+Conventional portfolio & \textbf{81.11} & 50.36 & 79.54 & 62.95 \\
+Fisher portfolio & 71.67 & 61.68 & 71.63 & 64.75 \\
+Input magnitude & 70.14 & 52.27 & 71.22 & 64.17 \\
+Uniform bands & 69.08 & \textbf{65.44} & 69.74 & 67.88 \\
+Untrained-CNN IG (Null) & 74.85 & 51.32 & 77.11 & 61.53 \\
+Permuted IG (Null) & 70.29 & 59.23 & 69.76 & 61.34 \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+{\scriptsize\raggedright Mean pooled test Macro-F1 (\%) over six repetitions ($D=40$) when test spectra are translated by $0, \pm 6, \pm 8$\,Hz with measurement coordinates and classifier weights held fixed. Worst case denotes the mean across repetitions of the worst-case pooled score over the five shifts. Across individual teacher seeds (1732--1734), minimum-VAL IG achieves 69.30--70.65\% worst-case Macro-F1 versus 56.50--65.69\% for paired untrained seeds.\par}
+\end{table}

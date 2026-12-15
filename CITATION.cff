@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the exact version and the associated manuscript when available."
+type: software
+title: "SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery"
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Salguero España
+    given-names: Nicolas
+  - family-names: Mohandes
+    given-names: Mohamed
+  - family-names: Al-Shaikhi
+    given-names: Ali
+  - family-names: Shinwari
+    given-names: Mohammad Waleed

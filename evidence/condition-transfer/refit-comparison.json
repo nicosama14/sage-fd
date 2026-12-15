@@ -1,0 +1,306 @@
+{
+  "excluded_speeds": {
+    "IG": {
+      "per_speed": [
+        {
+          "rpm": 600,
+          "paper_percent": 76.33,
+          "refit_percent": 76.3336006322718,
+          "match": true
+        },
+        {
+          "rpm": 800,
+          "paper_percent": 92.81,
+          "refit_percent": 92.8066320201095,
+          "match": true
+        },
+        {
+          "rpm": 1000,
+          "paper_percent": 97.52,
+          "refit_percent": 97.52188043931466,
+          "match": true
+        },
+        {
+          "rpm": 1200,
+          "paper_percent": 90.32,
+          "refit_percent": 90.31840859604165,
+          "match": true
+        },
+        {
+          "rpm": 1400,
+          "paper_percent": 94.03,
+          "refit_percent": 94.02848210138212,
+          "match": true
+        },
+        {
+          "rpm": 1600,
+          "paper_percent": 79.45,
+          "refit_percent": 79.4516274075613,
+          "match": true
+        }
+      ],
+      "pooled": {
+        "paper": 88.58,
+        "refit": 88.57585422703968,
+        "match": true
+      }
+    },
+    "Fisher": {
+      "per_speed": [
+        {
+          "rpm": 600,
+          "paper_percent": 74.5,
+          "refit_percent": 74.50157054875072,
+          "match": true
+        },
+        {
+          "rpm": 800,
+          "paper_percent": 90.79,
+          "refit_percent": 90.78882939072513,
+          "match": true
+        },
+        {
+          "rpm": 1000,
+          "paper_percent": 91.4,
+          "refit_percent": 91.40184373950608,
+          "match": true
+        },
+        {
+          "rpm": 1200,
+          "paper_percent": 87.71,
+          "refit_percent": 87.71473672883687,
+          "match": true
+        },
+        {
+          "rpm": 1400,
+          "paper_percent": 90.51,
+          "refit_percent": 90.5120199251076,
+          "match": true
+        },
+        {
+          "rpm": 1600,
+          "paper_percent": 84.31,
+          "refit_percent": 84.30949263896937,
+          "match": true
+        }
+      ],
+      "pooled": {
+        "paper": 87.13,
+        "refit": 87.13090546852527,
+        "match": true
+      }
+    },
+    "Ridge": {
+      "per_speed": [
+        {
+          "rpm": 600,
+          "paper_percent": 73.89,
+          "refit_percent": 73.88599136959037,
+          "match": true
+        },
+        {
+          "rpm": 800,
+          "paper_percent": 89.17,
+          "refit_percent": 89.17469487933974,
+          "match": true
+        },
+        {
+          "rpm": 1000,
+          "paper_percent": 84.22,
+          "refit_percent": 84.22078005546136,
+          "match": true
+        },
+        {
+          "rpm": 1200,
+          "paper_percent": 75.01,
+          "refit_percent": 75.946169362335,
+          "match": false
+        },
+        {
+          "rpm": 1400,
+          "paper_percent": 90.6,
+          "refit_percent": 90.60067609931167,
+          "match": true
+        },
+        {
+          "rpm": 1600,
+          "paper_percent": 80.22,
+          "refit_percent": 80.28707364722514,
+          "match": false
+        }
+      ],
+      "pooled": {
+        "paper": 83.12,
+        "refit": 83.22267203581416,
+        "match": false
+      }
+    },
+    "Uniform": {
+      "per_speed": [
+        {
+          "rpm": 600,
+          "paper_percent": 74.53,
+          "refit_percent": 74.53247943941793,
+          "match": true
+        },
+        {
+          "rpm": 800,
+          "paper_percent": 84.02,
+          "refit_percent": 84.02321134546102,
+          "match": true
+        },
+        {
+          "rpm": 1000,
+          "paper_percent": 86.19,
+          "refit_percent": 86.19241702251385,
+          "match": true
+        },
+        {
+          "rpm": 1200,
+          "paper_percent": 88.25,
+          "refit_percent": 88.24536317062886,
+          "match": true
+        },
+        {
+          "rpm": 1400,
+          "paper_percent": 81.95,
+          "refit_percent": 81.95138231086935,
+          "match": true
+        },
+        {
+          "rpm": 1600,
+          "paper_percent": 83.85,
+          "refit_percent": 83.60633479250727,
+          "match": false
+        }
+      ],
+      "pooled": {
+        "paper": 84.13,
+        "refit": 84.10928412207763,
+        "match": false
+      }
+    }
+  },
+  "excluded_loads": {
+    "guided_fixed_budget__nominal": {
+      "paper_percent": [
+        70.65,
+        70.78,
+        74.47,
+        73.85
+      ],
+      "refit_percent": [
+        70.64674758792407,
+        70.78071521762557,
+        74.47076896871963,
+        73.85180454522613
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "Ridge__best_nominal": {
+      "paper_percent": [
+        57.85,
+        71.39,
+        85.32,
+        73.69
+      ],
+      "refit_percent": [
+        57.850074569415874,
+        71.39427744154727,
+        85.31593008248343,
+        73.68834384361669
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "Fisher_cohort__best_nominal": {
+      "paper_percent": [
+        69.57,
+        59.93,
+        65.05,
+        65.61
+      ],
+      "refit_percent": [
+        69.35912744326684,
+        59.95216911669369,
+        65.38461538461539,
+        65.73637942141414
+      ],
+      "match": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "Fisher_acquisition_mean__best_nominal": {
+      "paper_percent": [
+        68.8,
+        74.39,
+        45.55,
+        62.28
+      ],
+      "refit_percent": [
+        68.79980077279433,
+        74.39359013119477,
+        45.53714737621627,
+        62.28197424345559
+      ],
+      "match": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    "uniform__best_nominal": {
+      "paper_percent": [
+        69.19,
+        76.23,
+        65.38,
+        71.72
+      ],
+      "refit_percent": [
+        69.19131539055037,
+        76.22884675407148,
+        65.38461538461539,
+        71.71690342065817
+      ],
+      "match": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "permuted_consensus__best_nominal": {
+      "paper_percent": [
+        73.0,
+        75.65,
+        43.52,
+        64.24
+      ],
+      "refit_percent": [
+        72.99690235366887,
+        75.67877243255052,
+        43.43325481231618,
+        64.19506795757758
+      ],
+      "match": [
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  }
+}

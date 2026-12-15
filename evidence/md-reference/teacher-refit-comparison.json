@@ -1,0 +1,59 @@
+{
+  "dataset": "MD-CF",
+  "roles_recovery": "UNIQUE_ARCHIVE_COMPATIBLE_ASSIGNMENT",
+  "training_lock_sha256": "eea781a95706c87b440c107619a58e980fecea119e1ea3b5eb1fc034e9f87a02",
+  "results": {
+    "1732": {
+      "manuscript_percent": [
+        87.5608,
+        67.1274
+      ],
+      "refit_percent": [
+        85.01814040542881,
+        59.21188591183418
+      ],
+      "agreement_at_archived_precision": [
+        false,
+        false
+      ],
+      "manuscript_chosen_epoch": 8,
+      "refit_chosen_epoch": 7,
+      "IG_completeness_passed": true
+    },
+    "1733": {
+      "manuscript_percent": [
+        72.2448,
+        73.9625
+      ],
+      "refit_percent": [
+        74.75426380937776,
+        80.8912419011165
+      ],
+      "agreement_at_archived_precision": [
+        false,
+        false
+      ],
+      "manuscript_chosen_epoch": 15,
+      "refit_chosen_epoch": 7,
+      "IG_completeness_passed": true
+    },
+    "1734": {
+      "manuscript_percent": [
+        58.8294,
+        68.2862
+      ],
+      "refit_percent": [
+        66.50366469286809,
+        64.6181393239134
+      ],
+      "agreement_at_archived_precision": [
+        false,
+        false
+      ],
+      "manuscript_chosen_epoch": 3,
+      "refit_chosen_epoch": 7,
+      "IG_completeness_passed": true
+    }
+  },
+  "scope": "New training under the recorded architecture and grouped roles, original checkpoint bytes unavailable."
+}

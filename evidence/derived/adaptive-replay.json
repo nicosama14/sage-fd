@@ -1,0 +1,433 @@
+{
+  "source": {
+    "audit_sha256": "58989f29524c8e173a3f03ffb7ab971c30cab4d551ff15579ae7d2539226e98f",
+    "summary_sha256": "fb9491fce00930cee74a23beb2aee3003345b96c38d86a7c0779be1bf8004ff9"
+  },
+  "table_9": {
+    "MD-CF": {
+      "macro_f1": {
+        "SAGE_stage1": {
+          "manuscript_percent": 78.61,
+          "reconstructed_percent": 78.6086000004572,
+          "delta_pp": -0.0013999995427980139,
+          "agrees_at_display_precision": true
+        },
+        "SAGE_two_stage": {
+          "manuscript_percent": 80.41,
+          "reconstructed_percent": 80.40634977735887,
+          "delta_pp": -0.003650222641127243,
+          "agrees_at_display_precision": true
+        },
+        "uniform_two_stage": {
+          "manuscript_percent": 83.13,
+          "reconstructed_percent": 83.12951598919929,
+          "delta_pp": -0.0004840108007044819,
+          "agrees_at_display_precision": true
+        }
+      },
+      "manuscript_dimension_min_median_max": [
+        10,
+        20,
+        20
+      ],
+      "regenerated_dimension_min_median_max": [
+        10.0,
+        20.0,
+        20.0
+      ],
+      "manuscript_guided_folds": 6,
+      "regenerated_guided_folds": 6,
+      "total_folds": 9
+    },
+    "KAIST": {
+      "macro_f1": {
+        "SAGE_stage1": {
+          "manuscript_percent": 76.48,
+          "reconstructed_percent": 76.48300006115515,
+          "delta_pp": 0.0030000611551486145,
+          "agrees_at_display_precision": true
+        },
+        "SAGE_two_stage": {
+          "manuscript_percent": 77.75,
+          "reconstructed_percent": 77.74689392822546,
+          "delta_pp": -0.003106071774539032,
+          "agrees_at_display_precision": true
+        },
+        "uniform_two_stage": {
+          "manuscript_percent": 70.04,
+          "reconstructed_percent": 70.03512406189559,
+          "delta_pp": -0.00487593810441922,
+          "agrees_at_display_precision": true
+        }
+      },
+      "manuscript_dimension_min_median_max": [
+        10,
+        40,
+        80
+      ],
+      "regenerated_dimension_min_median_max": [
+        10.0,
+        40.0,
+        80.0
+      ],
+      "manuscript_guided_folds": 17,
+      "regenerated_guided_folds": 17,
+      "total_folds": 18
+    },
+    "MAFAULDA": {
+      "macro_f1": {
+        "SAGE_stage1": {
+          "manuscript_percent": 99.73,
+          "reconstructed_percent": 99.72969440075046,
+          "delta_pp": -0.0003055992495433202,
+          "agrees_at_display_precision": true
+        },
+        "SAGE_two_stage": {
+          "manuscript_percent": 99.73,
+          "reconstructed_percent": 99.72969440075046,
+          "delta_pp": -0.0003055992495433202,
+          "agrees_at_display_precision": true
+        },
+        "uniform_two_stage": {
+          "manuscript_percent": 99.88,
+          "reconstructed_percent": 99.87909995837438,
+          "delta_pp": -0.0009000416256128574,
+          "agrees_at_display_precision": true
+        }
+      },
+      "manuscript_dimension_min_median_max": [
+        20,
+        20,
+        60
+      ],
+      "regenerated_dimension_min_median_max": [
+        20.0,
+        20.0,
+        60.0
+      ],
+      "manuscript_guided_folds": 12,
+      "regenerated_guided_folds": 12,
+      "total_folds": 18
+    }
+  },
+  "OOF_percent_by_seed": {
+    "MD-CF": {
+      "30611": {
+        "SAGE_stage1": 75.76494419050667,
+        "SAGE_two_stage": 68.9859741547955,
+        "uniform_two_stage": 74.29084876417397
+      },
+      "30612": {
+        "SAGE_stage1": 82.2631348916821,
+        "SAGE_two_stage": 86.98009624887104,
+        "uniform_two_stage": 87.90011055128579
+      },
+      "30613": {
+        "SAGE_stage1": 77.79772091918288,
+        "SAGE_two_stage": 85.25297892841004,
+        "uniform_two_stage": 87.19758865213811
+      }
+    },
+    "KAIST": {
+      "30711": {
+        "SAGE_stage1": 77.56758899379206,
+        "SAGE_two_stage": 77.56758899379206,
+        "uniform_two_stage": 67.77482823706646
+      },
+      "30712": {
+        "SAGE_stage1": 70.63465310457512,
+        "SAGE_two_stage": 75.29343802513438,
+        "uniform_two_stage": 69.94151225957495
+      },
+      "30713": {
+        "SAGE_stage1": 75.55738375602112,
+        "SAGE_two_stage": 75.55738375602112,
+        "uniform_two_stage": 71.4879709487063
+      },
+      "30721": {
+        "SAGE_stage1": 76.56594089219118,
+        "SAGE_two_stage": 76.56594089219118,
+        "uniform_two_stage": 71.98350995053735
+      },
+      "30722": {
+        "SAGE_stage1": 87.71361898160238,
+        "SAGE_two_stage": 89.84747078272332,
+        "uniform_two_stage": 69.27213923991089
+      },
+      "30723": {
+        "SAGE_stage1": 70.85881463874895,
+        "SAGE_two_stage": 71.6495411194907,
+        "uniform_two_stage": 69.7507837355776
+      }
+    },
+    "MAFAULDA": {
+      "30811": {
+        "SAGE_stage1": 99.79626305530168,
+        "SAGE_two_stage": 99.79626305530168,
+        "uniform_two_stage": 100.0
+      },
+      "30812": {
+        "SAGE_stage1": 99.64384245703309,
+        "SAGE_two_stage": 99.64384245703309,
+        "uniform_two_stage": 99.69542644935268
+      },
+      "30813": {
+        "SAGE_stage1": 99.74567545092309,
+        "SAGE_two_stage": 99.74567545092309,
+        "uniform_two_stage": 99.97966314108791
+      },
+      "30821": {
+        "SAGE_stage1": 99.72323946637967,
+        "SAGE_two_stage": 99.72323946637967,
+        "uniform_two_stage": 99.97966314108791
+      },
+      "30822": {
+        "SAGE_stage1": 99.56385667372305,
+        "SAGE_two_stage": 99.56385667372305,
+        "uniform_two_stage": 99.96615849437251
+      },
+      "30823": {
+        "SAGE_stage1": 99.9052893011422,
+        "SAGE_two_stage": 99.9052893011422,
+        "uniform_two_stage": 99.65368852434531
+      }
+    }
+  },
+  "paired_intervals": {
+    "MD-CF__SAGE_vs_SAGE_stage1": {
+      "draws": 2000,
+      "seed": 30621,
+      "repetitions": 3,
+      "acquisitions": 66,
+      "difference_95pct": [
+        -0.05163126843444609,
+        0.09651867812463691
+      ],
+      "first_mean_95pct": [
+        0.7408582061097505,
+        0.8608518130609589
+      ],
+      "second_mean_95pct": [
+        0.6996537829533978,
+        0.8554137302292792
+      ],
+      "conditional_on": "Frozen out-of-fold fits and observed acquisition population; shared acquisition weights across repetitions.",
+      "excluded": "New physical populations, fresh fitting and arbitrary new split selection. Repetitions do not create new acquisition samples.",
+      "execution": {
+        "policy": "Unchanged acquisition multinomial draws, confusion tables, macro-F1 and quantiles. Nonnegative integer count contraction uses float64 BLAS only after a conservative exact-integer bound.",
+        "maximum_count_bound": 5280,
+        "code_sha256": "be06be43f34f9994cffd1fc1ffed9a1887ef11687d9d85c835c50402b0bb608a",
+        "definition_code_sha256": "a44f83b0288e9b09e8a1b40c976f77db002957f9ec3f86d05a69c019a801f459"
+      }
+    },
+    "MD-CF__SAGE_vs_uniform_two_stage": {
+      "draws": 2000,
+      "seed": 30621,
+      "repetitions": 3,
+      "acquisitions": 66,
+      "difference_95pct": [
+        -0.048844427902115774,
+        -0.008107936872146518
+      ],
+      "first_mean_95pct": [
+        0.7408582061097505,
+        0.8608518130609589
+      ],
+      "second_mean_95pct": [
+        0.7663741550968961,
+        0.886068797229909
+      ],
+      "conditional_on": "Frozen out-of-fold fits and observed acquisition population; shared acquisition weights across repetitions.",
+      "excluded": "New physical populations, fresh fitting and arbitrary new split selection. Repetitions do not create new acquisition samples.",
+      "execution": {
+        "policy": "Unchanged acquisition multinomial draws, confusion tables, macro-F1 and quantiles. Nonnegative integer count contraction uses float64 BLAS only after a conservative exact-integer bound.",
+        "maximum_count_bound": 5280,
+        "code_sha256": "be06be43f34f9994cffd1fc1ffed9a1887ef11687d9d85c835c50402b0bb608a",
+        "definition_code_sha256": "a44f83b0288e9b09e8a1b40c976f77db002957f9ec3f86d05a69c019a801f459"
+      }
+    },
+    "MD-CF__SAGE_vs_uniform_nominal_best": {
+      "draws": 2000,
+      "seed": 30621,
+      "repetitions": 3,
+      "acquisitions": 66,
+      "difference_95pct": [
+        -0.053006789285863394,
+        -0.011037680560513774
+      ],
+      "first_mean_95pct": [
+        0.7408582061097505,
+        0.8608518130609589
+      ],
+      "second_mean_95pct": [
+        0.7706900090407479,
+        0.8890059611711568
+      ],
+      "conditional_on": "Frozen out-of-fold fits and observed acquisition population; shared acquisition weights across repetitions.",
+      "excluded": "New physical populations, fresh fitting and arbitrary new split selection. Repetitions do not create new acquisition samples.",
+      "execution": {
+        "policy": "Unchanged acquisition multinomial draws, confusion tables, macro-F1 and quantiles. Nonnegative integer count contraction uses float64 BLAS only after a conservative exact-integer bound.",
+        "maximum_count_bound": 5280,
+        "code_sha256": "be06be43f34f9994cffd1fc1ffed9a1887ef11687d9d85c835c50402b0bb608a",
+        "definition_code_sha256": "a44f83b0288e9b09e8a1b40c976f77db002957f9ec3f86d05a69c019a801f459"
+      }
+    },
+    "KAIST__SAGE_vs_SAGE_stage1": {
+      "draws": 2000,
+      "seed": 30621,
+      "repetitions": 6,
+      "acquisitions": 45,
+      "difference_95pct": [
+        0.0010315162267867772,
+        0.02762259585400631
+      ],
+      "first_mean_95pct": [
+        0.7420717530275658,
+        0.809837216978964
+      ],
+      "second_mean_95pct": [
+        0.725252879805836,
+        0.8006092946471471
+      ],
+      "conditional_on": "Frozen out-of-fold fits and observed acquisition population; shared acquisition weights across repetitions.",
+      "excluded": "New physical populations, fresh fitting and arbitrary new split selection. Repetitions do not create new acquisition samples.",
+      "execution": {
+        "policy": "Unchanged acquisition multinomial draws, confusion tables, macro-F1 and quantiles. Nonnegative integer count contraction uses float64 BLAS only after a conservative exact-integer bound.",
+        "maximum_count_bound": 13500,
+        "code_sha256": "be06be43f34f9994cffd1fc1ffed9a1887ef11687d9d85c835c50402b0bb608a",
+        "definition_code_sha256": "a44f83b0288e9b09e8a1b40c976f77db002957f9ec3f86d05a69c019a801f459"
+      }
+    },
+    "KAIST__SAGE_vs_uniform_two_stage": {
+      "draws": 2000,
+      "seed": 30621,
+      "repetitions": 6,
+      "acquisitions": 45,
+      "difference_95pct": [
+        0.03285731985464044,
+        0.12393740621392911
+      ],
+      "first_mean_95pct": [
+        0.7420717530275658,
+        0.809837216978964
+      ],
+      "second_mean_95pct": [
+        0.6420660680583892,
+        0.741482015705712
+      ],
+      "conditional_on": "Frozen out-of-fold fits and observed acquisition population; shared acquisition weights across repetitions.",
+      "excluded": "New physical populations, fresh fitting and arbitrary new split selection. Repetitions do not create new acquisition samples.",
+      "execution": {
+        "policy": "Unchanged acquisition multinomial draws, confusion tables, macro-F1 and quantiles. Nonnegative integer count contraction uses float64 BLAS only after a conservative exact-integer bound.",
+        "maximum_count_bound": 13500,
+        "code_sha256": "be06be43f34f9994cffd1fc1ffed9a1887ef11687d9d85c835c50402b0bb608a",
+        "definition_code_sha256": "a44f83b0288e9b09e8a1b40c976f77db002957f9ec3f86d05a69c019a801f459"
+      }
+    },
+    "KAIST__SAGE_vs_uniform_nominal_best": {
+      "draws": 2000,
+      "seed": 30621,
+      "repetitions": 6,
+      "acquisitions": 45,
+      "difference_95pct": [
+        0.027978039821781594,
+        0.1144894613590253
+      ],
+      "first_mean_95pct": [
+        0.7420717530275658,
+        0.809837216978964
+      ],
+      "second_mean_95pct": [
+        0.6482905579195078,
+        0.747985408855027
+      ],
+      "conditional_on": "Frozen out-of-fold fits and observed acquisition population; shared acquisition weights across repetitions.",
+      "excluded": "New physical populations, fresh fitting and arbitrary new split selection. Repetitions do not create new acquisition samples.",
+      "execution": {
+        "policy": "Unchanged acquisition multinomial draws, confusion tables, macro-F1 and quantiles. Nonnegative integer count contraction uses float64 BLAS only after a conservative exact-integer bound.",
+        "maximum_count_bound": 13500,
+        "code_sha256": "be06be43f34f9994cffd1fc1ffed9a1887ef11687d9d85c835c50402b0bb608a",
+        "definition_code_sha256": "a44f83b0288e9b09e8a1b40c976f77db002957f9ec3f86d05a69c019a801f459"
+      }
+    },
+    "MAFAULDA__SAGE_vs_SAGE_stage1": {
+      "draws": 2000,
+      "seed": 30621,
+      "repetitions": 6,
+      "acquisitions": 1175,
+      "difference_95pct": [
+        0.0,
+        0.0
+      ],
+      "first_mean_95pct": [
+        0.9935960063749191,
+        0.9996904418046456
+      ],
+      "second_mean_95pct": [
+        0.9935960063749191,
+        0.9996904418046456
+      ],
+      "conditional_on": "Frozen out-of-fold fits and observed acquisition population; shared acquisition weights across repetitions.",
+      "excluded": "New physical populations, fresh fitting and arbitrary new split selection. Repetitions do not create new acquisition samples.",
+      "execution": {
+        "policy": "Unchanged acquisition multinomial draws, confusion tables, macro-F1 and quantiles. Nonnegative integer count contraction uses float64 BLAS only after a conservative exact-integer bound.",
+        "maximum_count_bound": 5875,
+        "code_sha256": "be06be43f34f9994cffd1fc1ffed9a1887ef11687d9d85c835c50402b0bb608a",
+        "definition_code_sha256": "a44f83b0288e9b09e8a1b40c976f77db002957f9ec3f86d05a69c019a801f459"
+      }
+    },
+    "MAFAULDA__SAGE_vs_uniform_two_stage": {
+      "draws": 2000,
+      "seed": 30621,
+      "repetitions": 6,
+      "acquisitions": 1175,
+      "difference_95pct": [
+        -0.005352211021943648,
+        0.0015943112757966446
+      ],
+      "first_mean_95pct": [
+        0.9935960063749191,
+        0.9996904418046456
+      ],
+      "second_mean_95pct": [
+        0.996926294501043,
+        0.999932210470293
+      ],
+      "conditional_on": "Frozen out-of-fold fits and observed acquisition population; shared acquisition weights across repetitions.",
+      "excluded": "New physical populations, fresh fitting and arbitrary new split selection. Repetitions do not create new acquisition samples.",
+      "execution": {
+        "policy": "Unchanged acquisition multinomial draws, confusion tables, macro-F1 and quantiles. Nonnegative integer count contraction uses float64 BLAS only after a conservative exact-integer bound.",
+        "maximum_count_bound": 5875,
+        "code_sha256": "be06be43f34f9994cffd1fc1ffed9a1887ef11687d9d85c835c50402b0bb608a",
+        "definition_code_sha256": "a44f83b0288e9b09e8a1b40c976f77db002957f9ec3f86d05a69c019a801f459"
+      }
+    },
+    "MAFAULDA__SAGE_vs_uniform_nominal_best": {
+      "draws": 2000,
+      "seed": 30621,
+      "repetitions": 6,
+      "acquisitions": 1175,
+      "difference_95pct": [
+        -0.00556046746531576,
+        0.0019829989783555586
+      ],
+      "first_mean_95pct": [
+        0.9935960063749191,
+        0.9996904418046456
+      ],
+      "second_mean_95pct": [
+        0.9966720884591688,
+        1.0
+      ],
+      "conditional_on": "Frozen out-of-fold fits and observed acquisition population; shared acquisition weights across repetitions.",
+      "excluded": "New physical populations, fresh fitting and arbitrary new split selection. Repetitions do not create new acquisition samples.",
+      "execution": {
+        "policy": "Unchanged acquisition multinomial draws, confusion tables, macro-F1 and quantiles. Nonnegative integer count contraction uses float64 BLAS only after a conservative exact-integer bound.",
+        "maximum_count_bound": 5875,
+        "code_sha256": "be06be43f34f9994cffd1fc1ffed9a1887ef11687d9d85c835c50402b0bb608a",
+        "definition_code_sha256": "a44f83b0288e9b09e8a1b40c976f77db002957f9ec3f86d05a69c019a801f459"
+      }
+    }
+  },
+  "manuscript_sha256": "4b782db9101e7d0e47cc812e14e06a9058eb4f2385a122e1e1005958b64df336"
+}

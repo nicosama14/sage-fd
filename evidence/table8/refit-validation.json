@@ -1,0 +1,150 @@
+{
+  "status": "ALL_TABLE_VIII_MODELS_RETRAINED",
+  "datasets": {
+    "MD-CF": {
+      "base": {
+        "sources": {
+          "previous_predictions_sha256": "ba3abba5f8f4cbf474e5a3284a2437f2f2b1b7a3e5671128da256d73bb186376",
+          "regenerated_predictions_sha256": "ba3abba5f8f4cbf474e5a3284a2437f2f2b1b7a3e5671128da256d73bb186376"
+        },
+        "probabilities": {
+          "full_psd_l1": {
+            "argmax_matches": 31680,
+            "max_probability_abs_error": 0.0
+          },
+          "log_spaced": {
+            "argmax_matches": 31680,
+            "max_probability_abs_error": 0.0
+          },
+          "full_uniform": {
+            "argmax_matches": 31680,
+            "max_probability_abs_error": 0.0
+          }
+        }
+      },
+      "l1-final-grid": {
+        "sources": {
+          "previous_predictions_sha256": "cd952d9029416b81707ae25af8c5bc5a0f1eb6248064d069cde1d8e2bbb1ffa0",
+          "regenerated_predictions_sha256": "cd952d9029416b81707ae25af8c5bc5a0f1eb6248064d069cde1d8e2bbb1ffa0"
+        },
+        "probabilities": {
+          "probabilities": {
+            "argmax_matches": 31680,
+            "max_probability_abs_error": 0.0
+          }
+        },
+        "macro_f1_percent": 67.67225743664532,
+        "new_boundary_folds": 14,
+        "active_bins": [
+          17,
+          244.0,
+          299
+        ]
+      }
+    },
+    "KAIST": {
+      "base": {
+        "sources": {
+          "previous_predictions_sha256": "bbe516691657179cf5f3218eb79aafec01219c8e6668bd3cf265fe5f2ea613c6",
+          "regenerated_predictions_sha256": "bbe516691657179cf5f3218eb79aafec01219c8e6668bd3cf265fe5f2ea613c6"
+        },
+        "probabilities": {
+          "full_psd_l1": {
+            "argmax_matches": 27000,
+            "max_probability_abs_error": 0.0
+          },
+          "log_spaced": {
+            "argmax_matches": 27000,
+            "max_probability_abs_error": 0.0
+          },
+          "full_uniform": {
+            "argmax_matches": 27000,
+            "max_probability_abs_error": 0.0
+          },
+          "uniform_replay": {
+            "argmax_matches": 27000,
+            "max_probability_abs_error": 0.0
+          }
+        }
+      },
+      "l1-final-grid": {
+        "sources": {
+          "previous_predictions_sha256": "8d5090bf532f9ae5b5d8fc20c6b8e61eb5ea01d93d68bda8155e7d3be11a48f9",
+          "regenerated_predictions_sha256": "8d5090bf532f9ae5b5d8fc20c6b8e61eb5ea01d93d68bda8155e7d3be11a48f9"
+        },
+        "probabilities": {
+          "probabilities": {
+            "argmax_matches": 27000,
+            "max_probability_abs_error": 0.0
+          }
+        },
+        "macro_f1_percent": 75.94275815359936,
+        "new_boundary_folds": 2,
+        "active_bins": [
+          10,
+          39.5,
+          87
+        ]
+      }
+    },
+    "MAFAULDA": {
+      "base": {
+        "sources": {
+          "previous_predictions_sha256": "30b91cd0dcaaf1b4855e590463230a5a3b0d56741d18a0999854baa82db26bab",
+          "regenerated_predictions_sha256": "30b91cd0dcaaf1b4855e590463230a5a3b0d56741d18a0999854baa82db26bab"
+        },
+        "probabilities": {
+          "full_psd_l1": {
+            "argmax_matches": 35250,
+            "max_probability_abs_error": 0.0
+          },
+          "log_spaced": {
+            "argmax_matches": 35250,
+            "max_probability_abs_error": 0.0
+          },
+          "full_uniform": {
+            "argmax_matches": 35250,
+            "max_probability_abs_error": 0.0
+          },
+          "log_spaced_2ch": {
+            "argmax_matches": 35250,
+            "max_probability_abs_error": 0.0
+          },
+          "full_uniform_2ch": {
+            "argmax_matches": 35250,
+            "max_probability_abs_error": 0.0
+          }
+        }
+      },
+      "l1-final-grid": {
+        "sources": {
+          "previous_predictions_sha256": "5ec5cba3906c90d76357ea7bd1d9338d7daa4f12b626e871c7c9a436d795ab17",
+          "regenerated_predictions_sha256": "5ec5cba3906c90d76357ea7bd1d9338d7daa4f12b626e871c7c9a436d795ab17"
+        },
+        "probabilities": {
+          "probabilities": {
+            "argmax_matches": 35250,
+            "max_probability_abs_error": 0.0
+          }
+        },
+        "macro_f1_percent": 99.38948543275116,
+        "new_boundary_folds": 15,
+        "active_bins": [
+          354,
+          412.5,
+          443
+        ]
+      }
+    }
+  },
+  "folds": 54,
+  "weakest_L1_grid_point_selected": 31,
+  "original_winning_classes_match": true,
+  "portable_validation": {
+    "native_recordings_checked": 1286,
+    "grouped_folds_verified": 54,
+    "baseline_and_final_L1_probability_max_absolute_difference": 0.0,
+    "baseline_and_final_L1_winning_classes_match": true,
+    "l1_fold_penalty_and_active_count_match": true
+  }
+}

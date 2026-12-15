@@ -1,0 +1,1508 @@
+{
+  "groups": [
+    {
+      "acquisition_id": "cwru::d9933f5e9ffb5e01807b5c8d7ad0607920e19b30112426a397497c3aafc15636",
+      "signal_sha256": "d9933f5e9ffb5e01807b5c8d7ad0607920e19b30112426a397497c3aafc15636",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 0,
+      "rpm": 1796.0,
+      "fs_hz": 12000,
+      "samples": 122571,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Ball/B007_0_DEonly.mat",
+          "provider_id": 118,
+          "provider_channel": "X118_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::108b5dbaa0728cf19f68b23a72d8e6249ead73c3dda9d5fb010e971ed0ec1354",
+      "signal_sha256": "108b5dbaa0728cf19f68b23a72d8e6249ead73c3dda9d5fb010e971ed0ec1354",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 0,
+      "rpm": 1796.0,
+      "fs_hz": 12000,
+      "samples": 121846,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Ball/B014_0_DEonly.mat",
+          "provider_id": 185,
+          "provider_channel": "X185_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::8e485fbd7c9b20b8930fe0080861258ec3b033fac9ddb2b954f6aba56e9b6262",
+      "signal_sha256": "8e485fbd7c9b20b8930fe0080861258ec3b033fac9ddb2b954f6aba56e9b6262",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 0,
+      "rpm": 1796.0,
+      "fs_hz": 12000,
+      "samples": 121991,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Ball/B021_0_DEonly.mat",
+          "provider_id": 222,
+          "provider_channel": "X222_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::c3d0ac587a2e86fd60efd776cb9fc533e4cd6fe070684cd18ba3d3bdb9f2bb2f",
+      "signal_sha256": "c3d0ac587a2e86fd60efd776cb9fc533e4cd6fe070684cd18ba3d3bdb9f2bb2f",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 0,
+      "rpm": -1.0,
+      "fs_hz": 12000,
+      "samples": 120801,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Ball/B028_0_DEonly.mat",
+          "provider_id": 48,
+          "provider_channel": "X048_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::d940eb7af013e2a336cea01a153e02283ffd533a160ab5cf0459eaec41fc871a",
+      "signal_sha256": "d940eb7af013e2a336cea01a153e02283ffd533a160ab5cf0459eaec41fc871a",
+      "class_id": 0,
+      "label": "healthy",
+      "condition": 0,
+      "rpm": 1796.0,
+      "fs_hz": 12000,
+      "samples": 243938,
+      "complete_seconds": 20,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Baseline/Normal_0_DEonly.mat",
+          "provider_id": 97,
+          "provider_channel": "X097_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::9d17e36cb0093a9fb346fc0697900056d406d96cb2b5d5f5508fa7778497fdbf",
+      "signal_sha256": "9d17e36cb0093a9fb346fc0697900056d406d96cb2b5d5f5508fa7778497fdbf",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 0,
+      "rpm": 1797.0,
+      "fs_hz": 12000,
+      "samples": 121265,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Inner/IR007_0_DEonly.mat",
+          "provider_id": 105,
+          "provider_channel": "X105_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::b50bb3f897ed9353b3e4e198b2922b61bef3b0a116d4eed984c63208ae2137a5",
+      "signal_sha256": "b50bb3f897ed9353b3e4e198b2922b61bef3b0a116d4eed984c63208ae2137a5",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 0,
+      "rpm": 1796.0,
+      "fs_hz": 12000,
+      "samples": 121846,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Inner/IR014_0_DEonly.mat",
+          "provider_id": 169,
+          "provider_channel": "X169_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::f45dd1dc91924c11fe45eed309d62e4a518cf1a5316030c3575d676d9c2b2549",
+      "signal_sha256": "f45dd1dc91924c11fe45eed309d62e4a518cf1a5316030c3575d676d9c2b2549",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 0,
+      "rpm": 1797.0,
+      "fs_hz": 12000,
+      "samples": 122136,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Inner/IR021_0_DEonly.mat",
+          "provider_id": 209,
+          "provider_channel": "X209_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::150d39ca41206a4b5f5428312a0de36afb5541cb1f67e0487cfd4178a712417c",
+      "signal_sha256": "150d39ca41206a4b5f5428312a0de36afb5541cb1f67e0487cfd4178a712417c",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 0,
+      "rpm": -1.0,
+      "fs_hz": 12000,
+      "samples": 120801,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Inner/IR028_0_DEonly.mat",
+          "provider_id": 56,
+          "provider_channel": "X056_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::8735f4f75d019e8276944de297e541ee97f8b2e47f1ef102ba85876d1b1c29e8",
+      "signal_sha256": "8735f4f75d019e8276944de297e541ee97f8b2e47f1ef102ba85876d1b1c29e8",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 0,
+      "rpm": 1797.0,
+      "fs_hz": 12000,
+      "samples": 122281,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Outer/OR007@12_0_DEonly.mat",
+          "provider_id": 156,
+          "provider_channel": "X156_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::15d3c00e832692ceac5ff58e24b86c4309de405ef39d36ded96c3bd32abc2778",
+      "signal_sha256": "15d3c00e832692ceac5ff58e24b86c4309de405ef39d36ded96c3bd32abc2778",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 0,
+      "rpm": 1797.0,
+      "fs_hz": 12000,
+      "samples": 122281,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Outer/OR007@3_0_DEonly.mat",
+          "provider_id": 144,
+          "provider_channel": "X144_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::2e212475ca28c6995ca80cfc4828a88e56928d49990ee48426e8ac2e69bbafba",
+      "signal_sha256": "2e212475ca28c6995ca80cfc4828a88e56928d49990ee48426e8ac2e69bbafba",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 0,
+      "rpm": 1796.0,
+      "fs_hz": 12000,
+      "samples": 121991,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Outer/OR007@6_0_DEonly.mat",
+          "provider_id": 130,
+          "provider_channel": "X130_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::916773911f7678e8c328a47bbc5008b972287e6897b8fc7dc821281b52a5292a",
+      "signal_sha256": "916773911f7678e8c328a47bbc5008b972287e6897b8fc7dc821281b52a5292a",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 0,
+      "rpm": 1796.0,
+      "fs_hz": 12000,
+      "samples": 121846,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Outer/OR014@6_0_DEonly.mat",
+          "provider_id": 197,
+          "provider_channel": "X197_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::7fc8639dc92ae76ce99c4c37e9abb824f82c2416872354a3c16a70a9b13fdc6f",
+      "signal_sha256": "7fc8639dc92ae76ce99c4c37e9abb824f82c2416872354a3c16a70a9b13fdc6f",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 0,
+      "rpm": 1796.0,
+      "fs_hz": 12000,
+      "samples": 121846,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Outer/OR021@12_0_DEonly.mat",
+          "provider_id": 258,
+          "provider_channel": "X258_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::a929712952b6bd715f700f18e3a3add8de2bd03060f5cec7857bd8bfa6cb5ef3",
+      "signal_sha256": "a929712952b6bd715f700f18e3a3add8de2bd03060f5cec7857bd8bfa6cb5ef3",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 0,
+      "rpm": 1796.0,
+      "fs_hz": 12000,
+      "samples": 121701,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Outer/OR021@3_0_DEonly.mat",
+          "provider_id": 246,
+          "provider_channel": "X246_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::2ff2180a3c94511eaa3ff4bbef55299ee56d68916ea07bb367db8da2384670f5",
+      "signal_sha256": "2ff2180a3c94511eaa3ff4bbef55299ee56d68916ea07bb367db8da2384670f5",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 0,
+      "rpm": 1796.0,
+      "fs_hz": 12000,
+      "samples": 122426,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "0HP/Outer/OR021@6_0_DEonly.mat",
+          "provider_id": 234,
+          "provider_channel": "X234_DE_time",
+          "load": 0
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::ea313f6030b5f5bfd8d7fa9e4296b961fb95742d2c3b65bf3f28dd296dcb0dc5",
+      "signal_sha256": "ea313f6030b5f5bfd8d7fa9e4296b961fb95742d2c3b65bf3f28dd296dcb0dc5",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 1,
+      "rpm": 1772.0,
+      "fs_hz": 12000,
+      "samples": 121410,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Ball/B007_1_DEonly.mat",
+          "provider_id": 119,
+          "provider_channel": "X119_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::4be89f469b96bf94fbefff584a5c755193df1f3aefb404d71f6333b30d943d64",
+      "signal_sha256": "4be89f469b96bf94fbefff584a5c755193df1f3aefb404d71f6333b30d943d64",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 1,
+      "rpm": 1772.0,
+      "fs_hz": 12000,
+      "samples": 122136,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Ball/B014_1_DEonly.mat",
+          "provider_id": 186,
+          "provider_channel": "X186_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::00130547fdb947d2467dd63d2c81e7b9c623c5999e3e0a360c7bc7dbc4ccac72",
+      "signal_sha256": "00130547fdb947d2467dd63d2c81e7b9c623c5999e3e0a360c7bc7dbc4ccac72",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 1,
+      "rpm": 1774.0,
+      "fs_hz": 12000,
+      "samples": 121701,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Ball/B021_1_DEonly.mat",
+          "provider_id": 223,
+          "provider_channel": "X223_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::2048da25cd8b8cfcfb17e94464ade5e0f30f4066e378d827c3441cad337227ff",
+      "signal_sha256": "2048da25cd8b8cfcfb17e94464ade5e0f30f4066e378d827c3441cad337227ff",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 1,
+      "rpm": -1.0,
+      "fs_hz": 12000,
+      "samples": 121351,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Ball/B028_1_DEonly.mat",
+          "provider_id": 49,
+          "provider_channel": "X049_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::cc39a415be4b7e1e9b20c92a5d2893c7ce2c0b1dc3dcb75c0fb60681dbdf3309",
+      "signal_sha256": "cc39a415be4b7e1e9b20c92a5d2893c7ce2c0b1dc3dcb75c0fb60681dbdf3309",
+      "class_id": 0,
+      "label": "healthy",
+      "condition": 1,
+      "rpm": -1.0,
+      "fs_hz": 12000,
+      "samples": 483903,
+      "complete_seconds": 40,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Baseline/Normal_1_DEonly.mat",
+          "provider_id": 98,
+          "provider_channel": "X098_DE_time",
+          "load": 1
+        },
+        {
+          "prepared_path": "2HP/Baseline/Normal_2_X098_DEonly.mat",
+          "provider_id": 98,
+          "provider_channel": "X098_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::91ac9a66324c9b355873f1fad1060e509ad548519a41a12185a7ecde7134fa44",
+      "signal_sha256": "91ac9a66324c9b355873f1fad1060e509ad548519a41a12185a7ecde7134fa44",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 1,
+      "rpm": 1772.0,
+      "fs_hz": 12000,
+      "samples": 121991,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Inner/IR007_1_DEonly.mat",
+          "provider_id": 106,
+          "provider_channel": "X106_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::0a590b61ce712589cb74180916d32a87d5e387b4abb3da06e9308dc16d8f417d",
+      "signal_sha256": "0a590b61ce712589cb74180916d32a87d5e387b4abb3da06e9308dc16d8f417d",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 1,
+      "rpm": 1774.0,
+      "fs_hz": 12000,
+      "samples": 121846,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Inner/IR014_1_DEonly.mat",
+          "provider_id": 170,
+          "provider_channel": "X170_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::1fa78cc871ca7f422b595d3049e07b2a0bda33cbd96a70a7c058d96519628d1a",
+      "signal_sha256": "1fa78cc871ca7f422b595d3049e07b2a0bda33cbd96a70a7c058d96519628d1a",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 1,
+      "rpm": 1774.0,
+      "fs_hz": 12000,
+      "samples": 121556,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Inner/IR021_1_DEonly.mat",
+          "provider_id": 210,
+          "provider_channel": "X210_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::734b269138f5c3d0ad1b8e279e0ee99d30a9146bbdbe1ac9899a6600e2bc5d4d",
+      "signal_sha256": "734b269138f5c3d0ad1b8e279e0ee99d30a9146bbdbe1ac9899a6600e2bc5d4d",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 1,
+      "rpm": -1.0,
+      "fs_hz": 12000,
+      "samples": 121351,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Inner/IR028_1_DEonly.mat",
+          "provider_id": 57,
+          "provider_channel": "X057_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::cbb10458cb00631e1d5bc21f2c4b295da25afb7cf9276ecc0bc251e2199833d6",
+      "signal_sha256": "cbb10458cb00631e1d5bc21f2c4b295da25afb7cf9276ecc0bc251e2199833d6",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 1,
+      "rpm": 1773.0,
+      "fs_hz": 12000,
+      "samples": 121991,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Outer/OR007@12_1_DEonly.mat",
+          "provider_id": 158,
+          "provider_channel": "X158_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::d33cde66a59d806c85c6045f0960ef8202327b989d9353a28b76aafebf88d59f",
+      "signal_sha256": "d33cde66a59d806c85c6045f0960ef8202327b989d9353a28b76aafebf88d59f",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 1,
+      "rpm": 1774.0,
+      "fs_hz": 12000,
+      "samples": 121846,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Outer/OR007@3_1_DEonly.mat",
+          "provider_id": 145,
+          "provider_channel": "X145_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::04729466565849a6ecdf929db9ac65303dd29b981ed537c5da225f8f89b1acb8",
+      "signal_sha256": "04729466565849a6ecdf929db9ac65303dd29b981ed537c5da225f8f89b1acb8",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 1,
+      "rpm": 1773.0,
+      "fs_hz": 12000,
+      "samples": 122426,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Outer/OR007@6_1_DEonly.mat",
+          "provider_id": 131,
+          "provider_channel": "X131_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::a04dede79b149e5f90e3893c119b1d539816e5aa543a62d65f044b4a0777480b",
+      "signal_sha256": "a04dede79b149e5f90e3893c119b1d539816e5aa543a62d65f044b4a0777480b",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 1,
+      "rpm": 1772.0,
+      "fs_hz": 12000,
+      "samples": 122136,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Outer/OR014@6_1_DEonly.mat",
+          "provider_id": 198,
+          "provider_channel": "X198_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::bfc7fa3a818ee1c78e7182e8319a746f06b44d8566b32e22ed9cc668e00e0b67",
+      "signal_sha256": "bfc7fa3a818ee1c78e7182e8319a746f06b44d8566b32e22ed9cc668e00e0b67",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 1,
+      "rpm": 1771.0,
+      "fs_hz": 12000,
+      "samples": 122426,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Outer/OR021@12_1_DEonly.mat",
+          "provider_id": 259,
+          "provider_channel": "X259_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::e2515e206b11af06bbb31b7114797ea24a389331e794427e22e0a0cb1d5bbe02",
+      "signal_sha256": "e2515e206b11af06bbb31b7114797ea24a389331e794427e22e0a0cb1d5bbe02",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 1,
+      "rpm": 1771.0,
+      "fs_hz": 12000,
+      "samples": 121991,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Outer/OR021@3_1_DEonly.mat",
+          "provider_id": 247,
+          "provider_channel": "X247_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::44b777cd1eea2ed18dfd5db8617faee0ae357a93f37499cc7bb1a7c26e5fe919",
+      "signal_sha256": "44b777cd1eea2ed18dfd5db8617faee0ae357a93f37499cc7bb1a7c26e5fe919",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 1,
+      "rpm": 1771.0,
+      "fs_hz": 12000,
+      "samples": 121991,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "1HP/Outer/OR021@6_1_DEonly.mat",
+          "provider_id": 235,
+          "provider_channel": "X235_DE_time",
+          "load": 1
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::7f134b6d6b44383e9859a540244398013a24dce5dc3d93db9c2fd9938d6ce2ba",
+      "signal_sha256": "7f134b6d6b44383e9859a540244398013a24dce5dc3d93db9c2fd9938d6ce2ba",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 2,
+      "rpm": 1748.0,
+      "fs_hz": 12000,
+      "samples": 121556,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Ball/B007_2_DEonly.mat",
+          "provider_id": 120,
+          "provider_channel": "X120_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::e9f035e468b68b097de00758fd2af807cac834c4743cb452fab5b01e05dd350b",
+      "signal_sha256": "e9f035e468b68b097de00758fd2af807cac834c4743cb452fab5b01e05dd350b",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 2,
+      "rpm": 1749.0,
+      "fs_hz": 12000,
+      "samples": 121991,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Ball/B014_2_DEonly.mat",
+          "provider_id": 187,
+          "provider_channel": "X187_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::7418ffba75c2b009d83201091281630e0688b9b2d1f183ea9c5d5a6db88003a2",
+      "signal_sha256": "7418ffba75c2b009d83201091281630e0688b9b2d1f183ea9c5d5a6db88003a2",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 2,
+      "rpm": 1754.0,
+      "fs_hz": 12000,
+      "samples": 122136,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Ball/B021_2_DEonly.mat",
+          "provider_id": 224,
+          "provider_channel": "X224_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::fbe2ad166a96bd905853727770e82cb2694232da5689732e26f93e94d28044ff",
+      "signal_sha256": "fbe2ad166a96bd905853727770e82cb2694232da5689732e26f93e94d28044ff",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 2,
+      "rpm": -1.0,
+      "fs_hz": 12000,
+      "samples": 120984,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Ball/B028_2_DEonly.mat",
+          "provider_id": 50,
+          "provider_channel": "X050_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::2a6702da3eacc8621d9bd767d4f681830760b63c7faf46c762628319f91a781a",
+      "signal_sha256": "2a6702da3eacc8621d9bd767d4f681830760b63c7faf46c762628319f91a781a",
+      "class_id": 0,
+      "label": "healthy",
+      "condition": 2,
+      "rpm": -1.0,
+      "fs_hz": 12000,
+      "samples": 485063,
+      "complete_seconds": 40,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Baseline/Normal_2_X099_DEonly.mat",
+          "provider_id": 99,
+          "provider_channel": "X099_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::d030e886780a334360d66a73e7e5a09f49dbe44c2c316085c4c9fcc2142986ed",
+      "signal_sha256": "d030e886780a334360d66a73e7e5a09f49dbe44c2c316085c4c9fcc2142986ed",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 2,
+      "rpm": 1748.0,
+      "fs_hz": 12000,
+      "samples": 122136,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Inner/IR007_2_DEonly.mat",
+          "provider_id": 107,
+          "provider_channel": "X107_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::4d726bf6ddf0556442c253eb3e3af40c7507e28b56717945b6555eb81a5882dd",
+      "signal_sha256": "4d726bf6ddf0556442c253eb3e3af40c7507e28b56717945b6555eb81a5882dd",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 2,
+      "rpm": 1752.0,
+      "fs_hz": 12000,
+      "samples": 121846,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Inner/IR014_2_DEonly.mat",
+          "provider_id": 171,
+          "provider_channel": "X171_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::64e8514e6abb6c9f8fd67584f1a0426903294895e0db04ac1f9bceb05049d7b6",
+      "signal_sha256": "64e8514e6abb6c9f8fd67584f1a0426903294895e0db04ac1f9bceb05049d7b6",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 2,
+      "rpm": 1752.0,
+      "fs_hz": 12000,
+      "samples": 121846,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Inner/IR021_2_DEonly.mat",
+          "provider_id": 211,
+          "provider_channel": "X211_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::5e100b0daf939569aea3a6017d8733e88a9c25a1a9ed75232104fc23cc82ab19",
+      "signal_sha256": "5e100b0daf939569aea3a6017d8733e88a9c25a1a9ed75232104fc23cc82ab19",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 2,
+      "rpm": -1.0,
+      "fs_hz": 12000,
+      "samples": 121351,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Inner/IR028_2_DEonly.mat",
+          "provider_id": 58,
+          "provider_channel": "X058_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::0cf0bb6ddb147feab634a552e5664c7db44d4139b6c9bd86e7d0127fb3fb4145",
+      "signal_sha256": "0cf0bb6ddb147feab634a552e5664c7db44d4139b6c9bd86e7d0127fb3fb4145",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 2,
+      "rpm": 1750.0,
+      "fs_hz": 12000,
+      "samples": 122281,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Outer/OR007@12_2_DEonly.mat",
+          "provider_id": 159,
+          "provider_channel": "X159_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::949486a4aedf5c34f49d61c915f8ffd7456d6e167db0200d0be1fd66be3060ec",
+      "signal_sha256": "949486a4aedf5c34f49d61c915f8ffd7456d6e167db0200d0be1fd66be3060ec",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 2,
+      "rpm": 1751.0,
+      "fs_hz": 12000,
+      "samples": 121556,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Outer/OR007@3_2_DEonly.mat",
+          "provider_id": 146,
+          "provider_channel": "X146_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::6918cfe95c53bfaaa16f0763bff3dc70774a6270fec9013c8fb1901839fe5155",
+      "signal_sha256": "6918cfe95c53bfaaa16f0763bff3dc70774a6270fec9013c8fb1901839fe5155",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 2,
+      "rpm": 1750.0,
+      "fs_hz": 12000,
+      "samples": 121410,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Outer/OR007@6_2_DEonly.mat",
+          "provider_id": 132,
+          "provider_channel": "X132_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::18c7fcbaf288b87cb904adb9c624c321e2e5fdbb9ae58fc2a2a264ec09716c5f",
+      "signal_sha256": "18c7fcbaf288b87cb904adb9c624c321e2e5fdbb9ae58fc2a2a264ec09716c5f",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 2,
+      "rpm": 1749.0,
+      "fs_hz": 12000,
+      "samples": 121846,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Outer/OR014@6_2_DEonly.mat",
+          "provider_id": 199,
+          "provider_channel": "X199_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::a67d94b312b6e218a58617a55b2d144efa6312d22d14140a0b3d5ab4a70332e0",
+      "signal_sha256": "a67d94b312b6e218a58617a55b2d144efa6312d22d14140a0b3d5ab4a70332e0",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 2,
+      "rpm": 1746.0,
+      "fs_hz": 12000,
+      "samples": 122716,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Outer/OR021@12_2_DEonly.mat",
+          "provider_id": 260,
+          "provider_channel": "X260_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::d7944ee205a520b3b866437cc4c70dbe7878f0e8e481bc74c57855d9be64abd0",
+      "signal_sha256": "d7944ee205a520b3b866437cc4c70dbe7878f0e8e481bc74c57855d9be64abd0",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 2,
+      "rpm": 1747.0,
+      "fs_hz": 12000,
+      "samples": 122281,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Outer/OR021@3_2_DEonly.mat",
+          "provider_id": 248,
+          "provider_channel": "X248_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::4ea33c0dbb250731340da42637aec9414dc47a9e45443a7460a4875ff91af17d",
+      "signal_sha256": "4ea33c0dbb250731340da42637aec9414dc47a9e45443a7460a4875ff91af17d",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 2,
+      "rpm": 1748.0,
+      "fs_hz": 12000,
+      "samples": 122281,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "2HP/Outer/OR021@6_2_DEonly.mat",
+          "provider_id": 236,
+          "provider_channel": "X236_DE_time",
+          "load": 2
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::8608f866cb91c05410c4d97209eb9a1eb7bc1c4903aa696b9cc5fe9ea45da9a1",
+      "signal_sha256": "8608f866cb91c05410c4d97209eb9a1eb7bc1c4903aa696b9cc5fe9ea45da9a1",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 3,
+      "rpm": 1722.0,
+      "fs_hz": 12000,
+      "samples": 121556,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Ball/B007_3_DEonly.mat",
+          "provider_id": 121,
+          "provider_channel": "X121_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::725c7de7144bbf6568723ddde188f2d46f4d1504d2c9c4123df78ddfc15d38f0",
+      "signal_sha256": "725c7de7144bbf6568723ddde188f2d46f4d1504d2c9c4123df78ddfc15d38f0",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 3,
+      "rpm": 1724.0,
+      "fs_hz": 12000,
+      "samples": 122136,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Ball/B014_3_DEonly.mat",
+          "provider_id": 188,
+          "provider_channel": "X188_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::102677c64d01bda7a2f3d815a65a24d884a0678406ec1197c8debc96ea88099c",
+      "signal_sha256": "102677c64d01bda7a2f3d815a65a24d884a0678406ec1197c8debc96ea88099c",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 3,
+      "rpm": 1729.0,
+      "fs_hz": 12000,
+      "samples": 122136,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Ball/B021_3_DEonly.mat",
+          "provider_id": 225,
+          "provider_channel": "X225_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::4a8d9364c5ac47831589f942aa96f099eec6618cd954805d68d6d9b20dbe1118",
+      "signal_sha256": "4a8d9364c5ac47831589f942aa96f099eec6618cd954805d68d6d9b20dbe1118",
+      "class_id": 1,
+      "label": "ball",
+      "condition": 3,
+      "rpm": -1.0,
+      "fs_hz": 12000,
+      "samples": 120984,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Ball/B028_3_DEonly.mat",
+          "provider_id": 51,
+          "provider_channel": "X051_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::43efde9fab91dfa69d00cb45d77b3a44d2224f788574dbee0726cb5a128e3252",
+      "signal_sha256": "43efde9fab91dfa69d00cb45d77b3a44d2224f788574dbee0726cb5a128e3252",
+      "class_id": 0,
+      "label": "healthy",
+      "condition": 3,
+      "rpm": 1725.0,
+      "fs_hz": 12000,
+      "samples": 485643,
+      "complete_seconds": 40,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Baseline/Normal_3_DEonly.mat",
+          "provider_id": 100,
+          "provider_channel": "X100_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::03a934a1932f55f0d26580cfa3baf0e27b7ea7a9f83a3449b7c87f0c39dd6444",
+      "signal_sha256": "03a934a1932f55f0d26580cfa3baf0e27b7ea7a9f83a3449b7c87f0c39dd6444",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 3,
+      "rpm": 1721.0,
+      "fs_hz": 12000,
+      "samples": 122917,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Inner/IR007_3_DEonly.mat",
+          "provider_id": 108,
+          "provider_channel": "X108_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::c852face3eb0b5059976c90599f42d6e4bf3fd592f9e937183562e18fb3f8221",
+      "signal_sha256": "c852face3eb0b5059976c90599f42d6e4bf3fd592f9e937183562e18fb3f8221",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 3,
+      "rpm": 1728.0,
+      "fs_hz": 12000,
+      "samples": 121701,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Inner/IR014_3_DEonly.mat",
+          "provider_id": 172,
+          "provider_channel": "X172_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::c5c8ace98694bb4da5bed5327cb114cee8b2f8283ca794c80651c96e0b52c902",
+      "signal_sha256": "c5c8ace98694bb4da5bed5327cb114cee8b2f8283ca794c80651c96e0b52c902",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 3,
+      "rpm": 1728.0,
+      "fs_hz": 12000,
+      "samples": 121991,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Inner/IR021_3_DEonly.mat",
+          "provider_id": 212,
+          "provider_channel": "X212_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::f008e6b95872cd539b4fe0bc98fc6aa11262f87f94044e586744b8a06af71d7c",
+      "signal_sha256": "f008e6b95872cd539b4fe0bc98fc6aa11262f87f94044e586744b8a06af71d7c",
+      "class_id": 2,
+      "label": "inner",
+      "condition": 3,
+      "rpm": -1.0,
+      "fs_hz": 12000,
+      "samples": 121535,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Inner/IR028_3_DEonly.mat",
+          "provider_id": 59,
+          "provider_channel": "X059_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::fd146259a64465e17e1914cfd469b4b37e8757c7edde08400df542cd2426f2b8",
+      "signal_sha256": "fd146259a64465e17e1914cfd469b4b37e8757c7edde08400df542cd2426f2b8",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 3,
+      "rpm": 1724.0,
+      "fs_hz": 12000,
+      "samples": 122136,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Outer/OR007@12_3_DEonly.mat",
+          "provider_id": 160,
+          "provider_channel": "X160_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::0896a5728d3a4ad4e12760c2ddede9da7d1f1d7d92092798029b9d103ebe7883",
+      "signal_sha256": "0896a5728d3a4ad4e12760c2ddede9da7d1f1d7d92092798029b9d103ebe7883",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 3,
+      "rpm": 1725.0,
+      "fs_hz": 12000,
+      "samples": 122281,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Outer/OR007@3_3_DEonly.mat",
+          "provider_id": 147,
+          "provider_channel": "X147_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::924d35b57fe8cacfa7f4cb06481fbf1c5c6a72f2fb728e354814e1c3a08c95e2",
+      "signal_sha256": "924d35b57fe8cacfa7f4cb06481fbf1c5c6a72f2fb728e354814e1c3a08c95e2",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 3,
+      "rpm": 1725.0,
+      "fs_hz": 12000,
+      "samples": 122571,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Outer/OR007@6_3_DEonly.mat",
+          "provider_id": 133,
+          "provider_channel": "X133_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::b3a778bcdcc5a5793d1030a1a277fdd145e170d39e84ae94e070964e3c140bb7",
+      "signal_sha256": "b3a778bcdcc5a5793d1030a1a277fdd145e170d39e84ae94e070964e3c140bb7",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 3,
+      "rpm": 1723.0,
+      "fs_hz": 12000,
+      "samples": 121991,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Outer/OR014@6_3_DEonly.mat",
+          "provider_id": 200,
+          "provider_channel": "X200_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::3b6e999256bf2ccbc0235d90a3acac16d9b016b9a0ef2f839fa3d6c8d97f9be5",
+      "signal_sha256": "3b6e999256bf2ccbc0235d90a3acac16d9b016b9a0ef2f839fa3d6c8d97f9be5",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 3,
+      "rpm": 1718.0,
+      "fs_hz": 12000,
+      "samples": 121701,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Outer/OR021@12_3_DEonly.mat",
+          "provider_id": 261,
+          "provider_channel": "X261_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::1cfabd88a20000880fc3cea52b2b1c1a61cf7dd2fa306337ba327e510daf4ed9",
+      "signal_sha256": "1cfabd88a20000880fc3cea52b2b1c1a61cf7dd2fa306337ba327e510daf4ed9",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 3,
+      "rpm": 1719.0,
+      "fs_hz": 12000,
+      "samples": 122136,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Outer/OR021@3_3_DEonly.mat",
+          "provider_id": 249,
+          "provider_channel": "X249_DE_time",
+          "load": 3
+        }
+      ]
+    },
+    {
+      "acquisition_id": "cwru::dfd9250f4e45c077fd063f2909cea4744cd49f31ff323e06abc836098dc27073",
+      "signal_sha256": "dfd9250f4e45c077fd063f2909cea4744cd49f31ff323e06abc836098dc27073",
+      "class_id": 3,
+      "label": "outer",
+      "condition": 3,
+      "rpm": 1721.0,
+      "fs_hz": 12000,
+      "samples": 121991,
+      "complete_seconds": 10,
+      "independent_session_certified": false,
+      "members": [
+        {
+          "prepared_path": "3HP/Outer/OR021@6_3_DEonly.mat",
+          "provider_id": 237,
+          "provider_channel": "X237_DE_time",
+          "load": 3
+        }
+      ]
+    }
+  ],
+  "splits": [
+    {
+      "id": "repeat28101_fold0",
+      "seed": 28101,
+      "fold": 0,
+      "roles": {
+        "cwru::2048da25cd8b8cfcfb17e94464ade5e0f30f4066e378d827c3441cad337227ff": "TEST",
+        "cwru::ea313f6030b5f5bfd8d7fa9e4296b961fb95742d2c3b65bf3f28dd296dcb0dc5": "TEST",
+        "cwru::c3d0ac587a2e86fd60efd776cb9fc533e4cd6fe070684cd18ba3d3bdb9f2bb2f": "TEST",
+        "cwru::8608f866cb91c05410c4d97209eb9a1eb7bc1c4903aa696b9cc5fe9ea45da9a1": "TEST",
+        "cwru::4be89f469b96bf94fbefff584a5c755193df1f3aefb404d71f6333b30d943d64": "TEST",
+        "cwru::fbe2ad166a96bd905853727770e82cb2694232da5689732e26f93e94d28044ff": "TEST",
+        "cwru::e9f035e468b68b097de00758fd2af807cac834c4743cb452fab5b01e05dd350b": "VAL",
+        "cwru::725c7de7144bbf6568723ddde188f2d46f4d1504d2c9c4123df78ddfc15d38f0": "VAL",
+        "cwru::7f134b6d6b44383e9859a540244398013a24dce5dc3d93db9c2fd9938d6ce2ba": "TRAIN",
+        "cwru::d9933f5e9ffb5e01807b5c8d7ad0607920e19b30112426a397497c3aafc15636": "TRAIN",
+        "cwru::4a8d9364c5ac47831589f942aa96f099eec6618cd954805d68d6d9b20dbe1118": "TRAIN",
+        "cwru::102677c64d01bda7a2f3d815a65a24d884a0678406ec1197c8debc96ea88099c": "TRAIN",
+        "cwru::108b5dbaa0728cf19f68b23a72d8e6249ead73c3dda9d5fb010e971ed0ec1354": "TRAIN",
+        "cwru::8e485fbd7c9b20b8930fe0080861258ec3b033fac9ddb2b954f6aba56e9b6262": "TRAIN",
+        "cwru::7418ffba75c2b009d83201091281630e0688b9b2d1f183ea9c5d5a6db88003a2": "TRAIN",
+        "cwru::00130547fdb947d2467dd63d2c81e7b9c623c5999e3e0a360c7bc7dbc4ccac72": "TRAIN",
+        "cwru::f008e6b95872cd539b4fe0bc98fc6aa11262f87f94044e586744b8a06af71d7c": "TEST",
+        "cwru::64e8514e6abb6c9f8fd67584f1a0426903294895e0db04ac1f9bceb05049d7b6": "TEST",
+        "cwru::91ac9a66324c9b355873f1fad1060e509ad548519a41a12185a7ecde7134fa44": "TEST",
+        "cwru::9d17e36cb0093a9fb346fc0697900056d406d96cb2b5d5f5508fa7778497fdbf": "TEST",
+        "cwru::0a590b61ce712589cb74180916d32a87d5e387b4abb3da06e9308dc16d8f417d": "TEST",
+        "cwru::c5c8ace98694bb4da5bed5327cb114cee8b2f8283ca794c80651c96e0b52c902": "TEST",
+        "cwru::d030e886780a334360d66a73e7e5a09f49dbe44c2c316085c4c9fcc2142986ed": "VAL",
+        "cwru::5e100b0daf939569aea3a6017d8733e88a9c25a1a9ed75232104fc23cc82ab19": "VAL",
+        "cwru::c852face3eb0b5059976c90599f42d6e4bf3fd592f9e937183562e18fb3f8221": "TRAIN",
+        "cwru::b50bb3f897ed9353b3e4e198b2922b61bef3b0a116d4eed984c63208ae2137a5": "TRAIN",
+        "cwru::f45dd1dc91924c11fe45eed309d62e4a518cf1a5316030c3575d676d9c2b2549": "TRAIN",
+        "cwru::1fa78cc871ca7f422b595d3049e07b2a0bda33cbd96a70a7c058d96519628d1a": "TRAIN",
+        "cwru::4d726bf6ddf0556442c253eb3e3af40c7507e28b56717945b6555eb81a5882dd": "TRAIN",
+        "cwru::03a934a1932f55f0d26580cfa3baf0e27b7ea7a9f83a3449b7c87f0c39dd6444": "TRAIN",
+        "cwru::150d39ca41206a4b5f5428312a0de36afb5541cb1f67e0487cfd4178a712417c": "TRAIN",
+        "cwru::734b269138f5c3d0ad1b8e279e0ee99d30a9146bbdbe1ac9899a6600e2bc5d4d": "TRAIN",
+        "cwru::6918cfe95c53bfaaa16f0763bff3dc70774a6270fec9013c8fb1901839fe5155": "TEST",
+        "cwru::916773911f7678e8c328a47bbc5008b972287e6897b8fc7dc821281b52a5292a": "TEST",
+        "cwru::3b6e999256bf2ccbc0235d90a3acac16d9b016b9a0ef2f839fa3d6c8d97f9be5": "TEST",
+        "cwru::d7944ee205a520b3b866437cc4c70dbe7878f0e8e481bc74c57855d9be64abd0": "TEST",
+        "cwru::a929712952b6bd715f700f18e3a3add8de2bd03060f5cec7857bd8bfa6cb5ef3": "TEST",
+        "cwru::18c7fcbaf288b87cb904adb9c624c321e2e5fdbb9ae58fc2a2a264ec09716c5f": "TEST",
+        "cwru::15d3c00e832692ceac5ff58e24b86c4309de405ef39d36ded96c3bd32abc2778": "TEST",
+        "cwru::cbb10458cb00631e1d5bc21f2c4b295da25afb7cf9276ecc0bc251e2199833d6": "TEST",
+        "cwru::fd146259a64465e17e1914cfd469b4b37e8757c7edde08400df542cd2426f2b8": "TEST",
+        "cwru::dfd9250f4e45c077fd063f2909cea4744cd49f31ff323e06abc836098dc27073": "TEST",
+        "cwru::2e212475ca28c6995ca80cfc4828a88e56928d49990ee48426e8ac2e69bbafba": "VAL",
+        "cwru::2ff2180a3c94511eaa3ff4bbef55299ee56d68916ea07bb367db8da2384670f5": "VAL",
+        "cwru::1cfabd88a20000880fc3cea52b2b1c1a61cf7dd2fa306337ba327e510daf4ed9": "VAL",
+        "cwru::0896a5728d3a4ad4e12760c2ddede9da7d1f1d7d92092798029b9d103ebe7883": "VAL",
+        "cwru::a67d94b312b6e218a58617a55b2d144efa6312d22d14140a0b3d5ab4a70332e0": "TRAIN",
+        "cwru::949486a4aedf5c34f49d61c915f8ffd7456d6e167db0200d0be1fd66be3060ec": "TRAIN",
+        "cwru::e2515e206b11af06bbb31b7114797ea24a389331e794427e22e0a0cb1d5bbe02": "TRAIN",
+        "cwru::04729466565849a6ecdf929db9ac65303dd29b981ed537c5da225f8f89b1acb8": "TRAIN",
+        "cwru::4ea33c0dbb250731340da42637aec9414dc47a9e45443a7460a4875ff91af17d": "TRAIN",
+        "cwru::44b777cd1eea2ed18dfd5db8617faee0ae357a93f37499cc7bb1a7c26e5fe919": "TRAIN",
+        "cwru::8735f4f75d019e8276944de297e541ee97f8b2e47f1ef102ba85876d1b1c29e8": "TRAIN",
+        "cwru::0cf0bb6ddb147feab634a552e5664c7db44d4139b6c9bd86e7d0127fb3fb4145": "TRAIN",
+        "cwru::924d35b57fe8cacfa7f4cb06481fbf1c5c6a72f2fb728e354814e1c3a08c95e2": "TRAIN",
+        "cwru::7fc8639dc92ae76ce99c4c37e9abb824f82c2416872354a3c16a70a9b13fdc6f": "TRAIN",
+        "cwru::a04dede79b149e5f90e3893c119b1d539816e5aa543a62d65f044b4a0777480b": "TRAIN",
+        "cwru::d33cde66a59d806c85c6045f0960ef8202327b989d9353a28b76aafebf88d59f": "TRAIN",
+        "cwru::b3a778bcdcc5a5793d1030a1a277fdd145e170d39e84ae94e070964e3c140bb7": "TRAIN",
+        "cwru::bfc7fa3a818ee1c78e7182e8319a746f06b44d8566b32e22ed9cc668e00e0b67": "TRAIN",
+        "cwru::cc39a415be4b7e1e9b20c92a5d2893c7ce2c0b1dc3dcb75c0fb60681dbdf3309": "TEST",
+        "cwru::43efde9fab91dfa69d00cb45d77b3a44d2224f788574dbee0726cb5a128e3252": "TEST",
+        "cwru::d940eb7af013e2a336cea01a153e02283ffd533a160ab5cf0459eaec41fc871a": "VAL",
+        "cwru::2a6702da3eacc8621d9bd767d4f681830760b63c7faf46c762628319f91a781a": "TRAIN"
+      }
+    },
+    {
+      "id": "repeat28101_fold1",
+      "seed": 28101,
+      "fold": 1,
+      "roles": {
+        "cwru::e9f035e468b68b097de00758fd2af807cac834c4743cb452fab5b01e05dd350b": "TEST",
+        "cwru::4a8d9364c5ac47831589f942aa96f099eec6618cd954805d68d6d9b20dbe1118": "TEST",
+        "cwru::7f134b6d6b44383e9859a540244398013a24dce5dc3d93db9c2fd9938d6ce2ba": "TEST",
+        "cwru::d9933f5e9ffb5e01807b5c8d7ad0607920e19b30112426a397497c3aafc15636": "TEST",
+        "cwru::8e485fbd7c9b20b8930fe0080861258ec3b033fac9ddb2b954f6aba56e9b6262": "TEST",
+        "cwru::2048da25cd8b8cfcfb17e94464ade5e0f30f4066e378d827c3441cad337227ff": "VAL",
+        "cwru::7418ffba75c2b009d83201091281630e0688b9b2d1f183ea9c5d5a6db88003a2": "VAL",
+        "cwru::4be89f469b96bf94fbefff584a5c755193df1f3aefb404d71f6333b30d943d64": "VAL",
+        "cwru::fbe2ad166a96bd905853727770e82cb2694232da5689732e26f93e94d28044ff": "TRAIN",
+        "cwru::ea313f6030b5f5bfd8d7fa9e4296b961fb95742d2c3b65bf3f28dd296dcb0dc5": "TRAIN",
+        "cwru::102677c64d01bda7a2f3d815a65a24d884a0678406ec1197c8debc96ea88099c": "TRAIN",
+        "cwru::c3d0ac587a2e86fd60efd776cb9fc533e4cd6fe070684cd18ba3d3bdb9f2bb2f": "TRAIN",
+        "cwru::725c7de7144bbf6568723ddde188f2d46f4d1504d2c9c4123df78ddfc15d38f0": "TRAIN",
+        "cwru::108b5dbaa0728cf19f68b23a72d8e6249ead73c3dda9d5fb010e971ed0ec1354": "TRAIN",
+        "cwru::00130547fdb947d2467dd63d2c81e7b9c623c5999e3e0a360c7bc7dbc4ccac72": "TRAIN",
+        "cwru::8608f866cb91c05410c4d97209eb9a1eb7bc1c4903aa696b9cc5fe9ea45da9a1": "TRAIN",
+        "cwru::d030e886780a334360d66a73e7e5a09f49dbe44c2c316085c4c9fcc2142986ed": "TEST",
+        "cwru::b50bb3f897ed9353b3e4e198b2922b61bef3b0a116d4eed984c63208ae2137a5": "TEST",
+        "cwru::1fa78cc871ca7f422b595d3049e07b2a0bda33cbd96a70a7c058d96519628d1a": "TEST",
+        "cwru::4d726bf6ddf0556442c253eb3e3af40c7507e28b56717945b6555eb81a5882dd": "TEST",
+        "cwru::5e100b0daf939569aea3a6017d8733e88a9c25a1a9ed75232104fc23cc82ab19": "TEST",
+        "cwru::150d39ca41206a4b5f5428312a0de36afb5541cb1f67e0487cfd4178a712417c": "VAL",
+        "cwru::9d17e36cb0093a9fb346fc0697900056d406d96cb2b5d5f5508fa7778497fdbf": "VAL",
+        "cwru::c5c8ace98694bb4da5bed5327cb114cee8b2f8283ca794c80651c96e0b52c902": "VAL",
+        "cwru::03a934a1932f55f0d26580cfa3baf0e27b7ea7a9f83a3449b7c87f0c39dd6444": "TRAIN",
+        "cwru::f45dd1dc91924c11fe45eed309d62e4a518cf1a5316030c3575d676d9c2b2549": "TRAIN",
+        "cwru::0a590b61ce712589cb74180916d32a87d5e387b4abb3da06e9308dc16d8f417d": "TRAIN",
+        "cwru::64e8514e6abb6c9f8fd67584f1a0426903294895e0db04ac1f9bceb05049d7b6": "TRAIN",
+        "cwru::c852face3eb0b5059976c90599f42d6e4bf3fd592f9e937183562e18fb3f8221": "TRAIN",
+        "cwru::91ac9a66324c9b355873f1fad1060e509ad548519a41a12185a7ecde7134fa44": "TRAIN",
+        "cwru::734b269138f5c3d0ad1b8e279e0ee99d30a9146bbdbe1ac9899a6600e2bc5d4d": "TRAIN",
+        "cwru::f008e6b95872cd539b4fe0bc98fc6aa11262f87f94044e586744b8a06af71d7c": "TRAIN",
+        "cwru::2ff2180a3c94511eaa3ff4bbef55299ee56d68916ea07bb367db8da2384670f5": "TEST",
+        "cwru::949486a4aedf5c34f49d61c915f8ffd7456d6e167db0200d0be1fd66be3060ec": "TEST",
+        "cwru::e2515e206b11af06bbb31b7114797ea24a389331e794427e22e0a0cb1d5bbe02": "TEST",
+        "cwru::bfc7fa3a818ee1c78e7182e8319a746f06b44d8566b32e22ed9cc668e00e0b67": "TEST",
+        "cwru::2e212475ca28c6995ca80cfc4828a88e56928d49990ee48426e8ac2e69bbafba": "TEST",
+        "cwru::924d35b57fe8cacfa7f4cb06481fbf1c5c6a72f2fb728e354814e1c3a08c95e2": "TEST",
+        "cwru::1cfabd88a20000880fc3cea52b2b1c1a61cf7dd2fa306337ba327e510daf4ed9": "TEST",
+        "cwru::b3a778bcdcc5a5793d1030a1a277fdd145e170d39e84ae94e070964e3c140bb7": "TEST",
+        "cwru::0896a5728d3a4ad4e12760c2ddede9da7d1f1d7d92092798029b9d103ebe7883": "TEST",
+        "cwru::cbb10458cb00631e1d5bc21f2c4b295da25afb7cf9276ecc0bc251e2199833d6": "VAL",
+        "cwru::d7944ee205a520b3b866437cc4c70dbe7878f0e8e481bc74c57855d9be64abd0": "VAL",
+        "cwru::916773911f7678e8c328a47bbc5008b972287e6897b8fc7dc821281b52a5292a": "VAL",
+        "cwru::04729466565849a6ecdf929db9ac65303dd29b981ed537c5da225f8f89b1acb8": "VAL",
+        "cwru::8735f4f75d019e8276944de297e541ee97f8b2e47f1ef102ba85876d1b1c29e8": "VAL",
+        "cwru::d33cde66a59d806c85c6045f0960ef8202327b989d9353a28b76aafebf88d59f": "TRAIN",
+        "cwru::6918cfe95c53bfaaa16f0763bff3dc70774a6270fec9013c8fb1901839fe5155": "TRAIN",
+        "cwru::18c7fcbaf288b87cb904adb9c624c321e2e5fdbb9ae58fc2a2a264ec09716c5f": "TRAIN",
+        "cwru::15d3c00e832692ceac5ff58e24b86c4309de405ef39d36ded96c3bd32abc2778": "TRAIN",
+        "cwru::7fc8639dc92ae76ce99c4c37e9abb824f82c2416872354a3c16a70a9b13fdc6f": "TRAIN",
+        "cwru::dfd9250f4e45c077fd063f2909cea4744cd49f31ff323e06abc836098dc27073": "TRAIN",
+        "cwru::3b6e999256bf2ccbc0235d90a3acac16d9b016b9a0ef2f839fa3d6c8d97f9be5": "TRAIN",
+        "cwru::a04dede79b149e5f90e3893c119b1d539816e5aa543a62d65f044b4a0777480b": "TRAIN",
+        "cwru::4ea33c0dbb250731340da42637aec9414dc47a9e45443a7460a4875ff91af17d": "TRAIN",
+        "cwru::a67d94b312b6e218a58617a55b2d144efa6312d22d14140a0b3d5ab4a70332e0": "TRAIN",
+        "cwru::0cf0bb6ddb147feab634a552e5664c7db44d4139b6c9bd86e7d0127fb3fb4145": "TRAIN",
+        "cwru::a929712952b6bd715f700f18e3a3add8de2bd03060f5cec7857bd8bfa6cb5ef3": "TRAIN",
+        "cwru::44b777cd1eea2ed18dfd5db8617faee0ae357a93f37499cc7bb1a7c26e5fe919": "TRAIN",
+        "cwru::fd146259a64465e17e1914cfd469b4b37e8757c7edde08400df542cd2426f2b8": "TRAIN",
+        "cwru::d940eb7af013e2a336cea01a153e02283ffd533a160ab5cf0459eaec41fc871a": "TEST",
+        "cwru::43efde9fab91dfa69d00cb45d77b3a44d2224f788574dbee0726cb5a128e3252": "VAL",
+        "cwru::2a6702da3eacc8621d9bd767d4f681830760b63c7faf46c762628319f91a781a": "TRAIN",
+        "cwru::cc39a415be4b7e1e9b20c92a5d2893c7ce2c0b1dc3dcb75c0fb60681dbdf3309": "TRAIN"
+      }
+    },
+    {
+      "id": "repeat28101_fold2",
+      "seed": 28101,
+      "fold": 2,
+      "roles": {
+        "cwru::00130547fdb947d2467dd63d2c81e7b9c623c5999e3e0a360c7bc7dbc4ccac72": "TEST",
+        "cwru::725c7de7144bbf6568723ddde188f2d46f4d1504d2c9c4123df78ddfc15d38f0": "TEST",
+        "cwru::102677c64d01bda7a2f3d815a65a24d884a0678406ec1197c8debc96ea88099c": "TEST",
+        "cwru::108b5dbaa0728cf19f68b23a72d8e6249ead73c3dda9d5fb010e971ed0ec1354": "TEST",
+        "cwru::7418ffba75c2b009d83201091281630e0688b9b2d1f183ea9c5d5a6db88003a2": "TEST",
+        "cwru::c3d0ac587a2e86fd60efd776cb9fc533e4cd6fe070684cd18ba3d3bdb9f2bb2f": "VAL",
+        "cwru::e9f035e468b68b097de00758fd2af807cac834c4743cb452fab5b01e05dd350b": "VAL",
+        "cwru::7f134b6d6b44383e9859a540244398013a24dce5dc3d93db9c2fd9938d6ce2ba": "VAL",
+        "cwru::4a8d9364c5ac47831589f942aa96f099eec6618cd954805d68d6d9b20dbe1118": "TRAIN",
+        "cwru::d9933f5e9ffb5e01807b5c8d7ad0607920e19b30112426a397497c3aafc15636": "TRAIN",
+        "cwru::fbe2ad166a96bd905853727770e82cb2694232da5689732e26f93e94d28044ff": "TRAIN",
+        "cwru::8e485fbd7c9b20b8930fe0080861258ec3b033fac9ddb2b954f6aba56e9b6262": "TRAIN",
+        "cwru::2048da25cd8b8cfcfb17e94464ade5e0f30f4066e378d827c3441cad337227ff": "TRAIN",
+        "cwru::8608f866cb91c05410c4d97209eb9a1eb7bc1c4903aa696b9cc5fe9ea45da9a1": "TRAIN",
+        "cwru::4be89f469b96bf94fbefff584a5c755193df1f3aefb404d71f6333b30d943d64": "TRAIN",
+        "cwru::ea313f6030b5f5bfd8d7fa9e4296b961fb95742d2c3b65bf3f28dd296dcb0dc5": "TRAIN",
+        "cwru::03a934a1932f55f0d26580cfa3baf0e27b7ea7a9f83a3449b7c87f0c39dd6444": "TEST",
+        "cwru::f45dd1dc91924c11fe45eed309d62e4a518cf1a5316030c3575d676d9c2b2549": "TEST",
+        "cwru::150d39ca41206a4b5f5428312a0de36afb5541cb1f67e0487cfd4178a712417c": "TEST",
+        "cwru::c852face3eb0b5059976c90599f42d6e4bf3fd592f9e937183562e18fb3f8221": "TEST",
+        "cwru::734b269138f5c3d0ad1b8e279e0ee99d30a9146bbdbe1ac9899a6600e2bc5d4d": "TEST",
+        "cwru::9d17e36cb0093a9fb346fc0697900056d406d96cb2b5d5f5508fa7778497fdbf": "VAL",
+        "cwru::c5c8ace98694bb4da5bed5327cb114cee8b2f8283ca794c80651c96e0b52c902": "VAL",
+        "cwru::5e100b0daf939569aea3a6017d8733e88a9c25a1a9ed75232104fc23cc82ab19": "VAL",
+        "cwru::0a590b61ce712589cb74180916d32a87d5e387b4abb3da06e9308dc16d8f417d": "TRAIN",
+        "cwru::b50bb3f897ed9353b3e4e198b2922b61bef3b0a116d4eed984c63208ae2137a5": "TRAIN",
+        "cwru::1fa78cc871ca7f422b595d3049e07b2a0bda33cbd96a70a7c058d96519628d1a": "TRAIN",
+        "cwru::64e8514e6abb6c9f8fd67584f1a0426903294895e0db04ac1f9bceb05049d7b6": "TRAIN",
+        "cwru::f008e6b95872cd539b4fe0bc98fc6aa11262f87f94044e586744b8a06af71d7c": "TRAIN",
+        "cwru::d030e886780a334360d66a73e7e5a09f49dbe44c2c316085c4c9fcc2142986ed": "TRAIN",
+        "cwru::91ac9a66324c9b355873f1fad1060e509ad548519a41a12185a7ecde7134fa44": "TRAIN",
+        "cwru::4d726bf6ddf0556442c253eb3e3af40c7507e28b56717945b6555eb81a5882dd": "TRAIN",
+        "cwru::7fc8639dc92ae76ce99c4c37e9abb824f82c2416872354a3c16a70a9b13fdc6f": "TEST",
+        "cwru::a67d94b312b6e218a58617a55b2d144efa6312d22d14140a0b3d5ab4a70332e0": "TEST",
+        "cwru::04729466565849a6ecdf929db9ac65303dd29b981ed537c5da225f8f89b1acb8": "TEST",
+        "cwru::0cf0bb6ddb147feab634a552e5664c7db44d4139b6c9bd86e7d0127fb3fb4145": "TEST",
+        "cwru::44b777cd1eea2ed18dfd5db8617faee0ae357a93f37499cc7bb1a7c26e5fe919": "TEST",
+        "cwru::4ea33c0dbb250731340da42637aec9414dc47a9e45443a7460a4875ff91af17d": "TEST",
+        "cwru::d33cde66a59d806c85c6045f0960ef8202327b989d9353a28b76aafebf88d59f": "TEST",
+        "cwru::8735f4f75d019e8276944de297e541ee97f8b2e47f1ef102ba85876d1b1c29e8": "TEST",
+        "cwru::a04dede79b149e5f90e3893c119b1d539816e5aa543a62d65f044b4a0777480b": "TEST",
+        "cwru::916773911f7678e8c328a47bbc5008b972287e6897b8fc7dc821281b52a5292a": "VAL",
+        "cwru::2ff2180a3c94511eaa3ff4bbef55299ee56d68916ea07bb367db8da2384670f5": "VAL",
+        "cwru::bfc7fa3a818ee1c78e7182e8319a746f06b44d8566b32e22ed9cc668e00e0b67": "VAL",
+        "cwru::1cfabd88a20000880fc3cea52b2b1c1a61cf7dd2fa306337ba327e510daf4ed9": "VAL",
+        "cwru::18c7fcbaf288b87cb904adb9c624c321e2e5fdbb9ae58fc2a2a264ec09716c5f": "VAL",
+        "cwru::fd146259a64465e17e1914cfd469b4b37e8757c7edde08400df542cd2426f2b8": "TRAIN",
+        "cwru::e2515e206b11af06bbb31b7114797ea24a389331e794427e22e0a0cb1d5bbe02": "TRAIN",
+        "cwru::3b6e999256bf2ccbc0235d90a3acac16d9b016b9a0ef2f839fa3d6c8d97f9be5": "TRAIN",
+        "cwru::d7944ee205a520b3b866437cc4c70dbe7878f0e8e481bc74c57855d9be64abd0": "TRAIN",
+        "cwru::15d3c00e832692ceac5ff58e24b86c4309de405ef39d36ded96c3bd32abc2778": "TRAIN",
+        "cwru::cbb10458cb00631e1d5bc21f2c4b295da25afb7cf9276ecc0bc251e2199833d6": "TRAIN",
+        "cwru::949486a4aedf5c34f49d61c915f8ffd7456d6e167db0200d0be1fd66be3060ec": "TRAIN",
+        "cwru::0896a5728d3a4ad4e12760c2ddede9da7d1f1d7d92092798029b9d103ebe7883": "TRAIN",
+        "cwru::dfd9250f4e45c077fd063f2909cea4744cd49f31ff323e06abc836098dc27073": "TRAIN",
+        "cwru::2e212475ca28c6995ca80cfc4828a88e56928d49990ee48426e8ac2e69bbafba": "TRAIN",
+        "cwru::6918cfe95c53bfaaa16f0763bff3dc70774a6270fec9013c8fb1901839fe5155": "TRAIN",
+        "cwru::a929712952b6bd715f700f18e3a3add8de2bd03060f5cec7857bd8bfa6cb5ef3": "TRAIN",
+        "cwru::b3a778bcdcc5a5793d1030a1a277fdd145e170d39e84ae94e070964e3c140bb7": "TRAIN",
+        "cwru::924d35b57fe8cacfa7f4cb06481fbf1c5c6a72f2fb728e354814e1c3a08c95e2": "TRAIN",
+        "cwru::2a6702da3eacc8621d9bd767d4f681830760b63c7faf46c762628319f91a781a": "TEST",
+        "cwru::43efde9fab91dfa69d00cb45d77b3a44d2224f788574dbee0726cb5a128e3252": "VAL",
+        "cwru::cc39a415be4b7e1e9b20c92a5d2893c7ce2c0b1dc3dcb75c0fb60681dbdf3309": "TRAIN",
+        "cwru::d940eb7af013e2a336cea01a153e02283ffd533a160ab5cf0459eaec41fc871a": "TRAIN"
+      }
+    }
+  ],
+  "source_files": 65,
+  "physical_groups": 64,
+  "seconds": 740
+}

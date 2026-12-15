@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.12", "3.13"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Verify sealed repository integrity
+        run: python scripts/reproduce.py verify
+
+      - name: Run synthetic inference and audit demo
+        run: python scripts/demo.py
+
+      - name: Regenerate offline tables and figures
+        run: python scripts/reproduce.py all --output /tmp/sage-fd-ci
+
+      - name: Run unit and replay tests
+        run: python -m unittest discover -s tests -v

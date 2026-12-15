@@ -1,0 +1,108 @@
+{
+  "status": "COMPARISON_TO_ARCHIVED_OUTCOMES_NOT_INDEPENDENT_SCORE_REPLAY",
+  "source": "docs/evidence/COMPLETE_TABLES.md T03 and T04",
+  "remaining_allocations": 1,
+  "filters": {
+    "B4": {
+      "compatible_before": 160,
+      "compatible_after": 3,
+      "constraints": {
+        "val": 90.565,
+        "test": 98.9317,
+        "per_class": [
+          99.3789,
+          99.1736,
+          97.6744,
+          100.0,
+          97.561,
+          98.7342,
+          100.0
+        ]
+      }
+    },
+    "B2": {
+      "compatible_before": 3,
+      "compatible_after": 2,
+      "constraints": {
+        "val": 65.4743,
+        "test": 94.1671
+      }
+    },
+    "B1": {
+      "compatible_before": 2,
+      "compatible_after": 1,
+      "constraints": {
+        "val": 56.0193,
+        "test": 56.6853
+      }
+    }
+  },
+  "consistent_candidates": [
+    {
+      "healthy": {
+        "TEST": [
+          "md-cf::H_H_16_6204_600"
+        ],
+        "VAL": [
+          "md-cf::H_H_16_6204_1000"
+        ]
+      },
+      "imbalance": {
+        "TEST": [
+          "md-cf::U1_H_16_6204_1000",
+          "md-cf::U1_H_16_6204_1400",
+          "md-cf::U3_H_16_6204_1200"
+        ],
+        "VAL": [
+          "md-cf::U2_H_16_6204_1200",
+          "md-cf::U2_H_16_6204_800",
+          "md-cf::U3_H_16_6204_600"
+        ]
+      },
+      "misalignment": {
+        "TEST": [
+          "md-cf::M1_H_16_6204_1600",
+          "md-cf::M2_H_16_6204_1000",
+          "md-cf::M2_H_16_6204_800"
+        ],
+        "VAL": [
+          "md-cf::M1_H_16_6204_1400",
+          "md-cf::M3_H_16_6204_1600",
+          "md-cf::M3_H_16_6204_800"
+        ]
+      },
+      "looseness": {
+        "TEST": [
+          "md-cf::L_H_16_6204_600"
+        ],
+        "VAL": [
+          "md-cf::L_H_16_6204_1600"
+        ]
+      },
+      "bearing_ball_fault": {
+        "TEST": [
+          "md-cf::H_B_16_6204_1400"
+        ],
+        "VAL": [
+          "md-cf::H_B_16_6204_1200"
+        ]
+      },
+      "bearing_inner_race": {
+        "TEST": [
+          "md-cf::H_IR_16_6204_800"
+        ],
+        "VAL": [
+          "md-cf::H_IR_16_6204_1400"
+        ]
+      },
+      "bearing_outer_race": {
+        "TEST": [
+          "md-cf::H_OR_16_6204_1600"
+        ],
+        "VAL": [
+          "md-cf::H_OR_16_6204_600"
+        ]
+      }
+    }
+  ]
+}

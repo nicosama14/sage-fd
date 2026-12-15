@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Nominal repeated evaluation of full-coverage bands and full-spectrum logistic regression.}
+\label{tab:additional_baselines}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lcrrr@{}}
+\toprule
+\textbf{Dataset} & \textbf{Ch. /} $\bm{D}$ & \textbf{Uniform} & \textbf{Log-spaced} & $\bm{L_1}$ \textbf{[bins]} \\
+\midrule
+MD-CF & 1 / 10 & 78.58 & 51.42 & 67.67 [244] \\
+KAIST & 4 / 40 & 70.21 & 80.18 & 75.94 [39.5] \\
+MAFAULDA & 2 / 20 & 99.46 & 98.65 & --- \\
+MAFAULDA & 6 / 60 & 99.89 & 99.58 & 99.39 [412.5] \\
+\bottomrule
+\end{tabular*}
+\par\smallskip
+{\scriptsize\raggedright Mean out-of-fold Macro-F1 (\%) over six acquisition-grouped three-fold repetitions. Channel count and $D$ describe the band designs. Brackets give the median number of active channel-frequency bins for the full-spectrum $L_1$ fit. For KAIST, Healthy $F_1$ is 0.00\% with uniform bands and 35.11\% with log-spaced bands.\par}
+\end{table}
