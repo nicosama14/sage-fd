@@ -8,6 +8,13 @@ version = "0.1.0"
 license = { text = "MIT" }
 description = "Research implementation of spectral measurement design for auditable fault diagnosis"
 requires-python = ">=3.12"
+authors = [
+  { name = "Nicolas Salguero España" },
+  { name = "Mohamed Mohandes" },
+  { name = "Ali Al-Shaikhi" },
+  { name = "Mohammad Waleed Shinwari" },
+]
+keywords = ["fault-diagnosis", "rotating-machinery", "explainable-ai", "integrated-gradients", "spectral-analysis", "condition-monitoring"]
 dependencies = ["numpy==2.3.5", "scipy==1.18.0"]
 
 [project.optional-dependencies]

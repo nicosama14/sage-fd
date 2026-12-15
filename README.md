@@ -3,7 +3,10 @@
 [![CI](https://github.com/nicosama14/sage-fd/actions/workflows/ci.yml/badge.svg)](https://github.com/nicosama14/sage-fd/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Research implementation and paper evidence for **SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery**.
+**Manuscript:** *SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery* (manuscript prepared for submission)  
+**Authors:** Nicolas Salguero España, Mohamed Mohandes, Ali Al-Shaikhi, and Mohammad Waleed Shinwari (King Fahd University of Petroleum and Minerals)
+
+## About
 
 SAGE-FD (*Saliency-Guided Explicit Fault Diagnosis*) uses Integrated Gradients on training vibration spectra to propose candidate sensor channels and frequency intervals, selects spectral coverage and feature families (`spectral5` or `micro5`) through a two-stage validation policy with boundary-perturbed fitting for localized descriptors, and deploys a standalone multinomial logistic classifier. At inference, class scores evaluate directly from physical measurements without running a neural network, decomposing every predicted-versus-rival log-odds contrast into a reference term and one exact signed contribution per measurement.
 
@@ -56,6 +59,20 @@ audit = contrast(phi, equation)  # exact log_odds == audit["reconstructed"]
 - **Boundary-perturbation robustness & variable-speed coverage** ([`studies/kaist_holdout/`](studies/kaist_holdout/), [`studies/md_reference/`](studies/md_reference/)): factorial boundary-shift evaluation (`N0A0`/`N1A0`/`N0A1`/`N1A1`) on KAIST and narrow-band vs. full-coverage quantile ablation on MD-CF.
 - **Repeated grouped validation, condition transfer, spectral-shift stress, CPU cost & decision audits** ([`scripts/reproduce.py`](scripts/reproduce.py), [`evidence/`](evidence/)): self-contained verification, bootstrap intervals, latency/memory records, and figure generation over archived out-of-fold outputs.
 
+## Repository structure
+
+```text
+sage-fd/
+├── src/xgsfd/       # Core PSD, spectral5/micro5 features, selection, and audit library
+├── scripts/         # Demo, verification, figure plotting, and offline replay entrypoints
+├── studies/         # Dataset-level retraining runners (CWRU, Table VIII, KAIST, MD-CF)
+├── configs/         # Frozen method configuration (method.json)
+├── manifests/       # SHA-256 integrity, data, selection, and manuscript snapshot manifests
+├── evidence/        # Reference tables/figures, split CSVs, and archived study outputs
+├── docs/            # Data guide, scientific protocol, reproduction map, and figures
+└── tests/           # Unit tests and offline replay smoke tests
+```
+
 ## Paper reproduction
 
 Reviewers and readers can verify the sealed snapshot and regenerate the self-contained tables and plots without downloading raw datasets:
@@ -76,6 +93,10 @@ python scripts/reproduce.py all --output outputs/paper-local
 
 The reference holdout was used during method development and is exploratory. The repeated grouped and condition-exclusion results apply to their respective recorded protocols. Attribution steers measurement construction and does not by itself establish a fault mechanism or a general performance advantage.
 
+## Acknowledgments
+
+This work was supported by the Deanship of Research at King Fahd University of Petroleum and Minerals (KFUPM) under Research Grant CSES2671.
+
 ## Citation and license
 
-Released under the [MIT License](LICENSE). Cite this software using [CITATION.cff](CITATION.cff) and name the exact software version used. Raw vibration datasets remain subject to their respective providers' access terms (see [docs/DATA.md](docs/DATA.md)).
+Released under the [MIT License](LICENSE). Cite this software using [CITATION.cff](CITATION.cff) and name the exact software version used (no article DOI has been assigned yet). Raw vibration datasets remain subject to their respective providers' access terms (see [docs/DATA.md](docs/DATA.md)).
