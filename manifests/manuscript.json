@@ -1,14 +1,14 @@
 {
   "title": "SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery",
   "snapshot_date": "2026-12-15",
-  "manuscript_pdf_sha256": "4b782db9101e7d0e47cc812e14e06a9058eb4f2385a122e1e1005958b64df336",
-  "latex_submission_sha256": "23fd649f63f53a6e0b23282facf453d54573882ad6c46f3891fe1309c6b7f8e6",
+  "manuscript_pdf_sha256": "6283260598468dd94c488dd26c7f6e717a8b3a1f7ce155b7ecbe5b3a291faf41",
+  "latex_submission_sha256": "9411e3ff3707f6a2e8499914118e890935122f373aae6c7afe8bd53aa8d78a5e",
   "tables": [
     {
       "number": 1,
       "label": "tab:literature_positioning",
       "path": "evidence/reference/tables/01-literature-positioning.tex",
-      "source_sha256": "b8d2f366fbaea3898bd18585224b3039f52e644d363c0316002dda5c789000ea"
+      "source_sha256": "40c9832951ea3c911a1f4c1ff200271a2d3768b1387c2ba9b01a8b08bd37cad3"
     },
     {
       "number": 2,
@@ -20,19 +20,19 @@
       "number": 3,
       "label": "tab:system_comparison",
       "path": "evidence/reference/tables/03-system-comparison.tex",
-      "source_sha256": "ee4b2b88b1ef1aec3dacfcb6a80067af231e1b441b7a083f85746d818f0f0efc"
+      "source_sha256": "6ae9f0a36a82dd33c5eaf0ea26b207b6389e2e02b897154f938ea6d337739cf0"
     },
     {
       "number": 4,
       "label": "tab:coverage_ablation",
       "path": "evidence/reference/tables/04-coverage-ablation.tex",
-      "source_sha256": "ee4b2b88b1ef1aec3dacfcb6a80067af231e1b441b7a083f85746d818f0f0efc"
+      "source_sha256": "6ae9f0a36a82dd33c5eaf0ea26b207b6389e2e02b897154f938ea6d337739cf0"
     },
     {
       "number": 5,
       "label": "tab:matched_controls",
       "path": "evidence/reference/tables/05-matched-controls.tex",
-      "source_sha256": "ee4b2b88b1ef1aec3dacfcb6a80067af231e1b441b7a083f85746d818f0f0efc"
+      "source_sha256": "6ae9f0a36a82dd33c5eaf0ea26b207b6389e2e02b897154f938ea6d337739cf0"
     },
     {
       "number": 6,
@@ -50,7 +50,7 @@
       "number": 8,
       "label": "tab:additional_baselines",
       "path": "evidence/reference/tables/08-additional-baselines.tex",
-      "source_sha256": "f3d478ad6d84d953eeb30a704596ccc9a86a1c20edd6f61394a610f6f3753267"
+      "source_sha256": "92f1a234219b6036f6bb88ca2cf7d468124d39b916f7c1b5e78323a36da66c30"
     },
     {
       "number": 9,
@@ -98,7 +98,7 @@
       "number": 16,
       "label": "tab:decision_audit",
       "path": "evidence/reference/tables/16-decision-audit.tex",
-      "source_sha256": "ee4b2b88b1ef1aec3dacfcb6a80067af231e1b441b7a083f85746d818f0f0efc"
+      "source_sha256": "6ae9f0a36a82dd33c5eaf0ea26b207b6389e2e02b897154f938ea6d337739cf0"
     },
     {
       "number": 17,
