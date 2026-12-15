@@ -14,5 +14,8 @@ dependencies = ["numpy==2.3.5", "scipy==1.18.0"]
 figures = ["matplotlib==3.10.6"]
 construction = ["scikit-learn==1.7.2", "joblib==1.5.3", "threadpoolctl"]
 
+[project.urls]
+Repository = "https://github.com/nicosama14/sage-fd"
+
 [tool.setuptools.packages.find]
 where = ["src"]

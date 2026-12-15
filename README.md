@@ -1,45 +1,76 @@
 # SAGE-FD
 
-Research code and paper evidence for *SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery*.
+[![CI](https://github.com/nicosama14/sage-fd/actions/workflows/ci.yml/badge.svg)](https://github.com/nicosama14/sage-fd/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-SAGE-FD uses Integrated Gradients from training data to propose measurements on the native multichannel power spectrum. Validation selects a feature design and a standalone multinomial logistic model. At inference, the model computes class scores directly from the selected measurements, so each predicted-versus-rival log-odds contrast is exactly the sum of a reference term and one signed contribution per measurement.
+Research implementation and paper evidence for **SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery**.
+
+SAGE-FD (*Saliency-Guided Explicit Fault Diagnosis*) uses Integrated Gradients on training vibration spectra to propose candidate sensor channels and frequency intervals, selects spectral coverage and feature families (`spectral5` or `micro5`) through a two-stage validation policy with boundary-perturbed fitting for localized descriptors, and deploys a standalone multinomial logistic classifier. At inference, class scores evaluate directly from physical measurements without running a neural network, decomposing every predicted-versus-rival log-odds contrast into a reference term and one exact signed contribution per measurement.
 
 > **Package naming note:** The core Python library is named `xgsfd` (`src/xgsfd/`) for compatibility with the sealed reference implementation, while the framework and repository are named **SAGE-FD**.
 
-## Quick start (offline, no raw datasets required)
+![SAGE-FD overview](docs/assets/framework.png)
 
-Use Python 3.12 or newer. From a fresh checkout, install the pinned runtime dependencies into an isolated environment and run:
+## Installation & quick check
+
+Use Python 3.12 or newer. From a fresh checkout, install the pinned dependencies into an isolated environment and run the self-contained demo and test suite:
 
 ```sh
 python -m venv .venv
 # Activate .venv for your platform
 python -m pip install -r requirements.txt
-python scripts/reproduce.py verify
 python scripts/demo.py
-python scripts/reproduce.py all --output outputs/paper-local
 python -m unittest discover -s tests -v
 ```
 
-- `reproduce.py verify` checks the SHA-256 digest of every tracked repository file against `manifests/release-integrity.json`.
-- `demo.py` runs `waveform → PSD → measurements → probabilities → exact log-odds audit` on a deterministic synthetic two-tone waveform.
-- `reproduce.py all` recomputes the SAGE-FD holdout rows of Table III from frozen confusion matrices, Table VIII from frozen out-of-fold predictions (including paired acquisition-bootstrap intervals and penalty-boundary counts), Table XIV from CWRU out-of-fold predictions, the repeated scores for Tables VI and VII, the adaptive and shifted-spectra results (Tables IX and XII), the measured latency/memory benchmark (Table XV), KAIST boundary results, six recovered cases from Table XVI, and Table XVII's physical audit, and redraws Figs. 3–5. For fitted-model exports, these commands verify and rescore archived outputs rather than retraining models from raw waveforms.
+## Minimal Python usage
 
-## Reproduction scope
+With `src` on `PYTHONPATH` (or after `python -m pip install -e . --no-deps`), any one-second vibration waveform maps to a native power spectral density, explicit measurements, posterior probabilities, and an exact additive log-odds audit:
 
-| Scope | Inputs required | What runs | Reference |
-| --- | --- | --- | --- |
-| Self-contained verification & replay | This repository only | Integrity checks, unit tests, synthetic demo, Tables III/VI/VII/VIII/IX/XII/XIV/XV/XVI/XVII checks, Figs. 3–5 | [Artifact-by-artifact guide](docs/REPRODUCTION.md) |
-| Full retraining from public datasets | Raw MAFAULDA, MD-CF, KAIST, or CWRU recordings | 54-fold Table VIII refits (`studies/table8/`), CWRU pipelines (`studies/cwru/`), KAIST & MD-CF reference holdouts | [Data guide](docs/DATA.md), [CWRU](docs/REPRODUCTION.md#cwru-retraining) |
-| Sealed reference bundle | Separate external artifact root (`--external-root`) | Native waveform replay (`predict.py`, `evaluate.py`), candidate refit (`fit.py`), Figs. 2 and 6 from source | [External artifact requirements](docs/REPRODUCTION.md#external-artifacts) |
+```python
+import numpy as np
+from xgsfd.model import contrast, predict
+from xgsfd.signal import native_psd
 
-## Repository map
+fs = 16000
+t = np.arange(fs) / fs
+waveform = np.sin(2 * np.pi * 1000 * t) + 0.1 * np.sin(2 * np.pi * 3500 * t)
+settings = dict(fs_hz=fs, min_hz=2, max_hz=7998, frequency_bins=3999)
+equation = dict(
+    family="micro5",
+    channel_intervals=[[[0, 1250]]],
+    beta=[[-0.2, 0.1, -0.3, 0.2, -0.1], [0.2, -0.1, 0.3, -0.2, 0.1]],
+    intercept=[0.1, -0.1],
+    TRAIN_reference=[-80.0, -80.0, -80.0, -80.0, -80.0],
+)
 
-| Component | Where to look |
+psd = native_psd(waveform, settings)
+phi, logits, probs = predict({0: psd}, equation)
+audit = contrast(phi, equation)  # exact log_odds == audit["reconstructed"]
+```
+
+## Included benchmark studies
+
+- **Native PSD vs. image-based Grad-CAM on CWRU** ([`studies/cwru/`](studies/cwru/)): shared acquisition-grouped evaluation across 64 physical recording groups comparing 2D RGB STFT/Grad-CAM extraction against native PSD designs at matched parameter budgets.
+- **Full-coverage spectral spacing and $L_1$ baselines** ([`studies/table8/`](studies/table8/)): 54 acquisition-grouped folds across MAFAULDA, MD-CF, and KAIST comparing uniform bands, logarithmic bands, and full-spectrum $L_1$ logistic regression.
+- **Boundary-perturbation robustness & variable-speed coverage** ([`studies/kaist_holdout/`](studies/kaist_holdout/), [`studies/md_reference/`](studies/md_reference/)): factorial boundary-shift evaluation (`N0A0`/`N1A0`/`N0A1`/`N1A1`) on KAIST and narrow-band vs. full-coverage quantile ablation on MD-CF.
+- **Repeated grouped validation, condition transfer, spectral-shift stress, CPU cost & decision audits** ([`scripts/reproduce.py`](scripts/reproduce.py), [`evidence/`](evidence/)): self-contained verification, bootstrap intervals, latency/memory records, and figure generation over archived out-of-fold outputs.
+
+## Paper reproduction
+
+Reviewers and readers can verify the sealed snapshot and regenerate the self-contained tables and plots without downloading raw datasets:
+
+```sh
+python scripts/reproduce.py verify
+python scripts/reproduce.py all --output outputs/paper-local
+```
+
+| Documentation | Purpose |
 | --- | --- |
-| Reference tables, figures, and per-item regeneration guide | [Reproduction guide](docs/REPRODUCTION.md), [snapshot identity](manifests/manuscript.json) |
-| Acquisition IDs, grouped-fold roles, settings, and data sources | [Data guide](docs/DATA.md), [split manifests](evidence/splits/) |
-| Core PSD, feature extraction, selection, and audit implementation | [Scientific protocol](docs/PROTOCOL.md), `src/xgsfd/` |
-| Full retraining studies (Table VIII, CWRU, KAIST/MD-CF holdouts) | `studies/` |
+| [Reproduction guide](docs/REPRODUCTION.md) | Table-by-table and figure-by-figure artifact map, external bundle requirements, and retraining commands |
+| [Data and partitions](docs/DATA.md) | Dataset providers, signal settings, SHA-256 verification, and grouped split manifests (`evidence/splits/`) |
+| [Scientific protocol](docs/PROTOCOL.md) | Native PSD definition, teacher attribution criteria, two-stage selection rules, and audit equations |
+| [Manuscript manifest](manifests/manuscript.json) | Snapshot SHA-256 hashes and reference LaTeX exports |
 
 ## Scientific scope
 

@@ -4,6 +4,7 @@ type: software
 title: "SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery"
 version: 0.1.0
 license: MIT
+repository-code: "https://github.com/nicosama14/sage-fd"
 authors:
   - family-names: Salguero España
     given-names: Nicolas
