@@ -12,7 +12,7 @@ python scripts/evaluate.py
 python -m unittest discover -s tests -v
 ```
 
-`scripts/reproduce.py verify` validates every sealed file against [`manifests/release-integrity.json`](../manifests/release-integrity.json). `scripts/reproduce.py all` rescores the packaged out-of-fold predictions, checks all paired acquisition bootstrap intervals and exact decision audits, exports CSV/JSON summaries for Tables III–XVII, and regenerates Figs. 2–6.
+`scripts/reproduce.py verify` validates every sealed file against [`manifests/release-integrity.json`](../manifests/release-integrity.json). `scripts/reproduce.py all` rescores the released out-of-fold predictions for Tables VI–VIII and XIV, recomputes the paired intervals for Table VIII, verifies the exact decision audits, exports the table summaries described below, and regenerates Figs. 2–6.
 
 ## Artifact map
 
@@ -21,8 +21,8 @@ The reference TeX fragments under [`evidence/reference/tables/`](../evidence/ref
 | Table | Reference | Self-contained verification and regeneration |
 | --- | --- | --- |
 | I | [Literature positioning](../evidence/reference/tables/01-literature-positioning.tex) | Author synthesis. |
-| II | [Datasets and reference holdout](../evidence/reference/tables/02-datasets.tex) | Signal settings in [`manifests/data.json`](../manifests/data.json) and exact acquisition roles in the `reference_holdout` column of [`evidence/splits/`](../evidence/splits/). |
-| III | [Reference-holdout systems](../evidence/reference/tables/03-system-comparison.tex) | `reproduce.py tables` exports all system rows and verifies selected SAGE-FD confusion matrices; `evaluate.py` replays validation and test predictions; `studies/reference_holdout/run.py` retrains end-to-end from raw data. |
+| II | [Datasets and reference holdout](../evidence/reference/tables/02-datasets.tex) | Signal settings in [`manifests/data.json`](../manifests/data.json) and the adopted acquisition roles in the `reference_holdout` column of [`evidence/splits/`](../evidence/splits/). |
+| III | [Reference-holdout systems](../evidence/reference/tables/03-system-comparison.tex) | `reproduce.py tables` exports all system rows and verifies selected SAGE-FD confusion matrices; `evaluate.py` replays validation and test predictions; `studies/reference_holdout/run.py` retrains from a prepared native PSD corpus. |
 | IV | [MD-CF coverage ablation](../evidence/reference/tables/04-coverage-ablation.tex) | `reproduce.py tables` exports all six ablation rows from [`evidence/reference-holdout/results/table4_md_cf.json`](../evidence/reference-holdout/results/table4_md_cf.json); retrained by `studies/reference_holdout/run.py`. |
 | V | [KAIST matched controls](../evidence/reference/tables/05-matched-controls.tex) | `reproduce.py tables` exports all matched controls from [`evidence/reference-holdout/results/table5_kaist.json`](../evidence/reference-holdout/results/table5_kaist.json); retrained by `studies/reference_holdout/run.py`. |
 | VI | [Repeated construction](../evidence/reference/tables/06-repeated-construction.tex) | `reproduce.py tables` rescores the 18-fold out-of-fold predictions for MD-CF ([`evidence/md-repeated/`](../evidence/md-repeated/)) and KAIST ([`evidence/crossdataset/`](../evidence/crossdataset/)). |
@@ -66,15 +66,15 @@ Obtain the raw recordings from the providers listed in [Data and partitions](DAT
 
 ### 1. Reference holdouts, ablations, audits, and reference latency (Tables III–V, XVI–XVII, Figs. 2, 3, 6)
 
+Pass a prepared native PSD corpus to `--source-root`. Its `data/prepared/<dataset>/` directories contain the dataset settings, acquisition and split manifests, and per-acquisition PSD files. The offline checks above use the released evidence bundle directly.
+
 ```sh
 python studies/reference_holdout/run.py \
-  --mafaulda /path/to/MAFAULDA \
-  --md-cf /path/to/MD-CF \
-  --kaist /path/to/KAIST \
+  --source-root /path/to/prepared-corpus \
   --output outputs/reference-holdout-retrained
 ```
 
-This script verifies source SHA-256 digests against [`evidence/splits/`](../evidence/splits/), computes native Welch PSDs, trains the three teacher CNN seeds (`1732`–`1734`), extracts `TRAIN`-only Integrated Gradients profiles, performs `VAL`-only two-stage selection, evaluates the MD-CF coverage ablation and KAIST matched controls and boundary factorial, benchmarks single-thread CPU latency (SAGE-FD vs. teacher CNN), and writes all 21 exact decision audits.
+The runner uses the released reference roles, trains the three teacher CNN seeds (`1732`–`1734`), extracts `TRAIN`-only Integrated Gradients profiles, and selects configurations using `VAL`. It evaluates the ablations and boundary recipes and writes the decision audits. The MD-CF validation and test roles were reconstructed from archived outcomes. The optional `--raw-mafaulda`, `--raw-md-cf`, and `--raw-kaist` arguments enable single-thread waveform-to-probability timing. The runner checks the raw timing inputs against the released acquisition hashes.
 
 ### 2. Full-coverage spacing and $L_1$ baselines (Table VIII)
 

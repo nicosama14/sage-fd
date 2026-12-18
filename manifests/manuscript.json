@@ -1,8 +1,9 @@
 {
   "title": "SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery",
-  "snapshot_date": "2026-12-17",
-  "manuscript_pdf_sha256": "7f25413c5ae08869da0377215cdeb56c0cbb00a38532198019642fe7e795e714",
-  "latex_submission_sha256": "e015b9f0e3d9c8458d879927b8e954ec4037c24b21052d8d3a632912409b6906",
+  "snapshot_date": "2026-12-18",
+  "manuscript_pdf_sha256": "50d5a3288ceba26ca4232752233404d6c4843855c1731a87e25df519bf184c4e",
+  "latex_submission_sha256": "5ecf88e563b67db9eae4620e634e52d477e86dba0dfd82c0415890d192439789",
+  "cover_letter_docx_sha256": "652e685c0f6a17f410f003c7b12461d58d6b35938b9b220e7ae84969bbb1407f",
   "tables": [
     {
       "number": 1,
@@ -14,7 +15,7 @@
       "number": 2,
       "label": "tab:datasets",
       "path": "evidence/reference/tables/02-datasets.tex",
-      "source_sha256": "28b7a32ed6b9335de24c0f47931dea971d475ddd9830cf1f35ba5628beb6247a"
+      "source_sha256": "0d9ccaaa9b539cddb629c20c0b07b9cc5bcbebb53fe2075d63a3cec942d98044"
     },
     {
       "number": 3,
@@ -140,7 +141,7 @@
       "path": "evidence/reference/figures/06-decision-audits.pdf"
     }
   ],
-  "release_tag": "v1.0.0",
+  "release_tag": "v1.0.1",
   "reference_holdout_source_sha256": {
     "manifests/data.json": "c97892c27ea65f58b34f3e03b2cebe9f34584e29e288cfe054c1b72f29557a43",
     "manifests/selection.json": "22790997d3f72eb5138b0676b3fd50a284fa500899c5173192fa44c7a1408085",

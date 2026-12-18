@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, cite the exact version and the associated manuscript when available."
 type: software
 title: "SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery"
-version: 1.0.0
-date-released: "2026-12-17"
+version: 1.0.1
+date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/nicosama14/sage-fd"
 authors:
