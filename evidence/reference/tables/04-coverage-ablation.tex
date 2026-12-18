@@ -9,14 +9,14 @@
 \toprule
 \textbf{Design / Control} & \textbf{Feature Family} & \textbf{Variables ($\bm{D}$)} & $C_{\mathrm{LR}}^*$ & \textbf{VAL (\%)} & \textbf{TEST (\%)} \\
 \midrule
-Narrow Band ($L_4$) & \texttt{spectral5} & 20 & 0.1 & 39.01 & 46.82 \\
-Narrow Band ($L_4$) & \texttt{micro5} & 20 & 0.1 & 46.10 & 31.83 \\
-Full Quantile ($P_4$) & \texttt{spectral5} & 20 & 1.0 & 81.95 & 96.36 \\
-Full Quantile ($P_4$) & \texttt{micro5} & 20 & 10.0 & \textbf{92.48} & \textbf{97.37} \\
-Input magnitude & \texttt{micro5} & 20 & 1.0 & 87.74 & 99.04 \\
-Permuted IG & \texttt{micro5} & 20 & 1.0 & 87.11 & 99.40 \\
+Narrow Band ($L_4$) & \texttt{spectral5} & 20 & 1.0 & 54.47 & 61.72 \\
+Narrow Band ($L_4$) & \texttt{micro5} & 20 & 0.1 & 36.28 & 48.21 \\
+Full Quantile ($P_4$) & \texttt{spectral5} & 20 & 1.0 & 84.44 & 98.85 \\
+Full Quantile ($P_4$) & \texttt{micro5} & 20 & 10.0 & \textbf{91.07} & \textbf{96.74} \\
+Input magnitude & \texttt{micro5} & 20 & 0.1 & 83.33 & 99.40 \\
+Permuted IG & \texttt{micro5} & 20 & 1.0 & 87.97 & 99.40 \\
 \bottomrule
 \end{tabular*}
 \par\smallskip
-{\scriptsize\raggedright All rows use $N_0A_0$. The IG ablation uses seed 1733 and VAL selects $C_{\mathrm{LR}}$ from $\{0.1, 1.0, 10.0\}$. Controls form four quantile regions from TRAIN input magnitude or permuted IG. Bold marks the adopted design.\par}
+{\scriptsize\raggedright All rows use $N_0A_0$. The IG ablation uses seed 1732 and VAL selects $C_{\mathrm{LR}}$ from $\{0.1, 1.0, 10.0\}$. Controls form four quantile regions from TRAIN input magnitude or permuted IG. Bold marks the adopted design.\par}
 \end{table}

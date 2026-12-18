@@ -1,4 +1,4 @@
-"""Verify the paper artifact and regenerate its self-contained outputs."""
+"""Verify the repository integrity and regenerate all self-contained outputs."""
 import argparse
 import csv
 import json
@@ -40,9 +40,47 @@ def holdout_summary():
         accuracy = float(confusion.trace() / confusion.sum())
         np.testing.assert_allclose([macro_f1, accuracy], [expected["macro_f1"], expected["accuracy"]],
                                    atol=1e-12, rtol=0)
-        rows.append(dict(dataset=dataset, model=source["id"], macro_f1_percent=100*macro_f1,
-                         accuracy_percent=100*accuracy, observations=int(confusion.sum())))
+        rows.append(dict(dataset=dataset, model=source["id"], family=source["family"],
+                         channels=len(source["channels"]), variables=source["variables"],
+                         val_macro_f1_percent=100 * source["VAL"]["macro_f1"],
+                         test_macro_f1_percent=100 * macro_f1,
+                         test_accuracy_percent=100 * accuracy, observations=int(confusion.sum())))
     return rows
+
+
+def reference_rows_csv(payload, datasets=None):
+    rows = []
+    if datasets is not None:
+        for ds in datasets:
+            ds_data = payload[ds]
+            for name, r in ds_data["rows"].items():
+                rows.append(dict(dataset=ds, entry=name, id=r["id"], family=r["family"],
+                                 channels=len(r["channels"]), dimension=r["dimension"],
+                                 parameters=r["parameters"], C=r["C"], recipe=r["recipe"],
+                                 val_nominal_percent=r["VAL_percent"], val_min_percent=r["VAL_worst_percent"],
+                                 test_nominal_percent=r["TEST_percent"], test_min_percent=r["TEST_worst_percent"]))
+            best_seed = str(ds_data["best_teacher_seed"])
+            t = ds_data["teachers"][best_seed]
+            rows.append(dict(dataset=ds, entry="Teacher_CNN", id=f"seed_{best_seed}", family="CNN",
+                             channels="", dimension="", parameters=t["parameters"], C="", recipe="",
+                             val_nominal_percent=100 * t["VAL"], val_min_percent="",
+                             test_nominal_percent=100 * t["TEST"], test_min_percent=""))
+    else:
+        for name, r in payload["rows"].items():
+            rows.append(dict(entry=name, id=r["id"], family=r["family"],
+                             channels=len(r["channels"]), dimension=r["dimension"],
+                             parameters=r["parameters"], C=r["C"], recipe=r["recipe"],
+                             val_nominal_percent=r["VAL_percent"], val_min_percent=r["VAL_worst_percent"],
+                             test_nominal_percent=r["TEST_percent"], test_min_percent=r["TEST_worst_percent"]))
+    return rows
+
+
+def reference_latency_rows(payload):
+    return [
+        dict(dataset=ds, sage_channels=v["sage_channels"], cnn_channels=v["cnn_channels"],
+             sage_fd_median_ms=v["SAGE_FD_median_ms"], teacher_cnn_median_ms=v["Teacher_CNN_median_ms"])
+        for ds, v in payload.items()
+    ]
 
 
 def write_csv(path, rows):
@@ -65,50 +103,71 @@ def main():
         parser.error("--output is required for generated results")
     out = args.output.resolve()
     evidence = ROOT / "evidence"
+    ref_root = evidence / "reference-holdout"
     if any(out.is_relative_to(ROOT / name) for name in ("evidence", "configs", "manifests", "src", "scripts")):
         parser.error("Choose an output outside source and reference directories")
     out.mkdir(parents=True, exist_ok=False)
     if args.stage in ("tables", "all"):
-        from replay_table8 import table8
         from replay_cwru import table14
         from replay_decision_cases import decision_cases
-        from replay_derivatives import adaptive_scores, runtime_scores, spectral_shift_scores
-        from replay_repeated_scores import repeated_scores
+        from replay_derivatives import (adaptive_scores, excluded_load_scores,
+                                        excluded_speed_scores, runtime_scores,
+                                        spectral_shift_scores)
         from replay_kaist_holdout import physical_case, replay_kaist_holdout
+        from replay_repeated_scores import repeated_scores
+        from replay_table8 import table8
+
+        write_csv(out / "table-03-selected-sage-fd.csv", holdout_summary())
+        write_csv(out / "table-03-system-comparison.csv",
+                  reference_rows_csv(read(ref_root / "results/table3.json"), ("MAFAULDA", "MD-CF", "KAIST")))
+        write_csv(out / "table-04-md-cf-ablation.csv",
+                  reference_rows_csv(read(ref_root / "results/table4_md_cf.json")))
+        write_csv(out / "table-05-kaist-controls.csv",
+                  reference_rows_csv(read(ref_root / "results/table5_kaist.json")))
+
+        md = evidence / "md-repeated"
+        write_csv(out / "table-06-md-cf.csv",
+                  repeated_scores("MD-CF", md / "table6-oof.npz", read(md / "table-6-md-cf.json")["table_6"]))
+        cross = evidence / "crossdataset"
+        cross_scores = read(cross / "table-6-7-scores.json")
+        write_csv(out / "table-06-kaist.csv",
+                  repeated_scores("KAIST", cross / "kaist-table6-oof.npz", cross_scores["table_6_KAIST"]))
+        mafaulda_expected = {f"{template}__{method}": results for template, methods in
+                             cross_scores["table_7_MAFAULDA"].items() for method, results in methods.items()}
+        write_csv(out / "table-07-mafaulda.csv",
+                  repeated_scores("MAFAULDA", cross / "mafaulda-table7-oof.npz", mafaulda_expected))
 
         rows, report = table8(evidence, read(evidence / "table8" / "source.json"))
-        holdout = holdout_summary()
-        write_csv(out / "table-03-selected-sage-fd.csv", holdout)
-        md = evidence / "md-repeated"
-        repeated = repeated_scores("MD-CF", md / "table6-oof.npz", read(md / "table-6-md-cf.json")["table_6"])
-        write_csv(out / "table-06-md-cf-refit.csv", repeated)
-        cross = evidence / "crossdataset"
-        comparison = read(cross / "refit-comparison.json")
-        kaist_scores = repeated_scores("KAIST", cross / "kaist-table6-oof.npz", comparison["table_6_KAIST"])
-        write_csv(out / "table-06-kaist-refit.csv", kaist_scores)
-        mafaulda_expected = {f"{template}__{method}": results for template, methods in
-                             comparison["table_7_MAFAULDA"].items() for method, results in methods.items()}
-        mafaulda_scores = repeated_scores("MAFAULDA", cross / "mafaulda-table7-oof.npz", mafaulda_expected)
-        write_csv(out / "table-07-mafaulda-refit.csv", mafaulda_scores)
         write_csv(out / "table-08.csv", rows)
         write_json(out / "table-08-checks.json", report)
-        write_csv(out / "table-14.csv", table14(evidence, read(evidence / "cwru" / "comparison.json")))
-        ref = read(evidence / "kaist-holdout" / "numeric_comparison.json")
-        write_csv(out / "kaist-boundary-recipes.csv", replay_kaist_holdout(evidence, ref))
-        kaist = evidence / "kaist-holdout"
-        example = read(kaist / "cases.json")["kaist::4Nm_Normal|second=0"]
-        write_csv(out / "table-17.csv", physical_case(example, read(kaist / "inference-equation.json")))
-        write_json(out / "table-16-recovered-cases.json", decision_cases(evidence))
-        derived = evidence / "derived"
-        write_csv(out / "table-09-adaptive-refit.csv", adaptive_scores(read(derived / "adaptive-replay.json")))
-        write_csv(out / "table-12-spectral-shift-refit.csv", spectral_shift_scores(read(derived / "spectral-shift.json")))
-        write_csv(out / "table-15-measured-cost.csv", runtime_scores(read(derived / "compact-cost.json")))
-    if args.stage in ("figures", "all"):
-        from plot_md_cf import plot_curves
-        from plot_kaist_holdout import plot_curves as plot_kaist
 
-        plot_curves(read(evidence / "figure-data" / "md-cf-curves.json"), out)
-        plot_kaist(read(evidence / "kaist-holdout" / "numeric_comparison.json"), out)
+        derived = evidence / "derived"
+        write_csv(out / "table-09-adaptive.csv", adaptive_scores(read(derived / "adaptive-replay.json")))
+        cond = read(evidence / "condition-transfer" / "table-10-11-scores.json")
+        write_csv(out / "table-10-excluded-speeds.csv", excluded_speed_scores(cond))
+        write_csv(out / "table-11-matched-loads.csv", excluded_load_scores(cond))
+        write_csv(out / "table-12-spectral-shift.csv", spectral_shift_scores(read(derived / "spectral-shift.json")))
+        write_csv(out / "table-14.csv", table14(evidence, read(evidence / "cwru" / "comparison.json")))
+        write_csv(out / "table-15-measured-cost.csv", runtime_scores(read(derived / "compact-cost.json")))
+        write_csv(out / "table-15-reference-latency.csv",
+                  reference_latency_rows(read(ref_root / "results/reference_latency.json")))
+
+        ref_kaist = read(ref_root / "results/fig3_kaist_factorial.json")
+        write_csv(out / "kaist-boundary-recipes.csv", replay_kaist_holdout(evidence, ref_kaist))
+        write_json(out / "table-16-audited-cases.json", decision_cases(evidence))
+        write_csv(out / "table-17.csv", physical_case(evidence))
+
+    if args.stage in ("figures", "all"):
+        from generate_decision_audits import generate_figure as plot_audits
+        from generate_fig2 import generate_figure as plot_geometries
+        from plot_kaist_holdout import plot_curves as plot_kaist
+        from plot_md_cf import plot_curves as plot_md_cf
+
+        plot_geometries(ref_root, out)
+        plot_kaist(read(ref_root / "results/fig3_kaist_factorial.json"), out)
+        plot_md_cf(read(evidence / "figure-data" / "md-cf-curves.json"), out)
+        plot_audits(ref_root, out)
+
     print(f"Verified {verified} files. Generated outputs in {out}")
 
 

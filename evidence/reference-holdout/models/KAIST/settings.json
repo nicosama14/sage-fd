@@ -1,0 +1,21 @@
+{
+  "fs_hz": 25600,
+  "min_hz": 2,
+  "max_hz": 10000,
+  "frequency_bins": 5000,
+  "channels": [
+    "Point1",
+    "Point2",
+    "Point3",
+    "Point4"
+  ],
+  "labels": [
+    "healthy",
+    "imbalance",
+    "misalignment",
+    "bearing_inner_race",
+    "bearing_outer_race"
+  ],
+  "archive_name": "vibration.zip",
+  "selection": "all_45_vibration_captures;native_stored_scale;nominal_3010rpm;loads_0_2_4Nm"
+}

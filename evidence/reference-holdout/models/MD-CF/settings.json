@@ -1,0 +1,20 @@
+{
+  "fs_hz": 16000,
+  "min_hz": 2,
+  "max_hz": 7998,
+  "frequency_bins": 3999,
+  "channels": [
+    "Data"
+  ],
+  "labels": [
+    "healthy",
+    "imbalance",
+    "misalignment",
+    "looseness",
+    "bearing_ball_fault",
+    "bearing_inner_race",
+    "bearing_outer_race"
+  ],
+  "archive_name": "Multi-domain vibration dataset with various bearing types under compound machine fault scenarios subset 1 (deep groove ball bearing).zip",
+  "selection": "16kHz_single_fault_families;compound_and_8kHz_preserved_in_original_archive"
+}

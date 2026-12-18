@@ -1,0 +1,449 @@
+{
+  "cohort_count": 72,
+  "class_counts": {
+    "0": 12,
+    "1": 12,
+    "2": 12,
+    "3": 12,
+    "4": 12,
+    "5": 12
+  },
+  "relative_PSD_dB_range": [
+    -32.042707060787926,
+    0.0
+  ],
+  "samples": [
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/16.1792|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/16.1792",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/26.624|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/26.624",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/52.4288|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/52.4288",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/15.1552|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/15.1552",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/40.3456|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/40.3456",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/55.7056|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/55.7056",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/20.2752|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/20.2752",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/38.2976|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/38.2976",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/60.416|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/60.416",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/13.1072|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/13.1072",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/36.4544|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/36.4544",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::normal/47.7184|second=2|all_channels",
+      "acquisition_id": "mafaulda::normal/47.7184",
+      "segment_index": 2,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/35g/22.9376|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/35g/22.9376",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/6g/42.5984|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/6g/42.5984",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/10g/48.5376|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/10g/48.5376",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/20g/16.1792|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/20g/16.1792",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/30g/35.2256|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/30g/35.2256",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/30g/47.7184|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/30g/47.7184",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/10g/19.2512|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/10g/19.2512",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/30g/33.9968|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/30g/33.9968",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/30g/45.4656|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/30g/45.4656",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/20g/24.7808|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/20g/24.7808",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/10g/36.0448|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/10g/36.0448",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::imbalance/10g/55.0912|second=2|all_channels",
+      "acquisition_id": "mafaulda::imbalance/10g/55.0912",
+      "segment_index": 2,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/1.5mm/22.3232|second=2|all_channels",
+      "acquisition_id": "mafaulda::horizontal-misalignment/1.5mm/22.3232",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/0.63mm/34.2016|second=2|all_channels",
+      "acquisition_id": "mafaulda::vertical-misalignment/0.63mm/34.2016",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/0.51mm/61.2352|second=2|all_channels",
+      "acquisition_id": "mafaulda::vertical-misalignment/0.51mm/61.2352",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/2.0mm/22.7328|second=2|all_channels",
+      "acquisition_id": "mafaulda::horizontal-misalignment/2.0mm/22.7328",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/1.0mm/44.6464|second=2|all_channels",
+      "acquisition_id": "mafaulda::horizontal-misalignment/1.0mm/44.6464",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/1.27mm/52.224|second=2|all_channels",
+      "acquisition_id": "mafaulda::vertical-misalignment/1.27mm/52.224",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/1.40mm/18.2272|second=2|all_channels",
+      "acquisition_id": "mafaulda::vertical-misalignment/1.40mm/18.2272",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/1.0mm/30.5152|second=2|all_channels",
+      "acquisition_id": "mafaulda::horizontal-misalignment/1.0mm/30.5152",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/1.78mm/45.056|second=2|all_channels",
+      "acquisition_id": "mafaulda::vertical-misalignment/1.78mm/45.056",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/0.63mm/20.48|second=2|all_channels",
+      "acquisition_id": "mafaulda::vertical-misalignment/0.63mm/20.48",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::horizontal-misalignment/1.0mm/43.4176|second=2|all_channels",
+      "acquisition_id": "mafaulda::horizontal-misalignment/1.0mm/43.4176",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::vertical-misalignment/1.78mm/50.3808|second=2|all_channels",
+      "acquisition_id": "mafaulda::vertical-misalignment/1.78mm/50.3808",
+      "segment_index": 2,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/ball_fault/0g/23.9616|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/ball_fault/0g/23.9616",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/25.8048|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/ball_fault/0g/25.8048",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/46.4896|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/ball_fault/0g/46.4896",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/12.9024|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/ball_fault/0g/12.9024",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/40.3456|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/ball_fault/0g/40.3456",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/56.32|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/ball_fault/0g/56.32",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/24.3712|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/ball_fault/0g/24.3712",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/ball_fault/0g/27.0336|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/ball_fault/0g/27.0336",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/50.9952|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/ball_fault/0g/50.9952",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/21.504|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/ball_fault/0g/21.504",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/ball_fault/0g/37.4784|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/ball_fault/0g/37.4784",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/ball_fault/0g/57.344|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/ball_fault/0g/57.344",
+      "segment_index": 2,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/13.1072|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/cage_fault/0g/13.1072",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/cage_fault/0g/39.5264|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/cage_fault/0g/39.5264",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/55.9104|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/cage_fault/0g/55.9104",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/23.1424|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/cage_fault/0g/23.1424",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/29.4912|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/cage_fault/0g/29.4912",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/cage_fault/0g/48.5376|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/cage_fault/0g/48.5376",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/14.1312|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/cage_fault/0g/14.1312",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/38.5024|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/cage_fault/0g/38.5024",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/51.4048|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/cage_fault/0g/51.4048",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/cage_fault/0g/24.3712|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/cage_fault/0g/24.3712",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/cage_fault/0g/28.672|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/cage_fault/0g/28.672",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/cage_fault/0g/58.7776|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/cage_fault/0g/58.7776",
+      "segment_index": 2,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/outer_race/0g/23.552|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/outer_race/0g/23.552",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/outer_race/0g/42.1888|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/outer_race/0g/42.1888",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/60.416|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/outer_race/0g/60.416",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/15.5648|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/outer_race/0g/15.5648",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/29.4912|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/outer_race/0g/29.4912",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/outer_race/0g/56.5248|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/outer_race/0g/56.5248",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/20.6848|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/outer_race/0g/20.6848",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/41.7792|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/outer_race/0g/41.7792",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/49.7664|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/outer_race/0g/49.7664",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/21.504|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/outer_race/0g/21.504",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::overhang/outer_race/0g/27.648|second=2|all_channels",
+      "acquisition_id": "mafaulda::overhang/outer_race/0g/27.648",
+      "segment_index": 2,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MAFAULDA|mafaulda::underhang/outer_race/0g/61.2352|second=2|all_channels",
+      "acquisition_id": "mafaulda::underhang/outer_race/0g/61.2352",
+      "segment_index": 2,
+      "class_id": 5
+    }
+  ]
+}

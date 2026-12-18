@@ -5,22 +5,21 @@
 \scriptsize
 \setlength{\tabcolsep}{2.0pt}
 \renewcommand{\arraystretch}{1.08}
-MAFAULDA & Healthy & Healthy (Outer race) & $-2.070$ & Ch5 [2502, 5000] $\ell$ (dB) ($-4.12$); Ch2 [2502, 5000] $\ell$ (dB) ($+2.23$); Ch2 [2502, 5000] $\sigma$ (Hz) ($+1.93$) & $+3.180$ & $8.9\times10^{-16}$ \\
-MAFAULDA & Imbalance & Imbalance (Healthy) & $+3.759$ & Ch5 [2, 2500] $\sigma$ (Hz) ($+5.20$); Ch2 [2, 2500] $H$ ($-2.75$); Ch2 [2502, 5000] $\sigma$ (Hz) ($-2.24$) & $+3.064$ & $3.1\times10^{-15}$ \\
-MAFAULDA & Healthy & Imbalance (Healthy) & $+3.759$ & Ch5 [2, 2500] $H$ ($-3.07$); Ch5 [2, 2500] $\ell$ (dB) ($+2.19$); Ch5 [2, 2500] $\sigma$ (Hz) ($+1.46$) & $+0.389$ & $1.8\times10^{-15}$ \\
-\midrule
-MD-CF & Healthy & Healthy (Imbalance) & $-3.361$ & Ch0 [2404, 2770] $\psi$ (dB) ($+23.96$); Ch0 [4578, 5178] $\psi$ (dB) ($+18.29$); Ch0 [936, 1300] $\psi$ (dB) ($-17.31$) & $+0.823$ & $9.8\times10^{-15}$ \\
-MD-CF & Misalignment & Misalignment (Healthy) & $-3.064$ & Ch0 [1302, 1668] $\psi$ (dB) ($+6.00$); Ch0 [7556, 7998] $\psi$ (dB) ($+1.24$); Ch0 [936, 1300] $\psi$ (dB) ($+1.23$) & $+7.968$ & $2.7\times10^{-15}$ \\
-MD-CF & Ball fault & Healthy (Ball fault) & $-1.501$ & Ch0 [2036, 2402] $\psi$ (dB) ($-0.73$); Ch0 [374, 560] $\psi$ (dB) ($+0.69$); Ch0 [936, 1300] $\psi$ (dB) ($+0.60$) & $+0.034$ & $3.6\times10^{-15}$ \\
-\midrule
-KAIST & Healthy & Healthy (Imbalance) & $-2.781$ & Ch3 [12, 74] $\rho$ ($+1.56$); Ch0 [6312, 6374] $\mu$ (Hz) ($-0.97$); Ch0 [12, 74] $\ell$ (dB) ($+0.91$) & $+3.172$ & $2.3\times10^{-13}$ \\
-KAIST & Imbalance & Imbalance (Misalignment) & $+0.476$ & Ch1 [12, 74] $\rho$ ($+3.72$); Ch2 [12, 74] $\rho$ ($-2.31$); Ch0 [12, 74] $\rho$ ($+2.30$) & $+11.037$ & $9.1\times10^{-14}$ \\
-KAIST & Imbalance & Healthy (Imbalance) & $-2.781$ & Ch0 [6312, 6374] $\mu$ (Hz) ($+1.38$); Ch2 [12, 74] $\ell$ (dB) ($-0.55$); Ch2 [12, 74] $H$ ($-0.54$) & $+0.029$ & $2.1\times10^{-13}$ \\
 \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}l l l c p{7.0cm} c c@{}}
 \toprule
 \textbf{Dataset} & \textbf{True State} & \textbf{Pred. (Rival)} & \textbf{Base} & \textbf{Dominant Feature Contributions ($\bm{d_j}$)} & \textbf{Net Log-Odds} & \textbf{Residual} \\
 \midrule
-\decisionauditrows
+MAFAULDA & Healthy & Healthy (Imbalance) & $-6.154$ & Ch5 [2, 2500] $\sigma$ (Hz) ($+6.80$); Ch5 [2, 2500] $\ell$ (dB) ($+6.05$); Ch5 [2, 2500] $H$ ($-4.04$) & $+6.394$ & $1.2\times10^{-14}$ \\
+MAFAULDA & Imbalance & Imbalance (Ball fault) & $+5.107$ & Ch2 [2, 2500] $\mu$ (Hz) ($+5.73$); Ch2 [2, 2500] $\sigma$ (Hz) ($-5.40$); Ch2 [2, 2500] $H$ ($+4.78$) & $+11.578$ & $8.9\times10^{-15}$ \\
+MAFAULDA & Healthy & Cage fault (Healthy) & $-6.105$ & Ch5 [2502, 5000] $\ell$ (dB) ($+15.25$); Ch2 [2, 2500] $\mu$ (Hz) ($-2.20$); Ch2 [2502, 5000] $\sigma$ (Hz) ($-2.02$) & $+0.701$ & $7.1\times10^{-15}$ \\
+\midrule
+MD-CF & Healthy & Healthy (Imbalance) & $-1.176$ & Ch0 [4652, 5204] $\psi$ (dB) ($+21.80$); Ch0 [800, 998] $\psi$ (dB) ($-15.87$); Ch0 [1000, 1396] $\psi$ (dB) ($-14.17$) & $+1.052$ & $1.2\times10^{-14}$ \\
+MD-CF & Misalignment & Misalignment (Healthy) & $-4.215$ & Ch0 [1398, 1794] $\psi$ (dB) ($+5.62$); Ch0 [1000, 1396] $\psi$ (dB) ($+2.61$); Ch0 [800, 998] $\psi$ (dB) ($-1.57$) & $+6.928$ & $1.3\times10^{-14}$ \\
+MD-CF & Healthy & Imbalance (Healthy) & $+1.176$ & Ch0 [4652, 5204] $\psi$ (dB) ($-22.13$); Ch0 [800, 998] $\psi$ (dB) ($+17.11$); Ch0 [1000, 1396] $\psi$ (dB) ($+14.56$) & $+0.005$ & $3.0\times10^{-14}$ \\
+\midrule
+KAIST & Healthy & Healthy (Misalignment) & $-9.510$ & Ch3 [24, 86] $\rho$ ($+4.40$); Ch0 [2904, 2966] $H$ ($-2.43$); Ch1 [2904, 2966] $\ell$ (dB) ($+1.96$) & $+1.067$ & $8.2\times10^{-14}$ \\
+KAIST & Imbalance & Imbalance (Healthy) & $+8.874$ & Ch2 [24, 86] $\rho$ ($-23.93$); Ch1 [24, 86] $\rho$ ($+7.41$); Ch0 [24, 86] $\rho$ ($+6.18$) & $+8.700$ & $2.2\times10^{-13}$ \\
+KAIST & Healthy & Imbalance (Misalignment) & $-0.636$ & Ch1 [2904, 2966] $\ell$ (dB) ($+3.03$); Ch0 [2904, 2966] $H$ ($-1.57$); Ch1 [24, 86] $\ell$ (dB) ($-1.42$) & $+0.287$ & $5.1\times10^{-15}$ \\
 \bottomrule
 \end{tabular*}
 \end{table*}

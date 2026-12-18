@@ -1,0 +1,110 @@
+{
+  "folds_per_dataset": 18,
+  "table_6_KAIST": {
+    "IG": {
+      "macro_f1_percent": 75.35839516075148
+    },
+    "Fisher": {
+      "macro_f1_percent": 71.67102715284815
+    },
+    "Ridge": {
+      "macro_f1_percent": 80.98696550732133
+    },
+    "conventional": {
+      "macro_f1_percent": 81.10682235055798
+    },
+    "uniform": {
+      "macro_f1_percent": 69.19511573559932
+    },
+    "input_magnitude": {
+      "macro_f1_percent": 70.10549211179304
+    },
+    "random_CNN": {
+      "macro_f1_percent": 74.85178050285741
+    },
+    "Ridge_windows": {
+      "macro_f1_percent": 80.66979134374289
+    },
+    "teacher_CNN": {
+      "macro_f1_percent": 71.3611070992066
+    }
+  },
+  "table_7_MAFAULDA": {
+    "1": {
+      "IG": {
+        "macro_f1_percent": 96.46503252041317
+      },
+      "random_CNN": {
+        "macro_f1_percent": 96.67475163818384
+      },
+      "Ridge_descriptors": {
+        "macro_f1_percent": 96.67475163818384
+      },
+      "wrapper": {
+        "macro_f1_percent": 96.40413612314865
+      },
+      "input_magnitude": {
+        "macro_f1_percent": 95.9654409764863
+      }
+    },
+    "2": {
+      "IG": {
+        "macro_f1_percent": 99.51160330415846
+      },
+      "random_CNN": {
+        "macro_f1_percent": 99.53625627537428
+      },
+      "Ridge_descriptors": {
+        "macro_f1_percent": 99.38581201702999
+      },
+      "wrapper": {
+        "macro_f1_percent": 99.46043238165126
+      },
+      "input_magnitude": {
+        "macro_f1_percent": 99.73606788598536
+      }
+    },
+    "3": {
+      "IG": {
+        "macro_f1_percent": 99.8014429201866
+      },
+      "random_CNN": {
+        "macro_f1_percent": 99.80845198716422
+      },
+      "Ridge_descriptors": {
+        "macro_f1_percent": 99.7601014302663
+      },
+      "wrapper": {
+        "macro_f1_percent": 99.84545441765916
+      },
+      "input_magnitude": {
+        "macro_f1_percent": 99.64938320097369
+      }
+    },
+    "6": {
+      "IG": {
+        "macro_f1_percent": 99.89283523217964
+      },
+      "random_CNN": {
+        "macro_f1_percent": 99.89283523217964
+      },
+      "Ridge_descriptors": {
+        "macro_f1_percent": 99.89283523217964
+      },
+      "wrapper": {
+        "macro_f1_percent": 99.89283523217964
+      },
+      "input_magnitude": {
+        "macro_f1_percent": 99.89283523217964
+      }
+    },
+    "joint": {
+      "IG": {
+        "macro_f1_percent": 99.72712977055492
+      },
+      "input_magnitude": {
+        "macro_f1_percent": 99.73690246756485
+      }
+    }
+  }
+}

@@ -59,16 +59,18 @@ class GuidanceAndRegionsTests(unittest.TestCase):
 
 
 class OfflineReplaySmokeTests(unittest.TestCase):
-    def test_demo_and_reproduce_all(self):
-        demo = subprocess.run(
+    def test_cli_entry_points_self_contained(self):
+        for cmd in (
             [sys.executable, str(ROOT / "scripts/demo.py")],
-            cwd=ROOT,
-            capture_output=True,
-            text=True,
-            check=True,
-        )
-        self.assertIn('"reconstructed":', demo.stdout)
+            [sys.executable, str(ROOT / "scripts/verify.py")],
+            [sys.executable, str(ROOT / "scripts/select_model.py")],
+            [sys.executable, str(ROOT / "scripts/predict.py"), "--dataset", "MD-CF"],
+            [sys.executable, str(ROOT / "scripts/evaluate.py")],
+        ):
+            proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, check=True)
+            self.assertTrue(proc.stdout.strip(), f"Empty output from {cmd}")
 
+    def test_reproduce_all(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "repro"
             subprocess.run(
@@ -80,20 +82,30 @@ class OfflineReplaySmokeTests(unittest.TestCase):
             )
             for name in (
                 "table-03-selected-sage-fd.csv",
-                "table-06-kaist-refit.csv",
-                "table-06-md-cf-refit.csv",
-                "table-07-mafaulda-refit.csv",
+                "table-03-system-comparison.csv",
+                "table-04-md-cf-ablation.csv",
+                "table-05-kaist-controls.csv",
+                "table-06-kaist.csv",
+                "table-06-md-cf.csv",
+                "table-07-mafaulda.csv",
                 "table-08.csv",
                 "table-08-checks.json",
-                "table-09-adaptive-refit.csv",
-                "table-12-spectral-shift-refit.csv",
+                "table-09-adaptive.csv",
+                "table-10-excluded-speeds.csv",
+                "table-11-matched-loads.csv",
+                "table-12-spectral-shift.csv",
                 "table-14.csv",
                 "table-15-measured-cost.csv",
-                "table-16-recovered-cases.json",
+                "table-15-reference-latency.csv",
+                "table-16-audited-cases.json",
                 "table-17.csv",
+                "kaist-boundary-recipes.csv",
+                "02-spectral-geometries.pdf",
                 "03-boundary-robustness.pdf",
                 "04-feature-budget.pdf",
                 "05-excluded-speed.pdf",
+                "06-decision-audits.pdf",
+                "16-decision-audit-rows.tex",
             ):
                 target = out / name
                 self.assertTrue(target.is_file(), f"Missing generated artifact: {name}")

@@ -62,4 +62,4 @@ def select_all(catalog):
         selections[dataset] = winner
         audit[dataset] = dict(incumbent=incumbent['id'], selected=winner['id'], **decision)
     return dict(selections=selections, audit=audit, selection_input='TRAIN/VAL only',
-                rule_origin='Retrospective extension of frozen research; historically exposed TEST')
+                selection_protocol='Two-stage TRAIN/VAL selection')

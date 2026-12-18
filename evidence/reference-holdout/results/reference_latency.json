@@ -1,0 +1,302 @@
+{
+  "MAFAULDA": {
+    "dataset": "MAFAULDA",
+    "affinity_mask": 524288,
+    "sage_channels": 2,
+    "cnn_channels": 6,
+    "probes": [
+      "MAFAULDA|mafaulda::normal/13.1072|second=0|all_channels",
+      "MAFAULDA|mafaulda::imbalance/10g/14.5408|second=0|all_channels",
+      "MAFAULDA|mafaulda::horizontal-misalignment/0.5mm/12.288|second=0|all_channels",
+      "MAFAULDA|mafaulda::overhang/ball_fault/0g/12.9024|second=0|all_channels",
+      "MAFAULDA|mafaulda::overhang/cage_fault/0g/13.1072|second=0|all_channels",
+      "MAFAULDA|mafaulda::overhang/outer_race/0g/13.1072|second=0|all_channels"
+    ],
+    "SAGE_FD_median_ms": 2.9168418604651163,
+    "SAGE_FD_range_ms": [
+      2.898581609195402,
+      2.940286046511628
+    ],
+    "Teacher_CNN_median_ms": 11.18664347826087,
+    "Teacher_CNN_range_ms": [
+      11.131973913043478,
+      11.30924347826087
+    ],
+    "rounds": {
+      "SAGE_FD": [
+        {
+          "calls": 85,
+          "wall_ms": 2.9559011764705883,
+          "cpu_ms": 2.9411764705882355
+        },
+        {
+          "calls": 86,
+          "wall_ms": 2.940286046511628,
+          "cpu_ms": 2.9069767441860463
+        },
+        {
+          "calls": 87,
+          "wall_ms": 2.898581609195402,
+          "cpu_ms": 2.8735632183908044
+        },
+        {
+          "calls": 86,
+          "wall_ms": 2.934187209302326,
+          "cpu_ms": 2.7252906976744184
+        },
+        {
+          "calls": 86,
+          "wall_ms": 2.910339534883721,
+          "cpu_ms": 2.7252906976744184
+        },
+        {
+          "calls": 86,
+          "wall_ms": 2.9207988372093023,
+          "cpu_ms": 2.9069767441860463
+        },
+        {
+          "calls": 86,
+          "wall_ms": 2.9128848837209302,
+          "cpu_ms": 3.0886627906976742
+        }
+      ],
+      "Teacher_CNN": [
+        {
+          "calls": 23,
+          "wall_ms": 11.355078260869567,
+          "cpu_ms": 10.869565217391305
+        },
+        {
+          "calls": 23,
+          "wall_ms": 11.209691304347826,
+          "cpu_ms": 11.548913043478262
+        },
+        {
+          "calls": 23,
+          "wall_ms": 11.163595652173912,
+          "cpu_ms": 11.548913043478262
+        },
+        {
+          "calls": 23,
+          "wall_ms": 11.131973913043478,
+          "cpu_ms": 10.869565217391305
+        },
+        {
+          "calls": 23,
+          "wall_ms": 11.30924347826087,
+          "cpu_ms": 11.548913043478262
+        },
+        {
+          "calls": 23,
+          "wall_ms": 11.254126086956521,
+          "cpu_ms": 10.869565217391305
+        },
+        {
+          "calls": 23,
+          "wall_ms": 11.154591304347827,
+          "cpu_ms": 10.869565217391305
+        }
+      ]
+    }
+  },
+  "MD-CF": {
+    "dataset": "MD-CF",
+    "affinity_mask": 524288,
+    "sage_channels": 1,
+    "cnn_channels": 1,
+    "probes": [
+      "MD-CF|md-cf::H_H_16_6204_1200|second=0|Data",
+      "MD-CF|md-cf::U1_H_16_6204_1200|second=0|Data",
+      "MD-CF|md-cf::M1_H_16_6204_1000|second=0|Data",
+      "MD-CF|md-cf::L_H_16_6204_1000|second=0|Data",
+      "MD-CF|md-cf::H_B_16_6204_1000|second=0|Data",
+      "MD-CF|md-cf::H_IR_16_6204_1000|second=0|Data",
+      "MD-CF|md-cf::H_OR_16_6204_1000|second=0|Data"
+    ],
+    "SAGE_FD_median_ms": 0.5775036986089974,
+    "SAGE_FD_range_ms": [
+      0.5759804597701149,
+      0.5793539351851852
+    ],
+    "Teacher_CNN_median_ms": 4.423886842105263,
+    "Teacher_CNN_range_ms": [
+      4.374987931034483,
+      4.454817543859649
+    ],
+    "rounds": {
+      "SAGE_FD": [
+        {
+          "calls": 433,
+          "wall_ms": 0.578408545034642,
+          "cpu_ms": 0.5773672055427251
+        },
+        {
+          "calls": 432,
+          "wall_ms": 0.5789967592592592,
+          "cpu_ms": 0.5787037037037037
+        },
+        {
+          "calls": 435,
+          "wall_ms": 0.5759804597701149,
+          "cpu_ms": 0.5747126436781609
+        },
+        {
+          "calls": 432,
+          "wall_ms": 0.5793539351851852,
+          "cpu_ms": 0.5787037037037037
+        },
+        {
+          "calls": 434,
+          "wall_ms": 0.5763304147465438,
+          "cpu_ms": 0.576036866359447
+        },
+        {
+          "calls": 433,
+          "wall_ms": 0.5781103926096998,
+          "cpu_ms": 0.5773672055427251
+        },
+        {
+          "calls": 434,
+          "wall_ms": 0.576897004608295,
+          "cpu_ms": 0.5400345622119815
+        }
+      ],
+      "Teacher_CNN": [
+        {
+          "calls": 57,
+          "wall_ms": 4.435105263157895,
+          "cpu_ms": 4.385964912280702
+        },
+        {
+          "calls": 57,
+          "wall_ms": 4.396233333333333,
+          "cpu_ms": 4.385964912280702
+        },
+        {
+          "calls": 57,
+          "wall_ms": 4.454817543859649,
+          "cpu_ms": 4.385964912280702
+        },
+        {
+          "calls": 57,
+          "wall_ms": 4.440859649122807,
+          "cpu_ms": 4.385964912280702
+        },
+        {
+          "calls": 57,
+          "wall_ms": 4.411970175438596,
+          "cpu_ms": 4.385964912280702
+        },
+        {
+          "calls": 58,
+          "wall_ms": 4.374987931034483,
+          "cpu_ms": 4.310344827586207
+        },
+        {
+          "calls": 57,
+          "wall_ms": 4.435803508771929,
+          "cpu_ms": 4.385964912280702
+        }
+      ]
+    }
+  },
+  "KAIST": {
+    "dataset": "KAIST",
+    "affinity_mask": 524288,
+    "sage_channels": 4,
+    "cnn_channels": 4,
+    "probes": [
+      "KAIST|kaist::2Nm_Normal|second=0|all_channels",
+      "KAIST|kaist::0Nm_Unbalance_0583mg|second=0|all_channels",
+      "KAIST|kaist::0Nm_Misalign_03|second=0|all_channels",
+      "KAIST|kaist::0Nm_BPFI_03|second=0|all_channels",
+      "KAIST|kaist::0Nm_BPFO_10|second=0|all_channels"
+    ],
+    "SAGE_FD_median_ms": 3.867176923076923,
+    "SAGE_FD_range_ms": [
+      3.84924,
+      3.900613846153846
+    ],
+    "Teacher_CNN_median_ms": 8.099974193548388,
+    "Teacher_CNN_range_ms": [
+      8.056603125,
+      8.124567741935484
+    ],
+    "rounds": {
+      "SAGE_FD": [
+        {
+          "calls": 65,
+          "wall_ms": 3.895636923076923,
+          "cpu_ms": 4.086538461538462
+        },
+        {
+          "calls": 65,
+          "wall_ms": 3.8582661538461536,
+          "cpu_ms": 3.8461538461538463
+        },
+        {
+          "calls": 65,
+          "wall_ms": 3.84924,
+          "cpu_ms": 3.8461538461538463
+        },
+        {
+          "calls": 65,
+          "wall_ms": 3.900613846153846,
+          "cpu_ms": 3.8461538461538463
+        },
+        {
+          "calls": 65,
+          "wall_ms": 3.853381538461538,
+          "cpu_ms": 3.8461538461538463
+        },
+        {
+          "calls": 65,
+          "wall_ms": 3.8880523076923077,
+          "cpu_ms": 4.086538461538462
+        },
+        {
+          "calls": 65,
+          "wall_ms": 3.876087692307692,
+          "cpu_ms": 3.8461538461538463
+        }
+      ],
+      "Teacher_CNN": [
+        {
+          "calls": 31,
+          "wall_ms": 8.09978064516129,
+          "cpu_ms": 8.064516129032258
+        },
+        {
+          "calls": 32,
+          "wall_ms": 8.056603125,
+          "cpu_ms": 7.8125
+        },
+        {
+          "calls": 31,
+          "wall_ms": 8.107038709677418,
+          "cpu_ms": 8.064516129032258
+        },
+        {
+          "calls": 32,
+          "wall_ms": 8.06085625,
+          "cpu_ms": 8.30078125
+        },
+        {
+          "calls": 31,
+          "wall_ms": 8.106393548387096,
+          "cpu_ms": 8.064516129032258
+        },
+        {
+          "calls": 31,
+          "wall_ms": 8.124567741935484,
+          "cpu_ms": 8.064516129032258
+        },
+        {
+          "calls": 31,
+          "wall_ms": 8.093554838709677,
+          "cpu_ms": 8.064516129032258
+        }
+      ]
+    }
+  }
+}

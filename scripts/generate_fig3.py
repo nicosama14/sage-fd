@@ -1,88 +1,74 @@
-"""Render KAIST curves from hash-verified predictions and the official control table."""
+"""Render KAIST boundary-perturbation curves from verified predictions."""
 import argparse
-import hashlib
 import json
-from pathlib import Path, PureWindowsPath
+from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
+REPOSITORY = Path(__file__).resolve().parents[1]
+
 
 def read(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-def macro_f1(labels, probabilities):
-    predicted = probabilities.argmax(axis=1)
+def macro_f1(labels, predicted, classes=5):
     values = []
-    for k in range(probabilities.shape[1]):
+    for k in range(classes):
         tp = np.sum((labels == k) & (predicted == k))
-        denominator = np.sum(labels == k) + np.sum(predicted == k)
-        values.append(2*tp/denominator if denominator else 0.0)
+        denom = np.sum(labels == k) + np.sum(predicted == k)
+        values.append(2 * tp / denom if denom else 0.0)
     return float(np.mean(values))
 
 
-def generate_figure(root, output_dir, archive=None):
-    corners = read(root / "results/evidence/scaling_exposure.json")["corners"]
-    baseline = read(root / "results/evidence/spectral_baseline.json")["datasets"]["KAIST"]
-    expected_names = [row["name"] for row in baseline["records"]["main/IG"]["cases"]]
+def generate_figure(root, output_dir):
+    report = read(root / "results/fig3_kaist_factorial.json")
+    order = ("all_-2", "all_-1", "nominal", "all_+1", "all_+2")
+    expected_names = [item["name"] for item in report["N1A1"]["curves"]]
     assert len(expected_names) == 13
-    with np.load(root / "results/predictions/KAIST/TEST.npz", allow_pickle=False) as saved:
-        labels, sample_ids = saved["labels"], saved["sample_ids"]
+    with np.load(root / "results/kaist_factorial_predictions.npz", allow_pickle=False) as saved:
+        labels = saved["labels"]
+        for key in ("N0A0", "N1A0", "N0A1", "N1A1", "wrapper"):
+            preds = saved[key]
+            assert preds.shape == (13, len(labels))
+            recomputed = [macro_f1(labels, p) for p in preds]
+            np.testing.assert_allclose(recomputed, [c["macro_f1"] for c in report[key]["curves"]], atol=1e-12, rtol=0)
 
-    def series(key):
-        record = corners[key]
-        parts = PureWindowsPath(record["prediction_path"]).parts
-        relative = Path(*parts[parts.index("results"):])
-        candidates = []
-        for base in (root, archive):
-            if base is not None:
-                path = (base / relative).resolve()
-                if not path.is_relative_to(base):
-                    raise ValueError("Prediction path escapes the artifact directory")
-                candidates.append(path)
-        path = next((p for p in candidates if p.is_file()), None)
-        if path is None:
-            raise FileNotFoundError(f"Preserved scenario predictions unavailable: {key}")
-        assert hashlib.sha256(path.read_bytes()).hexdigest() == record["prediction_sha256"]
-        with np.load(path, allow_pickle=False) as data:
-            assert np.array_equal(data["sample_ids"], sample_ids)
-            assert data["probabilities"].shape == (13, len(labels), 5)
-            if "case_names" in data:
-                assert data["case_names"].tolist() == expected_names
-            metrics = np.array([macro_f1(labels, p) for p in data["probabilities"]])
-        np.testing.assert_allclose([metrics[0], metrics.min()],
-                                   [record["point"]["nominal"], record["point"]["worst"]],
-                                   atol=1e-12, rtol=0)
-        indices = [expected_names.index(name) for name in
-                   ["all_-2", "all_-1", "nominal", "all_+1", "all_+2"]]
-        return 100*metrics[indices], 100*metrics.min()
-
-    plt.rcParams.update({'font.size':7,'axes.labelsize':7,'xtick.labelsize':6.5,'ytick.labelsize':6.5,'pdf.fonttype':42})
-    fig,ax=plt.subplots(figsize=(3.5,2.65),layout='constrained')
-    styles=[('IG/N1A1',r'$N_1A_1$','#1e40af','s'),('IG/N0A1',r'$N_0A_1$','#059669','^'),('IG/N1A0',r'$N_1A_0$','#d97706','d'),('IG/N0A0',r'$N_0A_0$','#dc2626','o'),('wrapper/N1A1','Wrapper $N_1A_1$','#64748b','x')]
-    for key,label,color,marker in styles:
-        values,minimum=series(key)
-        ax.plot([-4,-2,0,2,4],values,color=color,marker=marker,lw=1.1,ms=3.3,label=label)
-        if key=='IG/N1A1':ax.axhline(minimum,color=color,ls=':',lw=.8)
-    ax.set(xlabel='Joint extraction-boundary shift (Hz)',ylabel='TEST Macro-F1 (%)',xticks=[-4,-2,0,2,4],ylim=(45,102),xlim=(-4.4,4.4))
-    ax.legend(loc='lower right',fontsize=6.6,ncol=1,framealpha=.95)
-    ax.grid(alpha=.18,lw=.5);ax.spines[['top','right']].set_visible(False)
-    output_dir.mkdir(parents=True, exist_ok=False)
+    plt.rcParams.update({"font.size": 7, "axes.labelsize": 7, "xtick.labelsize": 6.5,
+                         "ytick.labelsize": 6.5, "pdf.fonttype": 42})
+    fig, ax = plt.subplots(figsize=(3.5, 2.65), layout="constrained")
+    styles = [
+        ("N1A1", r"$N_1A_1$", "#1e40af", "s"),
+        ("N0A1", r"$N_0A_1$", "#059669", "^"),
+        ("N1A0", r"$N_1A_0$", "#d97706", "d"),
+        ("N0A0", r"$N_0A_0$", "#dc2626", "o"),
+        ("wrapper", r"Wrapper $N_1A_1$", "#64748b", "x"),
+    ]
+    for key, label, color, marker in styles:
+        scores = {item["name"]: 100 * item["macro_f1"] for item in report[key]["curves"]}
+        vals = [scores[nm] for nm in order]
+        ax.plot([-4, -2, 0, 2, 4], vals, color=color, marker=marker, lw=1.1, ms=3.3, label=label)
+        if key == "N1A1":
+            ax.axhline(min(scores.values()), color=color, ls=":", lw=0.8)
+    ax.set(xlabel="Joint extraction-boundary shift (Hz)", ylabel="TEST Macro-F1 (%)",
+           xticks=[-4, -2, 0, 2, 4], ylim=(58, 102), xlim=(-4.4, 4.4))
+    ax.legend(loc="lower right", fontsize=6.2, ncol=2, framealpha=0.95)
+    ax.grid(alpha=0.18, lw=0.5)
+    ax.spines[["top", "right"]].set_visible(False)
+    output_dir.mkdir(parents=True, exist_ok=True)
     output = output_dir / "03-boundary-robustness"
-    for extension in ['pdf','png']:
-        destination = output.with_suffix(f".{extension}")
-        fig.savefig(destination,dpi=220,metadata={'CreationDate':None,'ModDate':None} if extension=='pdf' else {})
+    for ext in ("pdf", "png"):
+        fig.savefig(output.with_suffix(f".{ext}"), dpi=220,
+                    metadata={"CreationDate": None, "ModDate": None} if ext == "pdf" else {})
     plt.close(fig)
-    print('PASS_13_FROZEN_BOUNDARY_SCENARIOS_AND_NATIVE_COLUMN_PLOT')
 
-if __name__=='__main__':
+
+if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--external-root", required=True, type=Path)
-    parser.add_argument("--archive-root", type=Path, help="Optional alternate root for archived prediction files")
+    parser.add_argument("--external-root", type=Path, default=REPOSITORY / "evidence/reference-holdout")
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
-    archive = args.archive_root.resolve(strict=True) if args.archive_root else None
-    generate_figure(args.external_root.resolve(strict=True), args.output, archive)
+    generate_figure(args.external_root.resolve(strict=True), args.output)

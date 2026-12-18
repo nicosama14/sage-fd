@@ -1,8 +1,8 @@
 {
   "title": "SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery",
-  "snapshot_date": "2026-12-15",
-  "manuscript_pdf_sha256": "add5eaba6f0bb09860b0cefce89e9e2d514b815b00429a36eeff1e14665f63d9",
-  "latex_submission_sha256": "cd7d6557a1824cc3b5759c725e9428b989ffa3217f09455b219fd0ef21074a68",
+  "snapshot_date": "2026-12-17",
+  "manuscript_pdf_sha256": "7f25413c5ae08869da0377215cdeb56c0cbb00a38532198019642fe7e795e714",
+  "latex_submission_sha256": "e015b9f0e3d9c8458d879927b8e954ec4037c24b21052d8d3a632912409b6906",
   "tables": [
     {
       "number": 1,
@@ -14,43 +14,43 @@
       "number": 2,
       "label": "tab:datasets",
       "path": "evidence/reference/tables/02-datasets.tex",
-      "source_sha256": "37541f943a0b14eb911adc290d94e52cd597cd039fe9b6872c458e1b0b2f37c6"
+      "source_sha256": "28b7a32ed6b9335de24c0f47931dea971d475ddd9830cf1f35ba5628beb6247a"
     },
     {
       "number": 3,
       "label": "tab:system_comparison",
       "path": "evidence/reference/tables/03-system-comparison.tex",
-      "source_sha256": "6ae9f0a36a82dd33c5eaf0ea26b207b6389e2e02b897154f938ea6d337739cf0"
+      "source_sha256": "c5e02da869d34c9f1b2191bc65d42a4281b49cbf1cf5a714ea5742101301038c"
     },
     {
       "number": 4,
       "label": "tab:coverage_ablation",
       "path": "evidence/reference/tables/04-coverage-ablation.tex",
-      "source_sha256": "6ae9f0a36a82dd33c5eaf0ea26b207b6389e2e02b897154f938ea6d337739cf0"
+      "source_sha256": "c5e02da869d34c9f1b2191bc65d42a4281b49cbf1cf5a714ea5742101301038c"
     },
     {
       "number": 5,
       "label": "tab:matched_controls",
       "path": "evidence/reference/tables/05-matched-controls.tex",
-      "source_sha256": "6ae9f0a36a82dd33c5eaf0ea26b207b6389e2e02b897154f938ea6d337739cf0"
+      "source_sha256": "c5e02da869d34c9f1b2191bc65d42a4281b49cbf1cf5a714ea5742101301038c"
     },
     {
       "number": 6,
       "label": "tab:repeated_construction",
       "path": "evidence/reference/tables/06-repeated-construction.tex",
-      "source_sha256": "dd4828fe18e99e7682f8f5a812ff5f41cb7b7b8072594d332cb1416f65e48e67"
+      "source_sha256": "bd3e2321e66be6c8ec175f848689c022ab7ed6232a4809ac5790755f2e8e2859"
     },
     {
       "number": 7,
       "label": "tab:repeated_channels",
       "path": "evidence/reference/tables/07-repeated-channels.tex",
-      "source_sha256": "972e342b31694c728902c06e504e2c7b4447dc8d30734f403273dcfdcc781eab"
+      "source_sha256": "0268eb0bd39207efaf19fefb29492445a65c802071b744dc39a3904e303ff28a"
     },
     {
       "number": 8,
       "label": "tab:additional_baselines",
       "path": "evidence/reference/tables/08-additional-baselines.tex",
-      "source_sha256": "92f1a234219b6036f6bb88ca2cf7d468124d39b916f7c1b5e78323a36da66c30"
+      "source_sha256": "7499de886b1d3a132ede340f59482efd4c89be9d016a50a43858291c93c7f47e"
     },
     {
       "number": 9,
@@ -62,25 +62,25 @@
       "number": 10,
       "label": "tab:excluded_speeds",
       "path": "evidence/reference/tables/10-excluded-speeds.tex",
-      "source_sha256": "ff41a3ab3b79c209daff68d15606cf0dda9ac8033b544c46df7657968556b09e"
+      "source_sha256": "a5ecb6cb9d965fbe3f503fdb4c18a89e08fdfd149bf90785a49faf1b84e69822"
     },
     {
       "number": 11,
       "label": "tab:matched_loads",
       "path": "evidence/reference/tables/11-matched-loads.tex",
-      "source_sha256": "f09546614dd3fbded7bca96f0de11ab1a093595ae9fadb4e421af28fa8239457"
+      "source_sha256": "a638953af1526ccb7e8dc811148c479daaeee21cf4d7855ba8a393fa59b9a19f"
     },
     {
       "number": 12,
       "label": "tab:spectral_shift",
       "path": "evidence/reference/tables/12-spectral-shift.tex",
-      "source_sha256": "6bb41963918fd6c5c23b4652aab380c6e3517c9fea6d25a10ab4addc1351f49a"
+      "source_sha256": "1be3fde4ca0b93fea3bc37fa2e9a968dd71e1c1f07e0edbb1bd524c44deb411a"
     },
     {
       "number": 13,
       "label": "tab:kaist_protocol_summary",
       "path": "evidence/reference/tables/13-kaist-protocol-summary.tex",
-      "source_sha256": "7169c20fa09a4b8ad01cf7ccdb2da8388ee179e4e1361271d32709e2d743c167"
+      "source_sha256": "32762f710a19fd98ab89c4affd150d6fbf65760d9792924dbd5993bec8c1b585"
     },
     {
       "number": 14,
@@ -92,19 +92,19 @@
       "number": 15,
       "label": "tab:compact_cost",
       "path": "evidence/reference/tables/15-compact-cost.tex",
-      "source_sha256": "528c26aa4e79d7e37b22db7525148b67435dcb2096d1cb265830f99d53ec5f59"
+      "source_sha256": "702e7ada466147dec5839b79a16caea087c7c7868658d105cf5fe401c13e904f"
     },
     {
       "number": 16,
       "label": "tab:decision_audit",
       "path": "evidence/reference/tables/16-decision-audit.tex",
-      "source_sha256": "6ae9f0a36a82dd33c5eaf0ea26b207b6389e2e02b897154f938ea6d337739cf0"
+      "source_sha256": "c5e02da869d34c9f1b2191bc65d42a4281b49cbf1cf5a714ea5742101301038c"
     },
     {
       "number": 17,
       "label": "tab:physical_worked",
       "path": "evidence/reference/tables/17-physical-worked.tex",
-      "source_sha256": "38c4b97187481de2829de41e5a83bd008d4c50200d612936536e33366a971a95"
+      "source_sha256": "a0179dac781f563e64e728668c3d9efa55a268dd5bcc3c10c0787233cc8fe142"
     }
   ],
   "figures": [
@@ -140,10 +140,10 @@
       "path": "evidence/reference/figures/06-decision-audits.pdf"
     }
   ],
-  "original_holdout_source_sha256": {
-    "manifests/data.json": "8058aa9b3d5d0dc7831a0b4445e12b04c8904a861a9fb9ce4ff5d9a5f1150bca",
-    "manifests/selection.json": "da2d3762e65be3f3c4f5bc5415c309577b3612694c02f625027dba6c1d8653f9",
-    "manifests/artifacts.json": "1708118595c9bbff0eb8bcad5c9d7f71352fa58b6112289462fe333712bedc02",
-    "configs/method.json": "ed5d4ac2f51f55821624b695352fe0735b09fa35c37efab59b4d33d43425bbba"
+  "release_tag": "v1.0.0",
+  "reference_holdout_source_sha256": {
+    "manifests/data.json": "c97892c27ea65f58b34f3e03b2cebe9f34584e29e288cfe054c1b72f29557a43",
+    "manifests/selection.json": "22790997d3f72eb5138b0676b3fd50a284fa500899c5173192fa44c7a1408085",
+    "configs/method.json": "6f4baefe992b5e18d3b3eb0d745e91722e66ef348db03ff3d906809e63bac64c"
   }
 }

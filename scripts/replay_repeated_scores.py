@@ -1,4 +1,4 @@
-"""Recompute pooled repeated Macro-F1 from the verified OOF winning labels."""
+"""Recompute pooled repeated Macro-F1 from verified OOF winning labels."""
 
 import numpy as np
 
@@ -20,7 +20,7 @@ def repeated_scores(dataset, bank_path, expected):
                     or (method != "teacher_CNN" and len(predictions) != repetitions)):
                 raise ValueError(f"{dataset}/{method}: invalid OOF predictions")
             macro_f1 = float(np.mean([score(y, np.eye(nclasses)[p])["macro_f1"] for p in predictions]))
-            np.testing.assert_allclose(100 * macro_f1, archive["reconstructed_percent"], atol=1e-10, rtol=0)
+            np.testing.assert_allclose(100 * macro_f1, archive["macro_f1_percent"], atol=1e-10, rtol=0)
             rows.append(dict(dataset=dataset, method=method, repetitions=len(predictions),
-                             reconstructed_percent=100 * macro_f1, manuscript_percent=archive["manuscript_percent"]))
+                             macro_f1_percent=100 * macro_f1))
     return rows

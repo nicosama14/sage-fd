@@ -29,9 +29,7 @@ def sha256(path):
 
 def external_root(override=None):
     root = override or os.environ.get("SAGEFD_ARTIFACTS")
-    if not root:
-        raise ValueError("Supply --external-root or set SAGEFD_ARTIFACTS to a verified artifact directory")
-    path = Path(root).expanduser().resolve()
+    path = Path(root).expanduser().resolve() if root else (REPOSITORY / "evidence/reference-holdout").resolve()
     if not path.is_dir():
         raise FileNotFoundError(f"Artifact directory does not exist: {path}")
     return path

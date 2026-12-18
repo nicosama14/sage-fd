@@ -10,16 +10,16 @@
 \textbf{Method / Configuration} & \textbf{Category} & $C_{\mathrm{LR}}^*$ & \textbf{VAL (\%)} & \textbf{TEST (\%)} \\
 & & & \textbf{Nom / Min} & \textbf{Nom / Min} \\
 \midrule
-\textbf{SAGE-FD (\texttt{spectral5}, $\bm{N_1 A_1}$)} & \textbf{Saliency} & \textbf{0.1} & \textbf{98.88 / 90.19} & \textbf{94.99 / 89.22} \\
-Joint Ridge Selector & Embedded & 10.0 & 95.34 / 90.97 & 79.75 / 73.27 \\
-ANOVA Pair Wrapper & Wrapper & 0.1 & 70.03 / 68.90 & 73.10 / 72.22 \\
-Marginal ANOVA Filter & Filter & 0.1 & 68.80 / 66.24 & 72.80 / 71.49 \\
-Fisher PSD Filter & Filter & 10.0 & 68.13 / 67.06 & 70.61 / 66.12 \\
-Input Magnitude PSD & Power & 0.1 & 66.93 / 65.84 & 70.00 / 70.00 \\
-Random-CNN IG & Null Control & 10.0 & 70.94 / 70.64 & 71.76 / 71.71 \\
-Permuted IG Profile & Null Control & 10.0 & 65.60 / 64.82 & 71.26 / 70.57 \\
+\textbf{SAGE-FD (\texttt{spectral5}, $\bm{N_1 A_1}$)} & \textbf{Saliency} & \textbf{10.0} & \textbf{95.81 / 95.16} & \textbf{88.94 / 83.90} \\
+Joint Ridge Selector & Embedded & 10.0 & 95.34 / 91.15 & 79.19 / 73.33 \\
+ANOVA Pair Wrapper & Wrapper & 0.1 & 70.03 / 68.90 & 73.04 / 72.22 \\
+Marginal ANOVA Filter & Filter & 0.1 & 68.75 / 66.24 & 72.80 / 71.49 \\
+Fisher PSD Filter & Filter & 10.0 & 68.87 / 67.76 & 71.20 / 67.85 \\
+Input Magnitude PSD & Power & 10.0 & 70.37 / 69.71 & 72.47 / 71.26 \\
+Random-CNN IG & Null Control & 0.1 & 60.18 / 54.02 & 68.59 / 66.32 \\
+Permuted IG Profile & Null Control & 10.0 & 50.98 / 50.40 & 69.27 / 68.20 \\
 \bottomrule
 \end{tabular*}
 \par\smallskip
-{\scriptsize\raggedright All rows use 40 \texttt{spectral5} features from two 32-bin windows on four channels, $N_1A_1$ fitting, and $C_{\mathrm{LR}}^* \in \{0.1, 1.0, 10.0\}$ selected on VAL. The SAGE-FD row uses seed 1734; across teacher seeds 1732--1734 under the adaptive policy (Table~\ref{tab:system_comparison}), nominal test Macro-F1 is 70.91\%, 56.54\%, and 94.99\%.\par}
+{\scriptsize\raggedright All rows use 40 \texttt{spectral5} features from two 32-bin windows on four channels, $N_1A_1$ fitting, and $C_{\mathrm{LR}}^* \in \{0.1, 1.0, 10.0\}$ selected on VAL. The SAGE-FD row uses seed 1734; across teacher seeds 1732--1734 under the adaptive policy (Table~\ref{tab:system_comparison}), nominal test Macro-F1 is 71.08\%, 56.78\%, and 88.94\%.\par}
 \end{table}

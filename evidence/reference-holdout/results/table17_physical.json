@@ -1,0 +1,135 @@
+{
+  "sample_id": "KAIST|kaist::4Nm_Normal|second=14|all_channels",
+  "acquisition_id": "kaist::4Nm_Normal",
+  "segment_index": 14,
+  "predicted_class": "healthy",
+  "rival_class": "misalignment",
+  "centers_Hz": [
+    24,
+    86
+  ],
+  "bins": [
+    11,
+    43
+  ],
+  "band_sum_log_odds": 2.9369578209020757,
+  "net_log_odds": 1.0671259713938355,
+  "base_log_odds": -9.510044978583494,
+  "terms": [
+    {
+      "index": 0,
+      "descriptor": "level_db",
+      "channel_index": 0,
+      "channel_name": "Point1",
+      "region": 0,
+      "bins": [
+        11,
+        43
+      ],
+      "mother_bins": [
+        11,
+        43
+      ],
+      "centers_Hz": [
+        24,
+        86
+      ],
+      "units": "numeric integrated power, dB",
+      "measured": -44.55282974243164,
+      "reference": -41.07343095120123,
+      "contribution": 1.6439854801355347
+    },
+    {
+      "index": 1,
+      "descriptor": "relative_power",
+      "channel_index": 0,
+      "channel_name": "Point1",
+      "region": 0,
+      "bins": [
+        11,
+        43
+      ],
+      "mother_bins": [
+        11,
+        43
+      ],
+      "centers_Hz": [
+        24,
+        86
+      ],
+      "units": "fraction",
+      "measured": 5.376384251576383e-06,
+      "reference": 3.5494699567125856e-05,
+      "contribution": -0.28484087852283735
+    },
+    {
+      "index": 2,
+      "descriptor": "centroid_hz",
+      "channel_index": 0,
+      "channel_name": "Point1",
+      "region": 0,
+      "bins": [
+        11,
+        43
+      ],
+      "mother_bins": [
+        11,
+        43
+      ],
+      "centers_Hz": [
+        24,
+        86
+      ],
+      "units": "Hz",
+      "measured": 49.39970397949219,
+      "reference": 50.69769151902058,
+      "contribution": 0.4201106244243785
+    },
+    {
+      "index": 3,
+      "descriptor": "spread_hz",
+      "channel_index": 0,
+      "channel_name": "Point1",
+      "region": 0,
+      "bins": [
+        11,
+        43
+      ],
+      "mother_bins": [
+        11,
+        43
+      ],
+      "centers_Hz": [
+        24,
+        86
+      ],
+      "units": "Hz",
+      "measured": 5.9969587326049805,
+      "reference": 5.210660906262417,
+      "contribution": 0.348387499222693
+    },
+    {
+      "index": 4,
+      "descriptor": "normalized_entropy",
+      "channel_index": 0,
+      "channel_name": "Point1",
+      "region": 0,
+      "bins": [
+        11,
+        43
+      ],
+      "mother_bins": [
+        11,
+        43
+      ],
+      "centers_Hz": [
+        24,
+        86
+      ],
+      "units": "dimensionless",
+      "measured": 0.44497835636138916,
+      "reference": 0.38149493961673986,
+      "contribution": 0.8093150956423066
+    }
+  ]
+}

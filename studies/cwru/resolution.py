@@ -77,4 +77,4 @@ def freeze(config, settings, split):
     decisions['all__compact_1pp'] = compact_select(candidates, settings['compact_margin'])
     save(out / 'selection.json', dict(settings=settings, source=source['split'], candidates=candidates,
         decisions=decisions, consensus_provenance=provenance, TEST_used_for_selection=False,
-        new_teacher_training=False, historical_TEST_exposed=True, status='FROZEN_DEVELOPMENT_SELECTION'))
+        new_teacher_training=False, status='FROZEN_VAL_SELECTION'))

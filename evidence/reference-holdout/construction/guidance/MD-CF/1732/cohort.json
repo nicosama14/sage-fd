@@ -1,0 +1,282 @@
+{
+  "cohort_count": 44,
+  "class_counts": {
+    "0": 4,
+    "1": 12,
+    "2": 12,
+    "3": 4,
+    "4": 4,
+    "5": 4,
+    "6": 4
+  },
+  "relative_PSD_dB_range": [
+    -49.65703664979095,
+    0.0
+  ],
+  "samples": [
+    {
+      "sample_id": "MD-CF|md-cf::H_H_16_6204_1200|second=39|Data",
+      "acquisition_id": "md-cf::H_H_16_6204_1200",
+      "segment_index": 39,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_H_16_6204_1400|second=39|Data",
+      "acquisition_id": "md-cf::H_H_16_6204_1400",
+      "segment_index": 39,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_H_16_6204_1600|second=39|Data",
+      "acquisition_id": "md-cf::H_H_16_6204_1600",
+      "segment_index": 39,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_H_16_6204_800|second=39|Data",
+      "acquisition_id": "md-cf::H_H_16_6204_800",
+      "segment_index": 39,
+      "class_id": 0
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U3_H_16_6204_1000|second=39|Data",
+      "acquisition_id": "md-cf::U3_H_16_6204_1000",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U1_H_16_6204_1200|second=39|Data",
+      "acquisition_id": "md-cf::U1_H_16_6204_1200",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U2_H_16_6204_1400|second=39|Data",
+      "acquisition_id": "md-cf::U2_H_16_6204_1400",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U2_H_16_6204_1600|second=39|Data",
+      "acquisition_id": "md-cf::U2_H_16_6204_1600",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U1_H_16_6204_600|second=39|Data",
+      "acquisition_id": "md-cf::U1_H_16_6204_600",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U1_H_16_6204_800|second=39|Data",
+      "acquisition_id": "md-cf::U1_H_16_6204_800",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U2_H_16_6204_1000|second=39|Data",
+      "acquisition_id": "md-cf::U2_H_16_6204_1000",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U3_H_16_6204_1400|second=39|Data",
+      "acquisition_id": "md-cf::U3_H_16_6204_1400",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U1_H_16_6204_1600|second=39|Data",
+      "acquisition_id": "md-cf::U1_H_16_6204_1600",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U2_H_16_6204_600|second=39|Data",
+      "acquisition_id": "md-cf::U2_H_16_6204_600",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U3_H_16_6204_800|second=39|Data",
+      "acquisition_id": "md-cf::U3_H_16_6204_800",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::U3_H_16_6204_1600|second=39|Data",
+      "acquisition_id": "md-cf::U3_H_16_6204_1600",
+      "segment_index": 39,
+      "class_id": 1
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M1_H_16_6204_1000|second=39|Data",
+      "acquisition_id": "md-cf::M1_H_16_6204_1000",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M3_H_16_6204_1200|second=39|Data",
+      "acquisition_id": "md-cf::M3_H_16_6204_1200",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M2_H_16_6204_1400|second=39|Data",
+      "acquisition_id": "md-cf::M2_H_16_6204_1400",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M2_H_16_6204_1600|second=39|Data",
+      "acquisition_id": "md-cf::M2_H_16_6204_1600",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M1_H_16_6204_600|second=39|Data",
+      "acquisition_id": "md-cf::M1_H_16_6204_600",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M1_H_16_6204_800|second=39|Data",
+      "acquisition_id": "md-cf::M1_H_16_6204_800",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M3_H_16_6204_1000|second=39|Data",
+      "acquisition_id": "md-cf::M3_H_16_6204_1000",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M2_H_16_6204_1200|second=39|Data",
+      "acquisition_id": "md-cf::M2_H_16_6204_1200",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M3_H_16_6204_1400|second=39|Data",
+      "acquisition_id": "md-cf::M3_H_16_6204_1400",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M3_H_16_6204_600|second=39|Data",
+      "acquisition_id": "md-cf::M3_H_16_6204_600",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M1_H_16_6204_1200|second=39|Data",
+      "acquisition_id": "md-cf::M1_H_16_6204_1200",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::M2_H_16_6204_600|second=39|Data",
+      "acquisition_id": "md-cf::M2_H_16_6204_600",
+      "segment_index": 39,
+      "class_id": 2
+    },
+    {
+      "sample_id": "MD-CF|md-cf::L_H_16_6204_1000|second=39|Data",
+      "acquisition_id": "md-cf::L_H_16_6204_1000",
+      "segment_index": 39,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MD-CF|md-cf::L_H_16_6204_1200|second=39|Data",
+      "acquisition_id": "md-cf::L_H_16_6204_1200",
+      "segment_index": 39,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MD-CF|md-cf::L_H_16_6204_1400|second=39|Data",
+      "acquisition_id": "md-cf::L_H_16_6204_1400",
+      "segment_index": 39,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MD-CF|md-cf::L_H_16_6204_800|second=39|Data",
+      "acquisition_id": "md-cf::L_H_16_6204_800",
+      "segment_index": 39,
+      "class_id": 3
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_B_16_6204_1000|second=39|Data",
+      "acquisition_id": "md-cf::H_B_16_6204_1000",
+      "segment_index": 39,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_B_16_6204_1600|second=39|Data",
+      "acquisition_id": "md-cf::H_B_16_6204_1600",
+      "segment_index": 39,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_B_16_6204_600|second=39|Data",
+      "acquisition_id": "md-cf::H_B_16_6204_600",
+      "segment_index": 39,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_B_16_6204_800|second=39|Data",
+      "acquisition_id": "md-cf::H_B_16_6204_800",
+      "segment_index": 39,
+      "class_id": 4
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_IR_16_6204_1000|second=39|Data",
+      "acquisition_id": "md-cf::H_IR_16_6204_1000",
+      "segment_index": 39,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_IR_16_6204_1200|second=39|Data",
+      "acquisition_id": "md-cf::H_IR_16_6204_1200",
+      "segment_index": 39,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_IR_16_6204_1600|second=39|Data",
+      "acquisition_id": "md-cf::H_IR_16_6204_1600",
+      "segment_index": 39,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_IR_16_6204_600|second=39|Data",
+      "acquisition_id": "md-cf::H_IR_16_6204_600",
+      "segment_index": 39,
+      "class_id": 5
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_OR_16_6204_1000|second=39|Data",
+      "acquisition_id": "md-cf::H_OR_16_6204_1000",
+      "segment_index": 39,
+      "class_id": 6
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_OR_16_6204_1200|second=39|Data",
+      "acquisition_id": "md-cf::H_OR_16_6204_1200",
+      "segment_index": 39,
+      "class_id": 6
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_OR_16_6204_1400|second=39|Data",
+      "acquisition_id": "md-cf::H_OR_16_6204_1400",
+      "segment_index": 39,
+      "class_id": 6
+    },
+    {
+      "sample_id": "MD-CF|md-cf::H_OR_16_6204_800|second=39|Data",
+      "acquisition_id": "md-cf::H_OR_16_6204_800",
+      "segment_index": 39,
+      "class_id": 6
+    }
+  ]
+}

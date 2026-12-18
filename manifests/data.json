@@ -3,9 +3,9 @@
   "datasets": {
     "MAFAULDA": {
       "acquisitions": {
-        "TRAIN": 603,
-        "VAL": 193,
-        "TEST": 379
+        "TRAIN": 587,
+        "VAL": 195,
+        "TEST": 393
       },
       "settings": {
         "fs_hz": 50000,

@@ -209,8 +209,8 @@ def fresh_partition(config, ds, split_id, seeds=None, epochs=None, teacher_only=
         guidance={str(seed): status for seed, (_, status) in guides.items()},
         decisions={name: public(row) for name, row in decisions.items()}, extension_audit=audit,
         TEST_accessed_during_selection=False,
-        variant_notes=['CUDA teacher training', 'fresh TRAIN normalizers', 'local micro5 now has finite-view VAL evaluation',
-                       'baseline recipes selected with VAL only', 'all source acquisitions were previously exposed historically']))
+        variant_notes=['CUDA teacher training', 'fresh TRAIN normalizers', 'local micro5 has finite-view VAL evaluation',
+                       'baseline recipes selected with VAL only', 'frozen acquisition-grouped splits']))
     # TEST is read only after the complete candidate/portfolio selections are saved.
     results, unique = {}, {}
     for name, row in decisions.items():

@@ -1,0 +1,214 @@
+{
+  "cohort_count": 33,
+  "class_counts": {
+    "0": 1,
+    "1": 11,
+    "2": 7,
+    "3": 7,
+    "4": 7
+  },
+  "relative_PSD_dB_range": [
+    -75.9673672107873,
+    0.0
+  ],
+  "samples": [
+    {
+      "sample_id": "KAIST|kaist::2Nm_Normal|second=59|all_channels",
+      "acquisition_id": "kaist::2Nm_Normal",
+      "segment_index": 59,
+      "class_id": 0
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_Unbalance_2239mg|second=59|all_channels",
+      "acquisition_id": "kaist::0Nm_Unbalance_2239mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::2Nm_Unbalalnce_3318mg|second=59|all_channels",
+      "acquisition_id": "kaist::2Nm_Unbalalnce_3318mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_Unbalance_0583mg|second=59|all_channels",
+      "acquisition_id": "kaist::4Nm_Unbalance_0583mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_Unbalance_1751mg|second=59|all_channels",
+      "acquisition_id": "kaist::0Nm_Unbalance_1751mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::2Nm_Unbalalnce_1169mg|second=59|all_channels",
+      "acquisition_id": "kaist::2Nm_Unbalalnce_1169mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_Unbalance_1751mg|second=59|all_channels",
+      "acquisition_id": "kaist::4Nm_Unbalance_1751mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_Unbalance_1169mg|second=59|all_channels",
+      "acquisition_id": "kaist::0Nm_Unbalance_1169mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::2Nm_Unbalalnce_2239mg|second=59|all_channels",
+      "acquisition_id": "kaist::2Nm_Unbalalnce_2239mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_Unbalance_2239mg|second=59|all_channels",
+      "acquisition_id": "kaist::4Nm_Unbalance_2239mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_Unbalance_0583mg|second=59|all_channels",
+      "acquisition_id": "kaist::0Nm_Unbalance_0583mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_Unbalance_1169mg|second=59|all_channels",
+      "acquisition_id": "kaist::4Nm_Unbalance_1169mg",
+      "segment_index": 59,
+      "class_id": 1
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_Misalign_05|second=59|all_channels",
+      "acquisition_id": "kaist::0Nm_Misalign_05",
+      "segment_index": 59,
+      "class_id": 2
+    },
+    {
+      "sample_id": "KAIST|kaist::2Nm_Misalign_01|second=59|all_channels",
+      "acquisition_id": "kaist::2Nm_Misalign_01",
+      "segment_index": 59,
+      "class_id": 2
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_Misalign_01|second=59|all_channels",
+      "acquisition_id": "kaist::4Nm_Misalign_01",
+      "segment_index": 59,
+      "class_id": 2
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_Misalign_03|second=59|all_channels",
+      "acquisition_id": "kaist::0Nm_Misalign_03",
+      "segment_index": 59,
+      "class_id": 2
+    },
+    {
+      "sample_id": "KAIST|kaist::2Nm_Misalign_05|second=59|all_channels",
+      "acquisition_id": "kaist::2Nm_Misalign_05",
+      "segment_index": 59,
+      "class_id": 2
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_Misalign_05|second=59|all_channels",
+      "acquisition_id": "kaist::4Nm_Misalign_05",
+      "segment_index": 59,
+      "class_id": 2
+    },
+    {
+      "sample_id": "KAIST|kaist::2Nm_Misalign_03|second=59|all_channels",
+      "acquisition_id": "kaist::2Nm_Misalign_03",
+      "segment_index": 59,
+      "class_id": 2
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_BPFI_10|second=29|all_channels",
+      "acquisition_id": "kaist::0Nm_BPFI_10",
+      "segment_index": 29,
+      "class_id": 3
+    },
+    {
+      "sample_id": "KAIST|kaist::2Nm_BPFI_03|second=29|all_channels",
+      "acquisition_id": "kaist::2Nm_BPFI_03",
+      "segment_index": 29,
+      "class_id": 3
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_BPFI_30|second=29|all_channels",
+      "acquisition_id": "kaist::4Nm_BPFI_30",
+      "segment_index": 29,
+      "class_id": 3
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_BPFI_30|second=29|all_channels",
+      "acquisition_id": "kaist::0Nm_BPFI_30",
+      "segment_index": 29,
+      "class_id": 3
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_BPFI_03|second=29|all_channels",
+      "acquisition_id": "kaist::4Nm_BPFI_03",
+      "segment_index": 29,
+      "class_id": 3
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_BPFI_03|second=29|all_channels",
+      "acquisition_id": "kaist::0Nm_BPFI_03",
+      "segment_index": 29,
+      "class_id": 3
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_BPFI_10|second=29|all_channels",
+      "acquisition_id": "kaist::4Nm_BPFI_10",
+      "segment_index": 29,
+      "class_id": 3
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_BPFO_10|second=29|all_channels",
+      "acquisition_id": "kaist::0Nm_BPFO_10",
+      "segment_index": 29,
+      "class_id": 4
+    },
+    {
+      "sample_id": "KAIST|kaist::2Nm_BPFO_10|second=29|all_channels",
+      "acquisition_id": "kaist::2Nm_BPFO_10",
+      "segment_index": 29,
+      "class_id": 4
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_BPFO_10|second=29|all_channels",
+      "acquisition_id": "kaist::4Nm_BPFO_10",
+      "segment_index": 29,
+      "class_id": 4
+    },
+    {
+      "sample_id": "KAIST|kaist::0Nm_BPFO_30|second=29|all_channels",
+      "acquisition_id": "kaist::0Nm_BPFO_30",
+      "segment_index": 29,
+      "class_id": 4
+    },
+    {
+      "sample_id": "KAIST|kaist::2Nm_BPFO_30|second=29|all_channels",
+      "acquisition_id": "kaist::2Nm_BPFO_30",
+      "segment_index": 29,
+      "class_id": 4
+    },
+    {
+      "sample_id": "KAIST|kaist::4Nm_BPFO_03|second=29|all_channels",
+      "acquisition_id": "kaist::4Nm_BPFO_03",
+      "segment_index": 29,
+      "class_id": 4
+    },
+    {
+      "sample_id": "KAIST|kaist::2Nm_BPFO_03|second=29|all_channels",
+      "acquisition_id": "kaist::2Nm_BPFO_03",
+      "segment_index": 29,
+      "class_id": 4
+    }
+  ]
+}

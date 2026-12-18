@@ -1,112 +1,63 @@
 {
-  "source": {
-    "audit_sha256": "58989f29524c8e173a3f03ffb7ab971c30cab4d551ff15579ae7d2539226e98f",
-    "summary_sha256": "fb9491fce00930cee74a23beb2aee3003345b96c38d86a7c0779be1bf8004ff9"
-  },
   "table_9": {
     "MD-CF": {
       "macro_f1": {
         "SAGE_stage1": {
-          "manuscript_percent": 78.61,
-          "reconstructed_percent": 78.6086000004572,
-          "delta_pp": -0.0013999995427980139,
-          "agrees_at_display_precision": true
+          "macro_f1_percent": 78.6086000004572
         },
         "SAGE_two_stage": {
-          "manuscript_percent": 80.41,
-          "reconstructed_percent": 80.40634977735887,
-          "delta_pp": -0.003650222641127243,
-          "agrees_at_display_precision": true
+          "macro_f1_percent": 80.40634977735887
         },
         "uniform_two_stage": {
-          "manuscript_percent": 83.13,
-          "reconstructed_percent": 83.12951598919929,
-          "delta_pp": -0.0004840108007044819,
-          "agrees_at_display_precision": true
+          "macro_f1_percent": 83.12951598919929
         }
       },
-      "manuscript_dimension_min_median_max": [
+      "dimension_min_median_max": [
         10,
         20,
         20
       ],
-      "regenerated_dimension_min_median_max": [
-        10.0,
-        20.0,
-        20.0
-      ],
-      "manuscript_guided_folds": 6,
-      "regenerated_guided_folds": 6,
+      "guided_folds": 6,
       "total_folds": 9
     },
     "KAIST": {
       "macro_f1": {
         "SAGE_stage1": {
-          "manuscript_percent": 76.48,
-          "reconstructed_percent": 76.48300006115515,
-          "delta_pp": 0.0030000611551486145,
-          "agrees_at_display_precision": true
+          "macro_f1_percent": 76.48300006115515
         },
         "SAGE_two_stage": {
-          "manuscript_percent": 77.75,
-          "reconstructed_percent": 77.74689392822546,
-          "delta_pp": -0.003106071774539032,
-          "agrees_at_display_precision": true
+          "macro_f1_percent": 77.74689392822546
         },
         "uniform_two_stage": {
-          "manuscript_percent": 70.04,
-          "reconstructed_percent": 70.03512406189559,
-          "delta_pp": -0.00487593810441922,
-          "agrees_at_display_precision": true
+          "macro_f1_percent": 70.03512406189559
         }
       },
-      "manuscript_dimension_min_median_max": [
+      "dimension_min_median_max": [
         10,
         40,
         80
       ],
-      "regenerated_dimension_min_median_max": [
-        10.0,
-        40.0,
-        80.0
-      ],
-      "manuscript_guided_folds": 17,
-      "regenerated_guided_folds": 17,
+      "guided_folds": 17,
       "total_folds": 18
     },
     "MAFAULDA": {
       "macro_f1": {
         "SAGE_stage1": {
-          "manuscript_percent": 99.73,
-          "reconstructed_percent": 99.72969440075046,
-          "delta_pp": -0.0003055992495433202,
-          "agrees_at_display_precision": true
+          "macro_f1_percent": 99.72969440075046
         },
         "SAGE_two_stage": {
-          "manuscript_percent": 99.73,
-          "reconstructed_percent": 99.72969440075046,
-          "delta_pp": -0.0003055992495433202,
-          "agrees_at_display_precision": true
+          "macro_f1_percent": 99.72969440075046
         },
         "uniform_two_stage": {
-          "manuscript_percent": 99.88,
-          "reconstructed_percent": 99.87909995837438,
-          "delta_pp": -0.0009000416256128574,
-          "agrees_at_display_precision": true
+          "macro_f1_percent": 99.87909995837438
         }
       },
-      "manuscript_dimension_min_median_max": [
+      "dimension_min_median_max": [
         20,
         20,
         60
       ],
-      "regenerated_dimension_min_median_max": [
-        20.0,
-        20.0,
-        60.0
-      ],
-      "manuscript_guided_folds": 12,
-      "regenerated_guided_folds": 12,
+      "guided_folds": 12,
       "total_folds": 18
     }
   },
@@ -428,6 +379,5 @@
         "definition_code_sha256": "a44f83b0288e9b09e8a1b40c976f77db002957f9ec3f86d05a69c019a801f459"
       }
     }
-  },
-  "manuscript_sha256": "4b782db9101e7d0e47cc812e14e06a9058eb4f2385a122e1e1005958b64df336"
+  }
 }

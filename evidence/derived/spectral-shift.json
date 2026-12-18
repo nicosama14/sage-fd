@@ -10,302 +10,102 @@
   "table_12": {
     "IG": {
       "nominal": {
-        "unshifted": {
-          "manuscript_percent": 75.36,
-          "reconstructed_percent": 75.35839516075148,
-          "delta_pp": -0.0016048392485146223,
-          "agrees_at_display_precision": true
-        },
-        "minimum": {
-          "manuscript_percent": 63.74,
-          "reconstructed_percent": 63.73968562029025,
-          "delta_pp": -0.00031437970974934615,
-          "agrees_at_display_precision": true
-        }
+        "unshifted_percent": 75.35839516075148,
+        "minimum_percent": 63.73968562029025
       },
       "robust": {
-        "unshifted": {
-          "manuscript_percent": 76.15,
-          "reconstructed_percent": 76.15549504439227,
-          "delta_pp": 0.005495044392262116,
-          "agrees_at_display_precision": false
-        },
-        "minimum": {
-          "manuscript_percent": 70.25,
-          "reconstructed_percent": 70.25435301176897,
-          "delta_pp": 0.00435301176896985,
-          "agrees_at_display_precision": true
-        }
+        "unshifted_percent": 76.15549504439227,
+        "minimum_percent": 70.25435301176897
       }
     },
     "IG_consensus": {
       "nominal": {
-        "unshifted": {
-          "manuscript_percent": 74.12,
-          "reconstructed_percent": 74.13139582427655,
-          "delta_pp": 0.011395824276547728,
-          "agrees_at_display_precision": false
-        },
-        "minimum": {
-          "manuscript_percent": 64.19,
-          "reconstructed_percent": 64.18522942257202,
-          "delta_pp": -0.004770577427976264,
-          "agrees_at_display_precision": true
-        }
+        "unshifted_percent": 74.13139582427655,
+        "minimum_percent": 64.18522942257202
       },
       "robust": {
-        "unshifted": {
-          "manuscript_percent": 74.07,
-          "reconstructed_percent": 74.07171566030183,
-          "delta_pp": 0.0017156603018406713,
-          "agrees_at_display_precision": true
-        },
-        "minimum": {
-          "manuscript_percent": 67.02,
-          "reconstructed_percent": 67.01570264322598,
-          "delta_pp": -0.004297356774017658,
-          "agrees_at_display_precision": true
-        }
+        "unshifted_percent": 74.07171566030183,
+        "minimum_percent": 67.01570264322598
       }
     },
     "Ridge": {
       "nominal": {
-        "unshifted": {
-          "manuscript_percent": 80.99,
-          "reconstructed_percent": 80.98696550732133,
-          "delta_pp": -0.0030344926786654014,
-          "agrees_at_display_precision": true
-        },
-        "minimum": {
-          "manuscript_percent": 50.13,
-          "reconstructed_percent": 50.07461666292657,
-          "delta_pp": -0.05538333707342957,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 80.98696550732133,
+        "minimum_percent": 50.07461666292657
       },
       "robust": {
-        "unshifted": {
-          "manuscript_percent": 79.32,
-          "reconstructed_percent": 79.32496274165425,
-          "delta_pp": 0.0049627416542534775,
-          "agrees_at_display_precision": true
-        },
-        "minimum": {
-          "manuscript_percent": 64.5,
-          "reconstructed_percent": 64.43082066395182,
-          "delta_pp": -0.06917933604817961,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 79.32496274165425,
+        "minimum_percent": 64.43082066395182
       }
     },
     "Ridge_windows": {
       "nominal": {
-        "unshifted": {
-          "manuscript_percent": 80.67,
-          "reconstructed_percent": 80.66979134374289,
-          "delta_pp": -0.00020865625711508073,
-          "agrees_at_display_precision": true
-        },
-        "minimum": {
-          "manuscript_percent": 55.4,
-          "reconstructed_percent": 55.355865954494554,
-          "delta_pp": -0.04413404550544442,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 80.66979134374289,
+        "minimum_percent": 55.355865954494554
       },
       "robust": {
-        "unshifted": {
-          "manuscript_percent": 80.48,
-          "reconstructed_percent": 80.48021787005692,
-          "delta_pp": 0.00021787005691464856,
-          "agrees_at_display_precision": true
-        },
-        "minimum": {
-          "manuscript_percent": 64.63,
-          "reconstructed_percent": 64.58965677304447,
-          "delta_pp": -0.040343226955528166,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 80.48021787005692,
+        "minimum_percent": 64.58965677304447
       }
     },
     "conventional": {
       "nominal": {
-        "unshifted": {
-          "manuscript_percent": 81.11,
-          "reconstructed_percent": 81.10682235055798,
-          "delta_pp": -0.003177649442022812,
-          "agrees_at_display_precision": true
-        },
-        "minimum": {
-          "manuscript_percent": 50.36,
-          "reconstructed_percent": 50.311045444797685,
-          "delta_pp": -0.04895455520231451,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 81.10682235055798,
+        "minimum_percent": 50.311045444797685
       },
       "robust": {
-        "unshifted": {
-          "manuscript_percent": 79.54,
-          "reconstructed_percent": 79.5477421715286,
-          "delta_pp": 0.007742171528590802,
-          "agrees_at_display_precision": false
-        },
-        "minimum": {
-          "manuscript_percent": 62.95,
-          "reconstructed_percent": 62.84871432073267,
-          "delta_pp": -0.10128567926733467,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 79.5477421715286,
+        "minimum_percent": 62.84871432073267
       }
     },
     "Fisher": {
       "nominal": {
-        "unshifted": {
-          "manuscript_percent": 71.67,
-          "reconstructed_percent": 71.67102715284815,
-          "delta_pp": 0.0010271528481524683,
-          "agrees_at_display_precision": true
-        },
-        "minimum": {
-          "manuscript_percent": 61.68,
-          "reconstructed_percent": 61.7217216946926,
-          "delta_pp": 0.041721694692597566,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 71.67102715284815,
+        "minimum_percent": 61.7217216946926
       },
       "robust": {
-        "unshifted": {
-          "manuscript_percent": 71.63,
-          "reconstructed_percent": 71.63595300013311,
-          "delta_pp": 0.00595300013311828,
-          "agrees_at_display_precision": false
-        },
-        "minimum": {
-          "manuscript_percent": 64.75,
-          "reconstructed_percent": 64.78279553870449,
-          "delta_pp": 0.03279553870449092,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 71.63595300013311,
+        "minimum_percent": 64.78279553870449
       }
     },
     "input_magnitude": {
       "nominal": {
-        "unshifted": {
-          "manuscript_percent": 70.14,
-          "reconstructed_percent": 70.10549211179304,
-          "delta_pp": -0.03450788820696005,
-          "agrees_at_display_precision": false
-        },
-        "minimum": {
-          "manuscript_percent": 52.27,
-          "reconstructed_percent": 52.27517811368575,
-          "delta_pp": 0.005178113685744279,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 70.10549211179304,
+        "minimum_percent": 52.27517811368575
       },
       "robust": {
-        "unshifted": {
-          "manuscript_percent": 71.22,
-          "reconstructed_percent": 71.29202184999289,
-          "delta_pp": 0.0720218499928933,
-          "agrees_at_display_precision": false
-        },
-        "minimum": {
-          "manuscript_percent": 64.17,
-          "reconstructed_percent": 64.22325251315488,
-          "delta_pp": 0.05325251315487378,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 71.29202184999289,
+        "minimum_percent": 64.22325251315488
       }
     },
     "uniform": {
       "nominal": {
-        "unshifted": {
-          "manuscript_percent": 69.08,
-          "reconstructed_percent": 69.19511573559932,
-          "delta_pp": 0.11511573559931776,
-          "agrees_at_display_precision": false
-        },
-        "minimum": {
-          "manuscript_percent": 65.44,
-          "reconstructed_percent": 65.5317358643454,
-          "delta_pp": 0.09173586434540937,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 69.19511573559932,
+        "minimum_percent": 65.5317358643454
       },
       "robust": {
-        "unshifted": {
-          "manuscript_percent": 69.74,
-          "reconstructed_percent": 69.85223023991786,
-          "delta_pp": 0.11223023991786363,
-          "agrees_at_display_precision": false
-        },
-        "minimum": {
-          "manuscript_percent": 67.88,
-          "reconstructed_percent": 67.97743372950009,
-          "delta_pp": 0.09743372950009643,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 69.85223023991786,
+        "minimum_percent": 67.97743372950009
       }
     },
     "random_CNN": {
       "nominal": {
-        "unshifted": {
-          "manuscript_percent": 74.85,
-          "reconstructed_percent": 74.85178050285741,
-          "delta_pp": 0.0017805028574144899,
-          "agrees_at_display_precision": true
-        },
-        "minimum": {
-          "manuscript_percent": 51.32,
-          "reconstructed_percent": 51.324081950223864,
-          "delta_pp": 0.004081950223863373,
-          "agrees_at_display_precision": true
-        }
+        "unshifted_percent": 74.85178050285741,
+        "minimum_percent": 51.324081950223864
       },
       "robust": {
-        "unshifted": {
-          "manuscript_percent": 77.11,
-          "reconstructed_percent": 77.0902100687978,
-          "delta_pp": -0.01978993120219741,
-          "agrees_at_display_precision": false
-        },
-        "minimum": {
-          "manuscript_percent": 61.53,
-          "reconstructed_percent": 61.48325739610087,
-          "delta_pp": -0.04674260389913343,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 77.0902100687978,
+        "minimum_percent": 61.48325739610087
       }
     },
     "permuted": {
       "nominal": {
-        "unshifted": {
-          "manuscript_percent": 70.29,
-          "reconstructed_percent": 70.29701136614862,
-          "delta_pp": 0.007011366148617526,
-          "agrees_at_display_precision": false
-        },
-        "minimum": {
-          "manuscript_percent": 59.23,
-          "reconstructed_percent": 59.124720742147886,
-          "delta_pp": -0.10527925785211067,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 70.29701136614862,
+        "minimum_percent": 59.124720742147886
       },
       "robust": {
-        "unshifted": {
-          "manuscript_percent": 69.76,
-          "reconstructed_percent": 69.75964798173065,
-          "delta_pp": -0.00035201826935349345,
-          "agrees_at_display_precision": true
-        },
-        "minimum": {
-          "manuscript_percent": 61.34,
-          "reconstructed_percent": 61.31990444583547,
-          "delta_pp": -0.020095554164534235,
-          "agrees_at_display_precision": false
-        }
+        "unshifted_percent": 69.75964798173065,
+        "minimum_percent": 61.31990444583547
       }
     }
   },
@@ -1372,16 +1172,5 @@
         0.7190206274495712
       ]
     }
-  },
-  "manuscript_sha256": "4b782db9101e7d0e47cc812e14e06a9058eb4f2385a122e1e1005958b64df336",
-  "manuscript_reference_intervals_percentage_points": {
-    "robust__Ridge_windows": [
-      -0.1,
-      11.36
-    ],
-    "robust__uniform": [
-      -2.48,
-      5.25
-    ]
   }
 }

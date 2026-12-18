@@ -9,16 +9,16 @@
 \toprule
 \textbf{Selector / Method} & \textbf{MD-CF ($\bm{D=10}$)} & \textbf{KAIST ($\bm{D=40}$)} \\
 \midrule
-\textbf{IG guidance (SAGE-FD)} & \textbf{81.25} & 75.36 \\
-Fisher VAL portfolio & 78.31 & 71.67 \\
+\textbf{IG guidance (SAGE-FD)} & \textbf{81.24} & 75.36 \\
+Fisher VAL portfolio & 78.33 & 71.67 \\
 Ridge VAL portfolio & 77.25 & 80.99 \\
 Conventional VAL portfolio & 78.25 & \textbf{81.11} \\
-Uniform bands & 78.55 & 69.08 \\
-Input magnitude & 77.92 & 70.14 \\
-Untrained-CNN IG (Null) & 78.04 & 74.85 \\
+Uniform bands & 78.54 & 69.20 \\
+Input magnitude & 77.91 & 70.11 \\
+Untrained-CNN IG (Null) & 78.01 & 74.85 \\
 Teacher CNN (Full spectrogram) & 75.33$^{\dagger}$ & 71.36 \\
 \bottomrule
 \end{tabular*}
 \par\smallskip
-{\scriptsize\raggedright Mean pooled out-of-fold Macro-F1 (\%) over six three-fold acquisition-grouped repetitions (18 folds). $^{\dagger}$The MD-CF teacher CNN is evaluated on nine folds. For this fixed-budget comparison, each explicit selector chooses its optimal feature family, regularization $C_{\mathrm{LR}} \in \{0.01, 0.1, 1.0, 10.0\}$, and applicable boundary recipe on $\mathcal{D}_{\mathrm{val}}$. Domain-specific variants achieve 80.38\% on MD-CF (single-channel Fisher max-pair contrast) and 80.67\% on KAIST (fixed-window Ridge selector).\par}
+{\scriptsize\raggedright Mean pooled out-of-fold Macro-F1 (\%) over six three-fold acquisition-grouped repetitions (18 folds). $^{\dagger}$The MD-CF teacher CNN is evaluated on nine folds. For this fixed-budget comparison, each explicit selector chooses its optimal feature family, regularization $C_{\mathrm{LR}} \in \{0.01, 0.1, 1.0, 10.0\}$, and applicable boundary recipe on $\mathcal{D}_{\mathrm{val}}$. Domain-specific variants achieve 80.43\% on MD-CF (single-channel Fisher max-pair contrast) and 80.67\% on KAIST (fixed-window Ridge selector).\par}
 \end{table}

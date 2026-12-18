@@ -11,33 +11,33 @@
 \cmidrule(lr){6-7}
 &  & \textbf{($\bm{C}$)} & \textbf{($\bm{D}$)} & \textbf{($N_{\mathrm{par}}$)} & \textbf{Validation Split} & \textbf{Test Split} \\
 \midrule
-\multirow{7}{*}{\textbf{MAFAULDA}}
-& \textbf{SAGE-FD (\texttt{spectral5}, Ch [2, 5])} & \textbf{2} & \textbf{20} & \textbf{126} & \textbf{100.00 / 100.00} & \textbf{99.87 / 99.87} \\
-& Global \texttt{spectral5} ($G$) & 6 & 30 & 186 & 100.00 / 100.00 & 99.88 / 99.88 \\
+\multirow{7}{*}{\textbf{MAFAULDA}} 
+& \textbf{SAGE-FD (\texttt{spectral5}, Ch [2, 5])} & \textbf{2} & \textbf{20} & \textbf{126} & \textbf{100.00 / 100.00} & \textbf{99.55 / 99.55} \\
+& Global \texttt{spectral5} ($G$) & 6 & 30 & 186 & 99.95 / 99.95 & 99.55 / 99.55 \\
 & Two-Band Uniform ($B_2$) & 6 & 60 & 366 & 100.00 / 100.00 & 100.00 / 100.00 \\
 & Four-Band Uniform ($B_4$) & 6 & 120 & 726 & 100.00 / 100.00 & 100.00 / 100.00 \\
-& Adaptive Conventional Selector & 2 & 20 & 126 & 100.00 / 100.00 & 99.07 / 99.07 \\
-& ANOVA Pair Wrapper & 6 & 60 & 366 & 99.61 / 99.20 & 99.08 / 98.19 \\
-& Teacher Multichannel CNN & 6 & Spectrogram & 72\,350 & 100.00 / --- & 100.00 / --- \\
+& Adaptive Conventional Selector & 6 & 60 & 366 & 100.00 / 100.00 & 100.00 / 100.00 \\
+& ANOVA Pair Wrapper & 6 & 60 & 366 & 98.93 / 98.55 & 98.81 / 98.19 \\
+& Teacher Multichannel CNN & 6 & Spectrogram & 72\,350 & 100.00 / --- & 99.30 / --- \\
 \midrule
-\multirow{6}{*}{\textbf{MD-CF}}
-& \textbf{SAGE-FD (\texttt{micro5/P4}, Adopted)} & \textbf{1} & \textbf{20} & \textbf{147} & \textbf{92.48 / 92.48} & \textbf{97.37 / 97.37} \\
+\multirow{6}{*}{\textbf{MD-CF}} 
+& \textbf{SAGE-FD (\texttt{micro5/P4}, Adopted)} & \textbf{1} & \textbf{20} & \textbf{147} & \textbf{91.07 / 91.07} & \textbf{96.74 / 96.74} \\
 & Global \texttt{spectral5} ($G$) & 1 & 5 & 42 & 56.02 / 56.02 & 56.69 / 56.69 \\
 & Two-Band Uniform ($B_2$) & 1 & 10 & 77 & 65.47 / 65.47 & 94.17 / 94.17 \\
-& Four-Band Uniform ($B_4$, Stage-1 Incumbent) & 1 & 20 & 147 & 90.57 / 90.57 & 98.93 / 98.93 \\
-& ANOVA Pair Wrapper & 1 & 10 & 77 & 87.74 / 80.71 & 90.00 / 82.17 \\
-& Teacher Multichannel CNN & 1 & Spectrogram & 72\,055 & 87.56 / --- & 67.13 / --- \\
+& Four-Band Uniform ($B_4$, Stage-1 Incumbent) & 1 & 20 & 147 & 90.65 / 90.65 & 99.52 / 99.52 \\
+& ANOVA Pair Wrapper & 1 & 10 & 77 & 87.73 / 80.71 & 90.00 / 82.17 \\
+& Teacher Multichannel CNN & 1 & Spectrogram & 72\,055 & 85.02 / --- & 59.21 / --- \\
 \midrule
-\multirow{6}{*}{\textbf{KAIST}}
-& \textbf{SAGE-FD (\texttt{spectral5}, $\bm{N_1 A_1}$)} & \textbf{4} & \textbf{40} & \textbf{205} & \textbf{98.88 / 90.19} & \textbf{94.99 / 89.22} \\
-& Global \texttt{spectral5} ($G$) & 4 & 20 & 105 & 69.48 / 69.48 & 70.61 / 70.61 \\
+\multirow{6}{*}{\textbf{KAIST}} 
+& \textbf{SAGE-FD (\texttt{spectral5}, $\bm{N_1 A_1}$)} & \textbf{4} & \textbf{40} & \textbf{205} & \textbf{95.81 / 95.16} & \textbf{88.94 / 83.90} \\
+& Global \texttt{spectral5} ($G$) & 4 & 20 & 105 & 69.64 / 69.64 & 70.61 / 70.61 \\
 & Two-Band Uniform ($B_2$) & 4 & 40 & 205 & 71.84 / 71.84 & 72.04 / 72.04 \\
-& Four-Band Uniform ($B_4$) & 4 & 80 & 405 & 72.09 / 72.09 & 70.91 / 70.91 \\
-& ANOVA Pair Wrapper & 4 & 40 & 205 & 70.03 / 68.90 & 73.10 / 72.22 \\
-& Teacher Multichannel CNN & 4 & Spectrogram & 72\,141 & 71.75 / --- & 74.78 / --- \\
+& Four-Band Uniform ($B_4$) & 4 & 80 & 405 & 72.09 / 72.09 & 71.08 / 71.08 \\
+& ANOVA Pair Wrapper & 4 & 40 & 205 & 70.03 / 68.90 & 73.04 / 72.22 \\
+& Teacher Multichannel CNN & 4 & Spectrogram & 72\,141 & 69.71 / --- & 71.08 / --- \\
 \bottomrule
 \end{tabular*}
 \par\smallskip
 {\scriptsize\noindent\raggedright
-\textit{Notation:} \texttt{spectral5}: five intraband shape descriptors; \texttt{micro5/P4}: five power subbands per saliency-quantile region; $N_1A_1$: pooled multi-view scaling and boundary-perturbed fitting; $G, B_2, B_4$: global and uniform geometries. For linear models, $N_{\mathrm{par}}=K(D+1)$ counts coefficients and intercepts; CNN counts include all trainable parameters (--- indicates that window-boundary shift does not apply to full-spectrogram CNNs). For KAIST, the configurations selected under teacher seeds 1732, 1733, and 1734 achieved nominal test Macro-F1 scores of 70.91\%, 56.54\%, and 94.99\%, respectively.\par}
+\textit{Notation:} \texttt{spectral5}: five intraband shape descriptors; \texttt{micro5/P4}: five power subbands per saliency-quantile region; $N_1A_1$: pooled multi-view scaling and boundary-perturbed fitting; $G, B_2, B_4$: global and uniform geometries. For linear models, $N_{\mathrm{par}}=K(D+1)$ counts coefficients and intercepts; CNN counts include all trainable parameters (--- indicates that window-boundary shift does not apply to full-spectrogram CNNs). For KAIST, the configurations selected under teacher seeds 1732, 1733, and 1734 achieved nominal test Macro-F1 scores of 71.08\%, 56.78\%, and 88.94\%, respectively.\par}
 \end{table*}

@@ -1,0 +1,563 @@
+{
+  "guide_seed": 1734,
+  "rows": {
+    "SAGE_N1A1": {
+      "id": "L2_1734",
+      "family": "spectral5",
+      "template": "L2",
+      "seed": 1734,
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dimension": 40,
+      "parameters": 205,
+      "C": 10.0,
+      "recipe": "N1A1",
+      "geometry": [
+        [
+          [
+            11,
+            43
+          ],
+          [
+            1451,
+            1483
+          ]
+        ],
+        [
+          [
+            11,
+            43
+          ],
+          [
+            1451,
+            1483
+          ]
+        ],
+        [
+          [
+            11,
+            43
+          ],
+          [
+            1451,
+            1483
+          ]
+        ],
+        [
+          [
+            11,
+            43
+          ],
+          [
+            1451,
+            1483
+          ]
+        ]
+      ],
+      "VAL_percent": 95.8134,
+      "VAL_worst_percent": 95.1604,
+      "TEST_percent": 88.939,
+      "TEST_worst_percent": 83.9029
+    },
+    "Ridge_N1A1": {
+      "id": "Table5_Ridge_N1A1",
+      "family": "spectral5",
+      "template": "L2",
+      "seed": 1734,
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dimension": 40,
+      "parameters": 205,
+      "C": 10.0,
+      "recipe": "N1A1",
+      "geometry": [
+        [
+          [
+            17,
+            49
+          ],
+          [
+            3294,
+            3326
+          ]
+        ],
+        [
+          [
+            17,
+            49
+          ],
+          [
+            3294,
+            3326
+          ]
+        ],
+        [
+          [
+            17,
+            49
+          ],
+          [
+            3294,
+            3326
+          ]
+        ],
+        [
+          [
+            17,
+            49
+          ],
+          [
+            3294,
+            3326
+          ]
+        ]
+      ],
+      "VAL_percent": 95.3385,
+      "VAL_worst_percent": 91.1464,
+      "TEST_percent": 79.1905,
+      "TEST_worst_percent": 73.3294
+    },
+    "Ridge_N0A0": {
+      "id": "Table5_Ridge_N0A0",
+      "family": "spectral5",
+      "template": "L2",
+      "seed": 1734,
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dimension": 40,
+      "parameters": 205,
+      "C": 0.1,
+      "recipe": "N0A0",
+      "geometry": [
+        [
+          [
+            17,
+            49
+          ],
+          [
+            3294,
+            3326
+          ]
+        ],
+        [
+          [
+            17,
+            49
+          ],
+          [
+            3294,
+            3326
+          ]
+        ],
+        [
+          [
+            17,
+            49
+          ],
+          [
+            3294,
+            3326
+          ]
+        ],
+        [
+          [
+            17,
+            49
+          ],
+          [
+            3294,
+            3326
+          ]
+        ]
+      ],
+      "VAL_percent": 92.6403,
+      "VAL_worst_percent": 25.7143,
+      "TEST_percent": 95.2491,
+      "TEST_worst_percent": 6.6667
+    },
+    "ANOVA_wrapper": {
+      "id": "ANOVA_pair_25",
+      "family": "spectral5",
+      "template": "L2",
+      "seed": null,
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dimension": 40,
+      "parameters": 205,
+      "C": 0.1,
+      "recipe": "N1A1",
+      "geometry": [
+        [
+          [
+            893,
+            925
+          ],
+          [
+            956,
+            988
+          ]
+        ],
+        [
+          [
+            893,
+            925
+          ],
+          [
+            956,
+            988
+          ]
+        ],
+        [
+          [
+            893,
+            925
+          ],
+          [
+            956,
+            988
+          ]
+        ],
+        [
+          [
+            893,
+            925
+          ],
+          [
+            956,
+            988
+          ]
+        ]
+      ],
+      "VAL_percent": 70.0266,
+      "VAL_worst_percent": 68.8958,
+      "TEST_percent": 73.0389,
+      "TEST_worst_percent": 72.2204
+    },
+    "ANOVA_marginal": {
+      "id": "ANOVA_marginal_L2",
+      "family": "spectral5",
+      "template": "L2",
+      "seed": null,
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dimension": 40,
+      "parameters": 205,
+      "C": 0.1,
+      "recipe": "N1A1",
+      "geometry": [
+        [
+          [
+            956,
+            988
+          ],
+          [
+            1212,
+            1244
+          ]
+        ],
+        [
+          [
+            956,
+            988
+          ],
+          [
+            1212,
+            1244
+          ]
+        ],
+        [
+          [
+            956,
+            988
+          ],
+          [
+            1212,
+            1244
+          ]
+        ],
+        [
+          [
+            956,
+            988
+          ],
+          [
+            1212,
+            1244
+          ]
+        ]
+      ],
+      "VAL_percent": 68.7527,
+      "VAL_worst_percent": 66.2359,
+      "TEST_percent": 72.7995,
+      "TEST_worst_percent": 71.4853
+    },
+    "Fisher_N1A1": {
+      "id": "Table5_Fisher_N1A1",
+      "family": "spectral5",
+      "template": "L2",
+      "seed": 1734,
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dimension": 40,
+      "parameters": 205,
+      "C": 10.0,
+      "recipe": "N1A1",
+      "geometry": [
+        [
+          [
+            616,
+            648
+          ],
+          [
+            4458,
+            4490
+          ]
+        ],
+        [
+          [
+            616,
+            648
+          ],
+          [
+            4458,
+            4490
+          ]
+        ],
+        [
+          [
+            616,
+            648
+          ],
+          [
+            4458,
+            4490
+          ]
+        ],
+        [
+          [
+            616,
+            648
+          ],
+          [
+            4458,
+            4490
+          ]
+        ]
+      ],
+      "VAL_percent": 68.8664,
+      "VAL_worst_percent": 67.7585,
+      "TEST_percent": 71.2,
+      "TEST_worst_percent": 67.8538
+    },
+    "InputMag_N1A1": {
+      "id": "Table5_InputMag_N1A1",
+      "family": "spectral5",
+      "template": "L2",
+      "seed": 1734,
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dimension": 40,
+      "parameters": 205,
+      "C": 10.0,
+      "recipe": "N1A1",
+      "geometry": [
+        [
+          [
+            707,
+            739
+          ],
+          [
+            1024,
+            1056
+          ]
+        ],
+        [
+          [
+            707,
+            739
+          ],
+          [
+            1024,
+            1056
+          ]
+        ],
+        [
+          [
+            707,
+            739
+          ],
+          [
+            1024,
+            1056
+          ]
+        ],
+        [
+          [
+            707,
+            739
+          ],
+          [
+            1024,
+            1056
+          ]
+        ]
+      ],
+      "VAL_percent": 70.3704,
+      "VAL_worst_percent": 69.7055,
+      "TEST_percent": 72.4665,
+      "TEST_worst_percent": 71.2633
+    },
+    "RandomIG_N1A1": {
+      "id": "Table5_RandomIG_N1A1",
+      "family": "spectral5",
+      "template": "L2",
+      "seed": 1734,
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dimension": 40,
+      "parameters": 205,
+      "C": 0.1,
+      "recipe": "N1A1",
+      "geometry": [
+        [
+          [
+            164,
+            196
+          ],
+          [
+            210,
+            242
+          ]
+        ],
+        [
+          [
+            164,
+            196
+          ],
+          [
+            210,
+            242
+          ]
+        ],
+        [
+          [
+            164,
+            196
+          ],
+          [
+            210,
+            242
+          ]
+        ],
+        [
+          [
+            164,
+            196
+          ],
+          [
+            210,
+            242
+          ]
+        ]
+      ],
+      "VAL_percent": 60.1838,
+      "VAL_worst_percent": 54.0207,
+      "TEST_percent": 68.5904,
+      "TEST_worst_percent": 66.3228
+    },
+    "PermutedIG_N1A1": {
+      "id": "Table5_PermutedIG_N1A1",
+      "family": "spectral5",
+      "template": "L2",
+      "seed": 1734,
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "dimension": 40,
+      "parameters": 205,
+      "C": 10.0,
+      "recipe": "N1A1",
+      "geometry": [
+        [
+          [
+            1134,
+            1166
+          ],
+          [
+            4411,
+            4443
+          ]
+        ],
+        [
+          [
+            1134,
+            1166
+          ],
+          [
+            4411,
+            4443
+          ]
+        ],
+        [
+          [
+            1134,
+            1166
+          ],
+          [
+            4411,
+            4443
+          ]
+        ],
+        [
+          [
+            1134,
+            1166
+          ],
+          [
+            4411,
+            4443
+          ]
+        ]
+      ],
+      "VAL_percent": 50.9828,
+      "VAL_worst_percent": 50.4036,
+      "TEST_percent": 69.2736,
+      "TEST_worst_percent": 68.1982
+    }
+  }
+}

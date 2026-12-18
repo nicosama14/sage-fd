@@ -3,32 +3,32 @@
   "budget_repetitions": 3,
   "budgets": {
     "10": {
-      "IG": 0.8217758210150845,
-      "Fisher max-pair": 0.7855757707490828,
-      "Ridge portfolio": 0.7525369696571365,
-      "Uniform": 0.7640359407281222,
-      "Untrained IG": 0.7556831709233762
+      "IG": 0.821503171716012,
+      "Fisher max-pair": 0.7865688841371106,
+      "Ridge portfolio": 0.7524479361670572,
+      "Uniform": 0.7639770718534497,
+      "Untrained IG": 0.7552018494334384
     },
     "15": {
       "IG": 0.7747387672957898,
-      "Fisher max-pair": 0.7747308254164754,
-      "Ridge portfolio": 0.7904892774729616,
-      "Uniform": 0.7742481300036627,
-      "Untrained IG": 0.7784281616611605
+      "Fisher max-pair": 0.7750512823947139,
+      "Ridge portfolio": 0.7917681155829644,
+      "Uniform": 0.7741537464955096,
+      "Untrained IG": 0.7789909148125677
     },
     "20": {
-      "IG": 0.8019620097996062,
-      "Fisher max-pair": 0.8028218839557008,
-      "Ridge portfolio": 0.7997694564948112,
+      "IG": 0.8023483867482081,
+      "Fisher max-pair": 0.8029213155899493,
+      "Ridge portfolio": 0.7998680735258028,
       "Uniform": 0.8246118768198637,
-      "Untrained IG": 0.8008502699166661
+      "Untrained IG": 0.8109718370827897
     },
     "40": {
       "IG": 0.8082658649122184,
-      "Fisher max-pair": 0.8636577452782519,
-      "Ridge portfolio": 0.8324219553611371,
-      "Uniform": 0.8418116014130326,
-      "Untrained IG": 0.8520155741316261
+      "Fisher max-pair": 0.8632197774082949,
+      "Ridge portfolio": 0.8320336470131418,
+      "Uniform": 0.8400372760350074,
+      "Untrained IG": 0.8515242563786393
     }
   },
   "excluded_speeds_rpm": {
@@ -53,7 +53,7 @@
     "1200": {
       "IG": 0.9031840859604164,
       "Fisher max-pair": 0.8771473672883687,
-      "Ridge portfolio": 0.7500636499362583,
+      "Ridge portfolio": 0.75946169362335,
       "Uniform": 0.8824536317062887
     },
     "1400": {
@@ -65,25 +65,20 @@
     "1600": {
       "IG": 0.794516274075613,
       "Fisher max-pair": 0.8430949263896937,
-      "Ridge portfolio": 0.802217285264059,
-      "Uniform": 0.838476041017042
+      "Ridge portfolio": 0.8028707364722515,
+      "Uniform": 0.8360633479250726
     }
   },
-  "parent_export_sha256": "27737ff7d5eaab1249ec07e2f28455ef085dfd54c6377d2caf25b2d65bc10d59",
   "upstream_input_sha256": [
-    "a69646e892585433fee185472ba0085b037100bcf2c83f6742d7b8da46048958",
-    "824afc48f035e54b7a2b1a45744d56b61a188280af4173a0a5e7985eed7d902b",
-    "ffef26684fb8b369ea804beb3c70f453cb9033746cabbe7db66d348cc98f4e46",
-    "42050a1e945a1bb13cdac730c1c3f1e88ae5981183d74d4f411f5548a157446f",
-    "aad8f12267eb6df5f5503e4bc5582a745208f2e8089d11a00d0585a0db63293d",
-    "16d46c07cd9eb50e9c6d5b06ac111547aa2aa0cfcacb3a4b25eeeeeb6ebed06a",
-    "ab47b5ea0fff53eca15061da1addd0565f9c575320b6978a555de32cc1d43e34",
-    "e42caac2ca742984f3b65f1453025cb4d27edbe1bba03437cde434e43b84d376",
-    "930f479cbb2390e72230e354d5fb498e9fe874f13403f984151218ed4cc2d958",
-    "9fb537130fe40d62fda9cf316bbbb3a698f91f49df3c6cdbac03783867764fc0",
-    "4abfb7efe2d4b4d8e44d6066ed5091dca012ca7c2e6f7120a4836a583b965093",
-    "adb783001956272a415a9c07e3d392fdaf410f58ab7eb3b935e7859a130987d0",
-    "d9cc52d10aad4ff73f67e0fc2fe3e1674ea9eb3499385ec19948c5e9de3f0537",
-    "ae7433f1b50ef69f348d0dd7cef7e35f3993ef7528cf9ea5cf9f18ddda92fcbd"
+    "5bb6c61b0149bf20a98c8f6df24e0c3c438c18de2d597443ec246104fc13e314",
+    "59c9e782e47aee3ee4bf1cc208cdce3ca0292a02a47aa2a6fb3b9780af9ceaec",
+    "ca8f0e1094ffb2d8138f131520eee9e5baa0401ee02360f18c22ba12a340d553",
+    "18ebc8f23527d54f648ce7e46b173f2bf0677aa2e38ffcaea25ee6fb4319f0f1",
+    "6238f765162817db93f9c67497a57eaabcc74aa999e9d9f2cb70ba289702ceff",
+    "fc43ba7ed7cbd3adb427080fe355e75f52747940926ceff7f5edd94b65b1bfc7",
+    "8f2ae00c96898a8f167a0ace3a1d83308c8e5136b662de92db50f4e19b920e2d",
+    "975244c9ddbade4c783e13374da57fba0bff515b41d0ba51fa56a1bfa7d9f7b5",
+    "1d137bb7c2e719f17f0ebca0e123e4f783187f2933c561b5574898e2d382c37c",
+    "779244637e813e7c6fba150d1bf0acc208483c85cf591f1b606cbb68a4c114d4"
   ]
 }

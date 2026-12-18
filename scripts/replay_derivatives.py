@@ -1,4 +1,4 @@
-"""Replay the regenerated adaptive and synthetic-shift summaries."""
+"""Replay adaptive, condition-transfer, spectral-shift, and runtime summaries."""
 
 import numpy as np
 
@@ -11,9 +11,31 @@ def adaptive_scores(evidence):
             raise ValueError(f"{dataset}: adaptive replay has incomplete folds")
         for method, archived in tables["macro_f1"].items():
             score = float(np.mean([row[method] for row in repetitions.values()]))
-            np.testing.assert_allclose(score, archived["reconstructed_percent"], atol=1e-10, rtol=0)
+            np.testing.assert_allclose(score, archived["macro_f1_percent"], atol=1e-10, rtol=0)
             rows.append(dict(dataset=dataset, method=method, folds=tables["total_folds"],
-                             reconstructed_percent=score, manuscript_percent=archived["manuscript_percent"]))
+                             macro_f1_percent=score))
+    return rows
+
+
+def excluded_speed_scores(evidence):
+    rows = []
+    for method, record in evidence["excluded_speeds"].items():
+        row = {"method": method}
+        for speed, value in record["per_speed"].items():
+            row[f"rpm_{speed}_percent"] = value
+        row["pooled_percent"] = record["pooled_percent"]
+        rows.append(row)
+    return rows
+
+
+def excluded_load_scores(evidence):
+    rows = []
+    for method, record in evidence["excluded_loads"].items():
+        row = {"method": method}
+        for load, value in record["per_load"].items():
+            row[f"load_{load}Nm_percent"] = value
+        row["pooled_percent"] = record["pooled_percent"]
+        rows.append(row)
     return rows
 
 
@@ -31,26 +53,21 @@ def spectral_shift_scores(evidence):
                                      for shifts in repetitions.values()]))
             np.testing.assert_allclose(
                 [nominal, minimum],
-                [archived["unshifted"]["reconstructed_percent"], archived["minimum"]["reconstructed_percent"]],
+                [archived["unshifted_percent"], archived["minimum_percent"]],
                 atol=1e-10, rtol=0,
             )
             rows.append(dict(method=method, selection_objective=objective,
-                             reconstructed_unshifted_percent=nominal, reconstructed_minimum_percent=minimum,
-                             manuscript_unshifted_percent=archived["unshifted"]["manuscript_percent"],
-                             manuscript_minimum_percent=archived["minimum"]["manuscript_percent"]))
+                             unshifted_percent=nominal, minimum_percent=minimum))
     return rows
 
 
 def runtime_scores(evidence):
     rows = []
     for method, metrics in evidence["measured_metrics"].items():
-        reference = metrics["manuscript"]
         latency = metrics["median_wall_ms"]
         rows.append(dict(method=method, folds=metrics["folds"],
                          coefficient_array_bytes=int(metrics["coefficient_array_bytes"]["median"]),
-                         measured_median_ms=latency["median"], measured_minimum_ms=latency["minimum"],
-                         measured_maximum_ms=latency["maximum"],
-                         manuscript_median_ms=reference["latency_ms"][0],
-                         measured_workspace_KiB=metrics["regenerated_median_workspace_KiB"],
-                         manuscript_workspace_KiB=reference["workspace_KiB"]))
+                         median_ms=latency["median"], minimum_ms=latency["minimum"],
+                         maximum_ms=latency["maximum"],
+                         median_workspace_KiB=metrics["median_workspace_KiB"]))
     return rows

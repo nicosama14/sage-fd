@@ -1,0 +1,2083 @@
+{
+  "MAFAULDA": {
+    "acquisition_counts": {
+      "TRAIN": 587,
+      "TEST": 393,
+      "VAL": 195
+    },
+    "segment_counts": {
+      "TRAIN": 2935,
+      "TEST": 1965,
+      "VAL": 975
+    },
+    "discovery_count": 72,
+    "best_teacher_seed": 1732,
+    "teachers": {
+      "1732": {
+        "VAL": 1.0,
+        "TEST": 0.9929852890590346,
+        "parameters": 72350,
+        "best_epoch": 1,
+        "IG_valid": true
+      },
+      "1733": {
+        "VAL": 1.0,
+        "TEST": 1.0,
+        "parameters": 72350,
+        "best_epoch": 2,
+        "IG_valid": true
+      },
+      "1734": {
+        "VAL": 1.0,
+        "TEST": 0.994202110794039,
+        "parameters": 72350,
+        "best_epoch": 1,
+        "IG_valid": true
+      }
+    },
+    "kaist_25_grid_min_percent": null,
+    "rows": {
+      "SAGE_portfolio": {
+        "id": "C2_1734",
+        "family": "spectral5",
+        "template": "C2",
+        "seed": 1734,
+        "channels": [
+          2,
+          5
+        ],
+        "dimension": 20,
+        "parameters": 126,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [],
+          [],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [],
+          [],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ]
+        ],
+        "VAL_percent": 100.0,
+        "VAL_worst_percent": 100.0,
+        "TEST_percent": 99.5531,
+        "TEST_worst_percent": 99.5531
+      },
+      "SAGE_stage1_incumbent": {
+        "id": "C2_1734",
+        "family": "spectral5",
+        "template": "C2",
+        "seed": 1734,
+        "channels": [
+          2,
+          5
+        ],
+        "dimension": 20,
+        "parameters": 126,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [],
+          [],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [],
+          [],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ]
+        ],
+        "VAL_percent": 100.0,
+        "VAL_worst_percent": 100.0,
+        "TEST_percent": 99.5531,
+        "TEST_worst_percent": 99.5531
+      },
+      "SAGE_seed_1732": {
+        "id": "B2_1732",
+        "family": "spectral5",
+        "template": "B2",
+        "seed": 1732,
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "dimension": 60,
+        "parameters": 366,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ]
+        ],
+        "VAL_percent": 100.0,
+        "VAL_worst_percent": 100.0,
+        "TEST_percent": 100.0,
+        "TEST_worst_percent": 100.0
+      },
+      "SAGE_seed_1733": {
+        "id": "B2_1733",
+        "family": "spectral5",
+        "template": "B2",
+        "seed": 1733,
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "dimension": 60,
+        "parameters": 366,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ]
+        ],
+        "VAL_percent": 100.0,
+        "VAL_worst_percent": 100.0,
+        "TEST_percent": 100.0,
+        "TEST_worst_percent": 100.0
+      },
+      "SAGE_seed_1734": {
+        "id": "C2_1734",
+        "family": "spectral5",
+        "template": "C2",
+        "seed": 1734,
+        "channels": [
+          2,
+          5
+        ],
+        "dimension": 20,
+        "parameters": 126,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [],
+          [],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [],
+          [],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ]
+        ],
+        "VAL_percent": 100.0,
+        "VAL_worst_percent": 100.0,
+        "TEST_percent": 99.5531,
+        "TEST_worst_percent": 99.5531
+      },
+      "Uniform_G": {
+        "id": "G_1732",
+        "family": "spectral5",
+        "template": "G",
+        "seed": 1732,
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "dimension": 30,
+        "parameters": 186,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              2500
+            ]
+          ]
+        ],
+        "VAL_percent": 99.9502,
+        "VAL_worst_percent": 99.9502,
+        "TEST_percent": 99.5454,
+        "TEST_worst_percent": 99.5454
+      },
+      "Uniform_B2": {
+        "id": "B2_1732",
+        "family": "spectral5",
+        "template": "B2",
+        "seed": 1732,
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "dimension": 60,
+        "parameters": 366,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ]
+        ],
+        "VAL_percent": 100.0,
+        "VAL_worst_percent": 100.0,
+        "TEST_percent": 100.0,
+        "TEST_worst_percent": 100.0
+      },
+      "Uniform_B4": {
+        "id": "B4_1732",
+        "family": "spectral5",
+        "template": "B4",
+        "seed": 1732,
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "dimension": 120,
+        "parameters": 726,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              625
+            ],
+            [
+              625,
+              1250
+            ],
+            [
+              1250,
+              1875
+            ],
+            [
+              1875,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              625
+            ],
+            [
+              625,
+              1250
+            ],
+            [
+              1250,
+              1875
+            ],
+            [
+              1875,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              625
+            ],
+            [
+              625,
+              1250
+            ],
+            [
+              1250,
+              1875
+            ],
+            [
+              1875,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              625
+            ],
+            [
+              625,
+              1250
+            ],
+            [
+              1250,
+              1875
+            ],
+            [
+              1875,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              625
+            ],
+            [
+              625,
+              1250
+            ],
+            [
+              1250,
+              1875
+            ],
+            [
+              1875,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              625
+            ],
+            [
+              625,
+              1250
+            ],
+            [
+              1250,
+              1875
+            ],
+            [
+              1875,
+              2500
+            ]
+          ]
+        ],
+        "VAL_percent": 100.0,
+        "VAL_worst_percent": 100.0,
+        "TEST_percent": 100.0,
+        "TEST_worst_percent": 100.0
+      },
+      "Adaptive_conventional": {
+        "id": "B2_1732",
+        "family": "spectral5",
+        "template": "B2",
+        "seed": 1732,
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "dimension": 60,
+        "parameters": 366,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ]
+          ]
+        ],
+        "VAL_percent": 100.0,
+        "VAL_worst_percent": 100.0,
+        "TEST_percent": 100.0,
+        "TEST_worst_percent": 100.0
+      },
+      "ANOVA_wrapper": {
+        "id": "ANOVA_pair_1",
+        "family": "spectral5",
+        "template": "L2",
+        "seed": null,
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "dimension": 60,
+        "parameters": 366,
+        "C": 10.0,
+        "recipe": "N1A1",
+        "geometry": [
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ],
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ],
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ],
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ],
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ],
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ]
+        ],
+        "VAL_percent": 98.9293,
+        "VAL_worst_percent": 98.551,
+        "TEST_percent": 98.8055,
+        "TEST_worst_percent": 98.1929
+      },
+      "ANOVA_marginal": {
+        "id": "ANOVA_marginal_L2",
+        "family": "spectral5",
+        "template": "L2",
+        "seed": null,
+        "channels": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "dimension": 60,
+        "parameters": 366,
+        "C": 10.0,
+        "recipe": "N1A1",
+        "geometry": [
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ],
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ],
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ],
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ],
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ],
+          [
+            [
+              174,
+              206
+            ],
+            [
+              321,
+              353
+            ]
+          ]
+        ],
+        "VAL_percent": 98.9293,
+        "VAL_worst_percent": 98.551,
+        "TEST_percent": 98.8055,
+        "TEST_worst_percent": 98.1929
+      }
+    }
+  },
+  "MD-CF": {
+    "acquisition_counts": {
+      "TRAIN": 44,
+      "VAL": 11,
+      "TEST": 11
+    },
+    "segment_counts": {
+      "TRAIN": 3520,
+      "VAL": 880,
+      "TEST": 880
+    },
+    "discovery_count": 44,
+    "best_teacher_seed": 1732,
+    "teachers": {
+      "1732": {
+        "VAL": 0.8501814040542881,
+        "TEST": 0.5921188591183418,
+        "parameters": 72055,
+        "best_epoch": 7,
+        "IG_valid": true
+      },
+      "1733": {
+        "VAL": 0.7475426380937776,
+        "TEST": 0.8089124190111651,
+        "parameters": 72055,
+        "best_epoch": 7,
+        "IG_valid": true
+      },
+      "1734": {
+        "VAL": 0.6650366469286809,
+        "TEST": 0.646181393239134,
+        "parameters": 72055,
+        "best_epoch": 7,
+        "IG_valid": true
+      }
+    },
+    "kaist_25_grid_min_percent": null,
+    "rows": {
+      "SAGE_portfolio": {
+        "id": "power_P4_1732",
+        "family": "micro5",
+        "template": "P4",
+        "seed": 1732,
+        "channels": [
+          0
+        ],
+        "dimension": 20,
+        "parameters": 147,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              499
+            ],
+            [
+              499,
+              1494
+            ],
+            [
+              1494,
+              2880
+            ],
+            [
+              2880,
+              3999
+            ]
+          ]
+        ],
+        "VAL_percent": 91.0729,
+        "VAL_worst_percent": 91.0729,
+        "TEST_percent": 96.7393,
+        "TEST_worst_percent": 96.7393
+      },
+      "SAGE_stage1_incumbent": {
+        "id": "B4_1732",
+        "family": "spectral5",
+        "template": "B4",
+        "seed": 1732,
+        "channels": [
+          0
+        ],
+        "dimension": 20,
+        "parameters": 147,
+        "C": 1.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              999
+            ],
+            [
+              999,
+              1999
+            ],
+            [
+              1999,
+              2999
+            ],
+            [
+              2999,
+              3999
+            ]
+          ]
+        ],
+        "VAL_percent": 90.6454,
+        "VAL_worst_percent": 90.6454,
+        "TEST_percent": 99.5238,
+        "TEST_worst_percent": 99.5238
+      },
+      "SAGE_seed_1732": {
+        "id": "power_P4_1732",
+        "family": "micro5",
+        "template": "P4",
+        "seed": 1732,
+        "channels": [
+          0
+        ],
+        "dimension": 20,
+        "parameters": 147,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              499
+            ],
+            [
+              499,
+              1494
+            ],
+            [
+              1494,
+              2880
+            ],
+            [
+              2880,
+              3999
+            ]
+          ]
+        ],
+        "VAL_percent": 91.0729,
+        "VAL_worst_percent": 91.0729,
+        "TEST_percent": 96.7393,
+        "TEST_worst_percent": 96.7393
+      },
+      "SAGE_seed_1733": {
+        "id": "B4_1733",
+        "family": "spectral5",
+        "template": "B4",
+        "seed": 1733,
+        "channels": [
+          0
+        ],
+        "dimension": 20,
+        "parameters": 147,
+        "C": 1.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              999
+            ],
+            [
+              999,
+              1999
+            ],
+            [
+              1999,
+              2999
+            ],
+            [
+              2999,
+              3999
+            ]
+          ]
+        ],
+        "VAL_percent": 90.6454,
+        "VAL_worst_percent": 90.6454,
+        "TEST_percent": 99.5238,
+        "TEST_worst_percent": 99.5238
+      },
+      "SAGE_seed_1734": {
+        "id": "B4_1734",
+        "family": "spectral5",
+        "template": "B4",
+        "seed": 1734,
+        "channels": [
+          0
+        ],
+        "dimension": 20,
+        "parameters": 147,
+        "C": 1.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              999
+            ],
+            [
+              999,
+              1999
+            ],
+            [
+              1999,
+              2999
+            ],
+            [
+              2999,
+              3999
+            ]
+          ]
+        ],
+        "VAL_percent": 90.6454,
+        "VAL_worst_percent": 90.6454,
+        "TEST_percent": 99.5238,
+        "TEST_worst_percent": 99.5238
+      },
+      "Uniform_G": {
+        "id": "G_1732",
+        "family": "spectral5",
+        "template": "G",
+        "seed": 1732,
+        "channels": [
+          0
+        ],
+        "dimension": 5,
+        "parameters": 42,
+        "C": 0.1,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              3999
+            ]
+          ]
+        ],
+        "VAL_percent": 56.0193,
+        "VAL_worst_percent": 56.0193,
+        "TEST_percent": 56.6853,
+        "TEST_worst_percent": 56.6853
+      },
+      "Uniform_B2": {
+        "id": "B2_1732",
+        "family": "spectral5",
+        "template": "B2",
+        "seed": 1732,
+        "channels": [
+          0
+        ],
+        "dimension": 10,
+        "parameters": 77,
+        "C": 0.1,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              1999
+            ],
+            [
+              1999,
+              3999
+            ]
+          ]
+        ],
+        "VAL_percent": 65.4743,
+        "VAL_worst_percent": 65.4743,
+        "TEST_percent": 94.1671,
+        "TEST_worst_percent": 94.1671
+      },
+      "Uniform_B4": {
+        "id": "B4_1732",
+        "family": "spectral5",
+        "template": "B4",
+        "seed": 1732,
+        "channels": [
+          0
+        ],
+        "dimension": 20,
+        "parameters": 147,
+        "C": 1.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              999
+            ],
+            [
+              999,
+              1999
+            ],
+            [
+              1999,
+              2999
+            ],
+            [
+              2999,
+              3999
+            ]
+          ]
+        ],
+        "VAL_percent": 90.6454,
+        "VAL_worst_percent": 90.6454,
+        "TEST_percent": 99.5238,
+        "TEST_worst_percent": 99.5238
+      },
+      "Adaptive_conventional": {
+        "id": "B4_1732",
+        "family": "spectral5",
+        "template": "B4",
+        "seed": 1732,
+        "channels": [
+          0
+        ],
+        "dimension": 20,
+        "parameters": 147,
+        "C": 1.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              999
+            ],
+            [
+              999,
+              1999
+            ],
+            [
+              1999,
+              2999
+            ],
+            [
+              2999,
+              3999
+            ]
+          ]
+        ],
+        "VAL_percent": 90.6454,
+        "VAL_worst_percent": 90.6454,
+        "TEST_percent": 99.5238,
+        "TEST_worst_percent": 99.5238
+      },
+      "ANOVA_wrapper": {
+        "id": "ANOVA_pair_23",
+        "family": "spectral5",
+        "template": "L2",
+        "seed": null,
+        "channels": [
+          0
+        ],
+        "dimension": 10,
+        "parameters": 77,
+        "C": 10.0,
+        "recipe": "N1A1",
+        "geometry": [
+          [
+            [
+              1251,
+              1283
+            ],
+            [
+              1531,
+              1563
+            ]
+          ]
+        ],
+        "VAL_percent": 87.735,
+        "VAL_worst_percent": 80.7133,
+        "TEST_percent": 89.9973,
+        "TEST_worst_percent": 82.1707
+      },
+      "ANOVA_marginal": {
+        "id": "ANOVA_marginal_L2",
+        "family": "spectral5",
+        "template": "L2",
+        "seed": null,
+        "channels": [
+          0
+        ],
+        "dimension": 10,
+        "parameters": 77,
+        "C": 10.0,
+        "recipe": "N1A1",
+        "geometry": [
+          [
+            [
+              1251,
+              1283
+            ],
+            [
+              1531,
+              1563
+            ]
+          ]
+        ],
+        "VAL_percent": 87.735,
+        "VAL_worst_percent": 80.7133,
+        "TEST_percent": 89.9973,
+        "TEST_worst_percent": 82.1707
+      }
+    }
+  },
+  "KAIST": {
+    "acquisition_counts": {
+      "TRAIN": 33,
+      "TEST": 6,
+      "VAL": 6
+    },
+    "segment_counts": {
+      "TRAIN": 3120,
+      "TEST": 600,
+      "VAL": 780
+    },
+    "discovery_count": 33,
+    "best_teacher_seed": 1734,
+    "teachers": {
+      "1732": {
+        "VAL": 0.505685618729097,
+        "TEST": 0.7546848381601363,
+        "parameters": 72141,
+        "best_epoch": 15,
+        "IG_valid": true
+      },
+      "1733": {
+        "VAL": 0.505685618729097,
+        "TEST": 0.7478108581436077,
+        "parameters": 72141,
+        "best_epoch": 11,
+        "IG_valid": true
+      },
+      "1734": {
+        "VAL": 0.6970722223834257,
+        "TEST": 0.7108433734939759,
+        "parameters": 72141,
+        "best_epoch": 11,
+        "IG_valid": true
+      }
+    },
+    "kaist_25_grid_min_percent": 83.9029,
+    "rows": {
+      "SAGE_portfolio": {
+        "id": "L2_1734",
+        "family": "spectral5",
+        "template": "L2",
+        "seed": 1734,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 40,
+        "parameters": 205,
+        "C": 10.0,
+        "recipe": "N1A1",
+        "geometry": [
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ],
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ],
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ],
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ]
+        ],
+        "VAL_percent": 95.8134,
+        "VAL_worst_percent": 95.1604,
+        "TEST_percent": 88.939,
+        "TEST_worst_percent": 83.9029
+      },
+      "SAGE_stage1_incumbent": {
+        "id": "L2_1734",
+        "family": "spectral5",
+        "template": "L2",
+        "seed": 1734,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 40,
+        "parameters": 205,
+        "C": 10.0,
+        "recipe": "N1A1",
+        "geometry": [
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ],
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ],
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ],
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ]
+        ],
+        "VAL_percent": 95.8134,
+        "VAL_worst_percent": 95.1604,
+        "TEST_percent": 88.939,
+        "TEST_worst_percent": 83.9029
+      },
+      "SAGE_seed_1732": {
+        "id": "B4_1732",
+        "family": "spectral5",
+        "template": "B4",
+        "seed": 1732,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 80,
+        "parameters": 405,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ]
+        ],
+        "VAL_percent": 72.093,
+        "VAL_worst_percent": 72.093,
+        "TEST_percent": 71.0843,
+        "TEST_worst_percent": 71.0843
+      },
+      "SAGE_seed_1733": {
+        "id": "L2_1733",
+        "family": "spectral5",
+        "template": "L2",
+        "seed": 1733,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 40,
+        "parameters": 205,
+        "C": 10.0,
+        "recipe": "N1A1",
+        "geometry": [
+          [
+            [
+              5,
+              37
+            ],
+            [
+              100,
+              132
+            ]
+          ],
+          [
+            [
+              5,
+              37
+            ],
+            [
+              100,
+              132
+            ]
+          ],
+          [
+            [
+              5,
+              37
+            ],
+            [
+              100,
+              132
+            ]
+          ],
+          [
+            [
+              5,
+              37
+            ],
+            [
+              100,
+              132
+            ]
+          ]
+        ],
+        "VAL_percent": 90.6165,
+        "VAL_worst_percent": 88.0695,
+        "TEST_percent": 56.7776,
+        "TEST_worst_percent": 55.0534
+      },
+      "SAGE_seed_1734": {
+        "id": "L2_1734",
+        "family": "spectral5",
+        "template": "L2",
+        "seed": 1734,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 40,
+        "parameters": 205,
+        "C": 10.0,
+        "recipe": "N1A1",
+        "geometry": [
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ],
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ],
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ],
+          [
+            [
+              11,
+              43
+            ],
+            [
+              1451,
+              1483
+            ]
+          ]
+        ],
+        "VAL_percent": 95.8134,
+        "VAL_worst_percent": 95.1604,
+        "TEST_percent": 88.939,
+        "TEST_worst_percent": 83.9029
+      },
+      "Uniform_G": {
+        "id": "G_1732",
+        "family": "spectral5",
+        "template": "G",
+        "seed": 1732,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 20,
+        "parameters": 105,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              5000
+            ]
+          ]
+        ],
+        "VAL_percent": 69.6437,
+        "VAL_worst_percent": 69.6437,
+        "TEST_percent": 70.6122,
+        "TEST_worst_percent": 70.6122
+      },
+      "Uniform_B2": {
+        "id": "B2_1732",
+        "family": "spectral5",
+        "template": "B2",
+        "seed": 1732,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 40,
+        "parameters": 205,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              2500
+            ],
+            [
+              2500,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              2500
+            ],
+            [
+              2500,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              2500
+            ],
+            [
+              2500,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              2500
+            ],
+            [
+              2500,
+              5000
+            ]
+          ]
+        ],
+        "VAL_percent": 71.8383,
+        "VAL_worst_percent": 71.8383,
+        "TEST_percent": 72.0388,
+        "TEST_worst_percent": 72.0388
+      },
+      "Uniform_B4": {
+        "id": "B4_1732",
+        "family": "spectral5",
+        "template": "B4",
+        "seed": 1732,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 80,
+        "parameters": 405,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ]
+        ],
+        "VAL_percent": 72.093,
+        "VAL_worst_percent": 72.093,
+        "TEST_percent": 71.0843,
+        "TEST_worst_percent": 71.0843
+      },
+      "Adaptive_conventional": {
+        "id": "B4_1732",
+        "family": "spectral5",
+        "template": "B4",
+        "seed": 1732,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 80,
+        "parameters": 405,
+        "C": 10.0,
+        "recipe": "N0A0",
+        "geometry": [
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ],
+          [
+            [
+              0,
+              1250
+            ],
+            [
+              1250,
+              2500
+            ],
+            [
+              2500,
+              3750
+            ],
+            [
+              3750,
+              5000
+            ]
+          ]
+        ],
+        "VAL_percent": 72.093,
+        "VAL_worst_percent": 72.093,
+        "TEST_percent": 71.0843,
+        "TEST_worst_percent": 71.0843
+      },
+      "ANOVA_wrapper": {
+        "id": "ANOVA_pair_25",
+        "family": "spectral5",
+        "template": "L2",
+        "seed": null,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 40,
+        "parameters": 205,
+        "C": 0.1,
+        "recipe": "N1A1",
+        "geometry": [
+          [
+            [
+              893,
+              925
+            ],
+            [
+              956,
+              988
+            ]
+          ],
+          [
+            [
+              893,
+              925
+            ],
+            [
+              956,
+              988
+            ]
+          ],
+          [
+            [
+              893,
+              925
+            ],
+            [
+              956,
+              988
+            ]
+          ],
+          [
+            [
+              893,
+              925
+            ],
+            [
+              956,
+              988
+            ]
+          ]
+        ],
+        "VAL_percent": 70.0266,
+        "VAL_worst_percent": 68.8958,
+        "TEST_percent": 73.0389,
+        "TEST_worst_percent": 72.2204
+      },
+      "ANOVA_marginal": {
+        "id": "ANOVA_marginal_L2",
+        "family": "spectral5",
+        "template": "L2",
+        "seed": null,
+        "channels": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "dimension": 40,
+        "parameters": 205,
+        "C": 0.1,
+        "recipe": "N1A1",
+        "geometry": [
+          [
+            [
+              956,
+              988
+            ],
+            [
+              1212,
+              1244
+            ]
+          ],
+          [
+            [
+              956,
+              988
+            ],
+            [
+              1212,
+              1244
+            ]
+          ],
+          [
+            [
+              956,
+              988
+            ],
+            [
+              1212,
+              1244
+            ]
+          ],
+          [
+            [
+              956,
+              988
+            ],
+            [
+              1212,
+              1244
+            ]
+          ]
+        ],
+        "VAL_percent": 68.7527,
+        "VAL_worst_percent": 66.2359,
+        "TEST_percent": 72.7995,
+        "TEST_worst_percent": 71.4853
+      }
+    }
+  }
+}

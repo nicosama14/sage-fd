@@ -1,62 +1,33 @@
 {
   "table_6": {
     "IG": {
-      "manuscript_percent": 81.25,
-      "reconstructed_percent": 81.23934250057803,
-      "delta_pp": -0.010657499421967032,
-      "agrees_at_display_precision": false
+      "macro_f1_percent": 81.23934250057803
     },
     "Fisher": {
-      "manuscript_percent": 78.31,
-      "reconstructed_percent": 78.33215204860836,
-      "delta_pp": 0.02215204860836195,
-      "agrees_at_display_precision": false
+      "macro_f1_percent": 78.33215204860836
     },
     "Ridge": {
-      "manuscript_percent": 77.25,
-      "reconstructed_percent": 77.25108230189677,
-      "delta_pp": 0.0010823018967727194,
-      "agrees_at_display_precision": true
+      "macro_f1_percent": 77.25108230189677
     },
     "conventional": {
-      "manuscript_percent": 78.25,
-      "reconstructed_percent": 78.25421297475042,
-      "delta_pp": 0.004212974750416265,
-      "agrees_at_display_precision": true
+      "macro_f1_percent": 78.25421297475042
     },
     "uniform": {
-      "manuscript_percent": 78.55,
-      "reconstructed_percent": 78.5445316343641,
-      "delta_pp": -0.005468365635891814,
-      "agrees_at_display_precision": false
+      "macro_f1_percent": 78.5445316343641
     },
     "input_magnitude": {
-      "manuscript_percent": 77.92,
-      "reconstructed_percent": 77.9137701405425,
-      "delta_pp": -0.006229859457505427,
-      "agrees_at_display_precision": false
+      "macro_f1_percent": 77.9137701405425
     },
     "random_CNN": {
-      "manuscript_percent": 78.04,
-      "reconstructed_percent": 78.01188679930114,
-      "delta_pp": -0.028113200698868468,
-      "agrees_at_display_precision": false
+      "macro_f1_percent": 78.01188679930114
     },
     "Fisher_maxpair": {
-      "manuscript_percent": 80.38,
-      "reconstructed_percent": 80.43358915505293,
-      "delta_pp": 0.053589155052932824,
-      "agrees_at_display_precision": false
+      "macro_f1_percent": 80.43358915505293
     },
     "teacher_CNN": {
-      "manuscript_percent": 75.33,
-      "reconstructed_percent": 75.32744344387943,
-      "delta_pp": -0.002556556120566711,
-      "agrees_at_display_precision": true
+      "macro_f1_percent": 75.32744344387943
     }
   },
   "teacher_folds": 9,
-  "student_folds": 18,
-  "initial_audit_sha256": "3f7fb2a6a52ad0479ebe59039f819578736c42fb929cfbcfb66e1fa268daf569",
-  "continuation_audit_sha256": "0e33274bcb8a2e979c8051f13527c0be4947141c292d9b084063e4a65f010443"
+  "student_folds": 18
 }

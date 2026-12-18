@@ -42,16 +42,7 @@
         "minimum": 950332,
         "maximum": 950332
       },
-      "manuscript": {
-        "coefficient_array_bytes": 616,
-        "latency_ms": [
-          0.93,
-          0.89,
-          1.2
-        ],
-        "workspace_KiB": 928.1
-      },
-      "regenerated_median_workspace_KiB": 928.05859375
+      "median_workspace_KiB": 928.05859375
     },
     "MD-CF__D10__IG": {
       "folds": 18,
@@ -91,16 +82,7 @@
         "minimum": 950286,
         "maximum": 950332
       },
-      "manuscript": {
-        "coefficient_array_bytes": 616,
-        "latency_ms": [
-          0.92,
-          0.87,
-          1.2
-        ],
-        "workspace_KiB": 928.1
-      },
-      "regenerated_median_workspace_KiB": 928.05859375
+      "median_workspace_KiB": 928.05859375
     },
     "MD-CF__D10__conventional": {
       "folds": 18,
@@ -140,16 +122,7 @@
         "minimum": 950286,
         "maximum": 950332
       },
-      "manuscript": {
-        "coefficient_array_bytes": 616,
-        "latency_ms": [
-          0.92,
-          0.87,
-          1.2
-        ],
-        "workspace_KiB": 928.1
-      },
-      "regenerated_median_workspace_KiB": 928.05859375
+      "median_workspace_KiB": 928.05859375
     },
     "MD-CF__D10__uniform": {
       "folds": 18,
@@ -189,16 +162,7 @@
         "minimum": 950332,
         "maximum": 950332
       },
-      "manuscript": {
-        "coefficient_array_bytes": 616,
-        "latency_ms": [
-          0.91,
-          0.87,
-          1.17
-        ],
-        "workspace_KiB": 928.1
-      },
-      "regenerated_median_workspace_KiB": 928.05859375
+      "median_workspace_KiB": 928.05859375
     },
     "MAFAULDA__C2__IG": {
       "folds": 18,
@@ -238,16 +202,7 @@
         "minimum": 2653589,
         "maximum": 2653638
       },
-      "manuscript": {
-        "coefficient_array_bytes": 1008,
-        "latency_ms": [
-          6.17,
-          5.34,
-          7.56
-        ],
-        "workspace_KiB": 2591.4
-      },
-      "regenerated_median_workspace_KiB": 2591.443359375
+      "median_workspace_KiB": 2591.443359375
     },
     "MAFAULDA__C2__input_magnitude": {
       "folds": 18,
@@ -287,16 +242,7 @@
         "minimum": 2653543,
         "maximum": 2653638
       },
-      "manuscript": {
-        "coefficient_array_bytes": 1008,
-        "latency_ms": [
-          6.06,
-          5.13,
-          7.59
-        ],
-        "workspace_KiB": 2591.4
-      },
-      "regenerated_median_workspace_KiB": 2591.443359375
+      "median_workspace_KiB": 2591.443359375
     },
     "MAFAULDA__uniform__C2__IG": {
       "folds": 18,
@@ -336,16 +282,7 @@
         "minimum": 2653546,
         "maximum": 2653638
       },
-      "manuscript": {
-        "coefficient_array_bytes": 1008,
-        "latency_ms": [
-          6.1,
-          5.12,
-          9.03
-        ],
-        "workspace_KiB": 2591.4
-      },
-      "regenerated_median_workspace_KiB": 2591.443359375
+      "median_workspace_KiB": 2591.443359375
     },
     "MAFAULDA__uniform__C2__Ridge_descriptors": {
       "folds": 18,
@@ -385,16 +322,7 @@
         "minimum": 2653592,
         "maximum": 2653638
       },
-      "manuscript": {
-        "coefficient_array_bytes": 1008,
-        "latency_ms": [
-          6.1,
-          5.1,
-          9.03
-        ],
-        "workspace_KiB": 2591.4
-      },
-      "regenerated_median_workspace_KiB": 2591.443359375
+      "median_workspace_KiB": 2591.443359375
     },
     "MAFAULDA__uniform__C2__wrapper": {
       "folds": 18,
@@ -434,16 +362,7 @@
         "minimum": 2653546,
         "maximum": 2653638
       },
-      "manuscript": {
-        "coefficient_array_bytes": 1008,
-        "latency_ms": [
-          6.1,
-          5.12,
-          9.03
-        ],
-        "workspace_KiB": 2591.4
-      },
-      "regenerated_median_workspace_KiB": 2591.443359375
+      "median_workspace_KiB": 2591.443359375
     },
     "MAFAULDA__uniform__C6__IG": {
       "folds": 18,
@@ -483,25 +402,14 @@
         "minimum": 2854153,
         "maximum": 2854340
       },
-      "manuscript": {
-        "coefficient_array_bytes": 2928,
-        "latency_ms": [
-          18.12,
-          16.76,
-          21.57
-        ],
-        "workspace_KiB": 2787.4
-      },
-      "regenerated_median_workspace_KiB": 2787.3515625
+      "median_workspace_KiB": 2787.3515625
     }
   },
   "measurement_scope": "Single-thread waveform-to-probability benchmark.",
-  "timing_scope": "New wall times describe the machine and software used for the reconstruction.",
   "environment": {
     "python": "3.12.16",
     "platform": "Windows-11-10.0.26300-SP0",
     "numpy": "2.3.5",
     "CPU_affinity_mask": 524288
-  },
-  "manuscript_sha256": "4b782db9101e7d0e47cc812e14e06a9058eb4f2385a122e1e1005958b64df336"
+  }
 }

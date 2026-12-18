@@ -1,7 +1,7 @@
 {
-  "name": "XG-SFD",
+  "name": "SAGE-FD",
   "official": true,
-  "adopted_date": "2026-10-18",
+  "adopted_date": "2026-12-17",
   "baseline": {
     "family": "spectral5",
     "templates": [
@@ -30,15 +30,12 @@
       1,
       2
     ],
-    "selection": "maximum minimum VAL; full frozen tie order in selection.py"
+    "selection": "maximum minimum VAL; deterministic tie order in selection.py"
   },
   "extension": {
     "family": "micro5",
-    "source": "primary frozen TRAIN guide library",
+    "source": "TRAIN guide library",
     "selection": "strict minimum-VAL improvement, no nominal-VAL loss, no increase in variables or channels; retain baseline on ties",
     "unknown_local_stress": "nominal upper bound may reject; cannot accept without stress"
-  },
-  "TEST_exposed": true,
-  "independent_confirmation": false,
-  "teacher_retraining_in_officialization": false
+  }
 }

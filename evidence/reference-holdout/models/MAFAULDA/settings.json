@@ -1,0 +1,23 @@
+{
+  "fs_hz": 50000,
+  "min_hz": 2,
+  "max_hz": 5000,
+  "frequency_bins": 2500,
+  "channels": [
+    "underhang_axial",
+    "underhang_radial",
+    "underhang_tangential",
+    "overhang_axial",
+    "overhang_radial",
+    "overhang_tangential"
+  ],
+  "labels": [
+    "healthy",
+    "imbalance",
+    "misalignment",
+    "bearing_ball_fault",
+    "bearing_cage_fault",
+    "bearing_outer_race"
+  ],
+  "selection": "retain_frozen_1175_eligible_acquisitions;all_1951_sources_retained;historical_exclusions_explicit"
+}

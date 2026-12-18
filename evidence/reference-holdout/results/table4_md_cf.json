@@ -1,0 +1,227 @@
+{
+  "guide_seed": 1732,
+  "rows": {
+    "Table4_L4_spectral5": {
+      "id": "Table4_L4_spectral5",
+      "family": "spectral5",
+      "template": "ext",
+      "seed": 1732,
+      "channels": [
+        0
+      ],
+      "dimension": 20,
+      "parameters": 147,
+      "C": 1.0,
+      "recipe": "N0A0",
+      "geometry": [
+        [
+          [
+            25,
+            57
+          ],
+          [
+            57,
+            89
+          ],
+          [
+            1546,
+            1578
+          ],
+          [
+            3967,
+            3999
+          ]
+        ]
+      ],
+      "VAL_percent": 54.4692,
+      "VAL_worst_percent": 54.4692,
+      "TEST_percent": 61.7191,
+      "TEST_worst_percent": 61.7191
+    },
+    "Table4_L4_micro5": {
+      "id": "Table4_L4_micro5",
+      "family": "micro5",
+      "template": "ext",
+      "seed": 1732,
+      "channels": [
+        0
+      ],
+      "dimension": 20,
+      "parameters": 147,
+      "C": 0.1,
+      "recipe": "N0A0",
+      "geometry": [
+        [
+          [
+            25,
+            57
+          ],
+          [
+            57,
+            89
+          ],
+          [
+            1546,
+            1578
+          ],
+          [
+            3967,
+            3999
+          ]
+        ]
+      ],
+      "VAL_percent": 36.2752,
+      "VAL_worst_percent": 36.2752,
+      "TEST_percent": 48.2086,
+      "TEST_worst_percent": 48.2086
+    },
+    "Table4_P4_spectral5": {
+      "id": "Table4_P4_spectral5",
+      "family": "spectral5",
+      "template": "ext",
+      "seed": 1732,
+      "channels": [
+        0
+      ],
+      "dimension": 20,
+      "parameters": 147,
+      "C": 1.0,
+      "recipe": "N0A0",
+      "geometry": [
+        [
+          [
+            0,
+            499
+          ],
+          [
+            499,
+            1494
+          ],
+          [
+            1494,
+            2880
+          ],
+          [
+            2880,
+            3999
+          ]
+        ]
+      ],
+      "VAL_percent": 84.4434,
+      "VAL_worst_percent": 84.4434,
+      "TEST_percent": 98.8527,
+      "TEST_worst_percent": 98.8527
+    },
+    "Table4_P4_micro5": {
+      "id": "Table4_P4_micro5",
+      "family": "micro5",
+      "template": "ext",
+      "seed": 1732,
+      "channels": [
+        0
+      ],
+      "dimension": 20,
+      "parameters": 147,
+      "C": 10.0,
+      "recipe": "N0A0",
+      "geometry": [
+        [
+          [
+            0,
+            499
+          ],
+          [
+            499,
+            1494
+          ],
+          [
+            1494,
+            2880
+          ],
+          [
+            2880,
+            3999
+          ]
+        ]
+      ],
+      "VAL_percent": 91.0729,
+      "VAL_worst_percent": 91.0729,
+      "TEST_percent": 96.7393,
+      "TEST_worst_percent": 96.7393
+    },
+    "Table4_InputMag_micro5": {
+      "id": "Table4_InputMag_micro5",
+      "family": "micro5",
+      "template": "ext",
+      "seed": 1732,
+      "channels": [
+        0
+      ],
+      "dimension": 20,
+      "parameters": 147,
+      "C": 0.1,
+      "recipe": "N0A0",
+      "geometry": [
+        [
+          [
+            0,
+            933
+          ],
+          [
+            933,
+            1968
+          ],
+          [
+            1968,
+            3013
+          ],
+          [
+            3013,
+            3999
+          ]
+        ]
+      ],
+      "VAL_percent": 83.3331,
+      "VAL_worst_percent": 83.3331,
+      "TEST_percent": 99.4016,
+      "TEST_worst_percent": 99.4016
+    },
+    "Table4_Permuted_micro5": {
+      "id": "Table4_Permuted_micro5",
+      "family": "micro5",
+      "template": "ext",
+      "seed": 1732,
+      "channels": [
+        0
+      ],
+      "dimension": 20,
+      "parameters": 147,
+      "C": 1.0,
+      "recipe": "N0A0",
+      "geometry": [
+        [
+          [
+            0,
+            987
+          ],
+          [
+            987,
+            2026
+          ],
+          [
+            2026,
+            2985
+          ],
+          [
+            2985,
+            3999
+          ]
+        ]
+      ],
+      "VAL_percent": 87.9701,
+      "VAL_worst_percent": 87.9701,
+      "TEST_percent": 99.4016,
+      "TEST_worst_percent": 99.4016
+    }
+  }
+}
