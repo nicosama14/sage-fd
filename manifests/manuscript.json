@@ -1,9 +1,9 @@
 {
   "title": "SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery",
   "snapshot_date": "2026-12-18",
-  "manuscript_pdf_sha256": "50d5a3288ceba26ca4232752233404d6c4843855c1731a87e25df519bf184c4e",
-  "latex_submission_sha256": "5ecf88e563b67db9eae4620e634e52d477e86dba0dfd82c0415890d192439789",
-  "cover_letter_docx_sha256": "652e685c0f6a17f410f003c7b12461d58d6b35938b9b220e7ae84969bbb1407f",
+  "manuscript_pdf_sha256": "e887776faf60b1efff1631a117fcd6c375148750245df55f11f181eadad32ca3",
+  "latex_submission_sha256": "d579194117487fc6913e4c8e557ff2bc89da262770b9323a63d30881d9501fcc",
+  "cover_letter_docx_sha256": "64223ddcc81fd3f421078b34408e4b996f82d2275c558c28403af927fe48bac2",
   "tables": [
     {
       "number": 1,
@@ -21,19 +21,19 @@
       "number": 3,
       "label": "tab:system_comparison",
       "path": "evidence/reference/tables/03-system-comparison.tex",
-      "source_sha256": "c5e02da869d34c9f1b2191bc65d42a4281b49cbf1cf5a714ea5742101301038c"
+      "source_sha256": "9c7f20c1989607fc30f1e4ff1f43c8acaeb8b58c7ec20860f39eca62924b1e26"
     },
     {
       "number": 4,
       "label": "tab:coverage_ablation",
       "path": "evidence/reference/tables/04-coverage-ablation.tex",
-      "source_sha256": "c5e02da869d34c9f1b2191bc65d42a4281b49cbf1cf5a714ea5742101301038c"
+      "source_sha256": "9c7f20c1989607fc30f1e4ff1f43c8acaeb8b58c7ec20860f39eca62924b1e26"
     },
     {
       "number": 5,
       "label": "tab:matched_controls",
       "path": "evidence/reference/tables/05-matched-controls.tex",
-      "source_sha256": "c5e02da869d34c9f1b2191bc65d42a4281b49cbf1cf5a714ea5742101301038c"
+      "source_sha256": "9c7f20c1989607fc30f1e4ff1f43c8acaeb8b58c7ec20860f39eca62924b1e26"
     },
     {
       "number": 6,
@@ -99,7 +99,7 @@
       "number": 16,
       "label": "tab:decision_audit",
       "path": "evidence/reference/tables/16-decision-audit.tex",
-      "source_sha256": "c5e02da869d34c9f1b2191bc65d42a4281b49cbf1cf5a714ea5742101301038c"
+      "source_sha256": "9c7f20c1989607fc30f1e4ff1f43c8acaeb8b58c7ec20860f39eca62924b1e26"
     },
     {
       "number": 17,
@@ -141,7 +141,7 @@
       "path": "evidence/reference/figures/06-decision-audits.pdf"
     }
   ],
-  "release_tag": "v1.0.1",
+  "release_tag": "v1.0.2",
   "reference_holdout_source_sha256": {
     "manifests/data.json": "c97892c27ea65f58b34f3e03b2cebe9f34584e29e288cfe054c1b72f29557a43",
     "manifests/selection.json": "22790997d3f72eb5138b0676b3fd50a284fa500899c5173192fa44c7a1408085",
