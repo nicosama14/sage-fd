@@ -103,4 +103,4 @@ This work was supported by the Deanship of Research at King Fahd University of P
 
 ## Citation and license
 
-Released under the [MIT License](LICENSE). Cite this software using [CITATION.cff](CITATION.cff) and name the exact software release used (release `v1.0.5`; no article DOI has been assigned yet). Raw vibration datasets remain subject to their respective providers' access terms (see [docs/DATA.md](docs/DATA.md)).
+Released under the [MIT License](LICENSE). Cite this software using [CITATION.cff](CITATION.cff) and name the exact software release used (release `v1.0.6`; no article DOI has been assigned yet). Raw vibration datasets remain subject to their respective providers' access terms (see [docs/DATA.md](docs/DATA.md)).
