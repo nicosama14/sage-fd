@@ -99,8 +99,8 @@ Single-split reference holdouts illustrate measurement construction, feature-fam
 
 ## Acknowledgments
 
-This work was supported by the Deanship of Research at King Fahd University of Petroleum and Minerals (KFUPM) under Research Grant CSES2671 and by KFUPM's Interdisciplinary Research Center for Sustainable Energy Systems (IRC-SES).
+This work was supported by the Deanship of Research at King Fahd University of Petroleum and Minerals (KFUPM) under Research Grant CSES2671 and by KFUPM's Interdisciplinary Research Center for Sustainable Energy Systems (IRC-SES) through Project INSE2613.
 
 ## Citation and license
 
-Released under the [MIT License](LICENSE). Cite this software using [CITATION.cff](CITATION.cff) and name the exact software release used (release `v1.0.4`; no article DOI has been assigned yet). Raw vibration datasets remain subject to their respective providers' access terms (see [docs/DATA.md](docs/DATA.md)).
+Released under the [MIT License](LICENSE). Cite this software using [CITATION.cff](CITATION.cff) and name the exact software release used (release `v1.0.5`; no article DOI has been assigned yet). Raw vibration datasets remain subject to their respective providers' access terms (see [docs/DATA.md](docs/DATA.md)).

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "xgsfd"
-version = "1.0.4"
+version = "1.0.5"
 license = { text = "MIT" }
 description = "Research implementation of spectral measurement design for auditable fault diagnosis"
 requires-python = ">=3.12"

@@ -1,9 +1,9 @@
 {
   "title": "SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery",
   "snapshot_date": "2026-12-19",
-  "manuscript_pdf_sha256": "d90fe795d5a4f67a3d4fa93be53c048cd15022505f8e2442f4f661ce58f77ca1",
-  "latex_submission_sha256": "7f99a35a00d8a0f7aafea95b25be200a4760b726d7eb4d41ac50e3c8d09442ad",
-  "cover_letter_docx_sha256": "78e96b9f2fe18d1e2cf00a185728b6dc75985179c4f02c4a1665b5dd63fc35bd",
+  "manuscript_pdf_sha256": "4f03e8465838b24e6c59f28cd1960912a7d1da07ddd3f81854a097a84e6d3d82",
+  "latex_submission_sha256": "a158fa8b3ca680544339efcbdad7c7572b660df6afdc09bb3a42d0ba83394a2e",
+  "cover_letter_docx_sha256": "f1489a0356817c63f57ace288b18570e4f5b567384e4a63bb7aaeda9f972f85b",
   "tables": [
     {
       "number": 1,
@@ -141,7 +141,7 @@
       "path": "evidence/reference/figures/06-decision-audits.pdf"
     }
   ],
-  "release_tag": "v1.0.4",
+  "release_tag": "v1.0.5",
   "reference_holdout_source_sha256": {
     "manifests/data.json": "c97892c27ea65f58b34f3e03b2cebe9f34584e29e288cfe054c1b72f29557a43",
     "manifests/selection.json": "22790997d3f72eb5138b0676b3fd50a284fa500899c5173192fa44c7a1408085",
