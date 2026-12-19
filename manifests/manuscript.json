@@ -1,39 +1,39 @@
 {
   "title": "SAGE-FD: Spectral Measurement Design for Auditable Fault Diagnosis in Rotating Machinery",
-  "snapshot_date": "2026-12-18",
-  "manuscript_pdf_sha256": "e887776faf60b1efff1631a117fcd6c375148750245df55f11f181eadad32ca3",
-  "latex_submission_sha256": "d579194117487fc6913e4c8e557ff2bc89da262770b9323a63d30881d9501fcc",
-  "cover_letter_docx_sha256": "64223ddcc81fd3f421078b34408e4b996f82d2275c558c28403af927fe48bac2",
+  "snapshot_date": "2026-12-19",
+  "manuscript_pdf_sha256": "3ca9ea95d5aee2afc61c4f8fcdd89a9db69b7cb552b4089021c3b0b5a043d6dc",
+  "latex_submission_sha256": "0a12781e61ec63057e9c73ed776aed3ec714d56ae3f593d1ef2db954b0d95cf6",
+  "cover_letter_docx_sha256": "f21e08adc689f4e9045177682f1ee63b149a0ed1d438d8a4f2c85dc3454386c2",
   "tables": [
     {
       "number": 1,
       "label": "tab:literature_positioning",
       "path": "evidence/reference/tables/01-literature-positioning.tex",
-      "source_sha256": "40c9832951ea3c911a1f4c1ff200271a2d3768b1387c2ba9b01a8b08bd37cad3"
+      "source_sha256": "f7961925b376f1d5e40e767a13edaf4d2dd7aa549f043df96fa70b7b2e7ecc6b"
     },
     {
       "number": 2,
       "label": "tab:datasets",
       "path": "evidence/reference/tables/02-datasets.tex",
-      "source_sha256": "0d9ccaaa9b539cddb629c20c0b07b9cc5bcbebb53fe2075d63a3cec942d98044"
+      "source_sha256": "37f0a3e61f11e7d4ce7b7bf3bf3a9fecd22cc4480ad4e6b3f8665305c3af9fc1"
     },
     {
       "number": 3,
       "label": "tab:system_comparison",
       "path": "evidence/reference/tables/03-system-comparison.tex",
-      "source_sha256": "9c7f20c1989607fc30f1e4ff1f43c8acaeb8b58c7ec20860f39eca62924b1e26"
+      "source_sha256": "73fe5a27964f52ce433932a5aee596f60f3a580f99d38a8781afd8c2f86a284a"
     },
     {
       "number": 4,
       "label": "tab:coverage_ablation",
       "path": "evidence/reference/tables/04-coverage-ablation.tex",
-      "source_sha256": "9c7f20c1989607fc30f1e4ff1f43c8acaeb8b58c7ec20860f39eca62924b1e26"
+      "source_sha256": "73fe5a27964f52ce433932a5aee596f60f3a580f99d38a8781afd8c2f86a284a"
     },
     {
       "number": 5,
       "label": "tab:matched_controls",
       "path": "evidence/reference/tables/05-matched-controls.tex",
-      "source_sha256": "9c7f20c1989607fc30f1e4ff1f43c8acaeb8b58c7ec20860f39eca62924b1e26"
+      "source_sha256": "73fe5a27964f52ce433932a5aee596f60f3a580f99d38a8781afd8c2f86a284a"
     },
     {
       "number": 6,
@@ -99,7 +99,7 @@
       "number": 16,
       "label": "tab:decision_audit",
       "path": "evidence/reference/tables/16-decision-audit.tex",
-      "source_sha256": "9c7f20c1989607fc30f1e4ff1f43c8acaeb8b58c7ec20860f39eca62924b1e26"
+      "source_sha256": "73fe5a27964f52ce433932a5aee596f60f3a580f99d38a8781afd8c2f86a284a"
     },
     {
       "number": 17,
@@ -141,7 +141,7 @@
       "path": "evidence/reference/figures/06-decision-audits.pdf"
     }
   ],
-  "release_tag": "v1.0.2",
+  "release_tag": "v1.0.3",
   "reference_holdout_source_sha256": {
     "manifests/data.json": "c97892c27ea65f58b34f3e03b2cebe9f34584e29e288cfe054c1b72f29557a43",
     "manifests/selection.json": "22790997d3f72eb5138b0676b3fd50a284fa500899c5173192fa44c7a1408085",
